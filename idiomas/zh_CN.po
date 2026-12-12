@@ -8,6 +8,98 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+#: scripts/audio/commentator.gd:15
+msgid "Não ler"
+msgstr "不朗读"
+
+#: scripts/audio/commentator.gd:15
+msgid "Leitor de tela"
+msgstr "屏幕阅读器"
+
+#: scripts/audio/commentator.gd:15
+msgid "Narrador"
+msgstr "解说"
+
+#: scripts/audio/commentator.gd:21
+msgid "Gols e fim de jogo|gol, gol contra, placar depois do gol e o fim da partida"
+msgstr "进球与终场|进球、乌龙球、进球后的比分和比赛结束"
+
+#: scripts/audio/commentator.gd:22
+msgid "Cartões e expulsões|amarelo, vermelho, quem sai e quando volta"
+msgstr "红黄牌与罚下|黄牌、红牌、谁被罚下以及何时回场"
+
+#: scripts/audio/commentator.gd:23
+msgid "Faltas|falta em você, no seu time ou no adversário, e falta perigosa"
+msgstr "犯规|你、你的球队或对手被犯规，以及危险任意球"
+
+#: scripts/audio/commentator.gd:24
+msgid "Bolas paradas|bola fora, lateral, escanteio, tiro de meta e quem cobra"
+msgstr "定位球|球出界、界外球、角球、球门球和主罚者"
+
+#: scripts/audio/commentator.gd:25
+msgid "Escolha do cobrador|sua vez de escolher, tempo esgotado, bot escolhendo e cobrador definido"
+msgstr "主罚者选择|轮到你选择、时间到、电脑选择以及主罚者确定"
+
+#: scripts/audio/commentator.gd:26
+msgid "Pênaltis|pênalti marcado, cada cobrança e o placar da disputa"
+msgstr "点球|判罚点球、每次主罚和点球比分"
+
+#: scripts/audio/commentator.gd:27
+msgid "Tempo de jogo|apito, começo dos tempos, último minuto, intervalo e fim do tempo normal"
+msgstr "比赛时间|哨声、半场开始、最后一分钟、中场休息和常规时间结束"
+
+#: scripts/audio/commentator.gd:28
+msgid "Defesas e trave|defesa, espalmada, goleiro com a bola, trave, travessão e barreira"
+msgstr "扑救与门框|扑救、托出、门将拿球、门柱、横梁和人墙"
+
+#: scripts/audio/commentator.gd:29
+msgid "Você no gol|hora do mergulho, saída do gol, reposição e demora com a bola"
+msgstr "你在球门|扑救时机、出击、发球和持球过久"
+
+#: scripts/audio/commentator.gd:30
+msgid "Posse de bola|de quem é a bola, domínio, bola que bate em alguém e bola reposta"
+msgstr "控球|球在谁脚下、停球、球打到人和球重新发出"
+
+#: scripts/audio/commentator.gd:31
+msgid "Passes|passes e pedidos de bola. A escolha do aliado com I e U e o aviso de passe sem destino sempre saem no leitor de tela"
+msgstr "传球|传球和要球。用 I 和 U 选择队友以及无目标传球的提示始终由屏幕阅读器播报"
+
+#: scripts/audio/commentator.gd:32
+msgid "Chutes|chute dos outros, chute fraco, força e mira"
+msgstr "射门|他人射门、射门无力、力量和准星"
+
+#: scripts/audio/commentator.gd:33
+msgid "Duelos e dribles|resultado do duelo, drible e desarme"
+msgstr "对抗与过人|对抗结果、过人和抢断"
+
+#: scripts/audio/commentator.gd:34
+msgid "Carrinhos|carrinho dos outros, resultado do seu e carrinho negado"
+msgstr "铲球|他人铲球、你铲球的结果和不能铲球的提示"
+
+#: scripts/audio/commentator.gd:35
+msgid "Fôlego|fôlego baixo e sem fôlego"
+msgstr "体力|体力偏低和没体力"
+
+#: scripts/audio/commentator.gd:36
+msgid "Limites do campo|aviso quando você encosta no limite"
+msgstr "球场边界|靠近边界时的提示"
+
+#: scripts/audio/commentator.gd:37
+msgid "Prática e tutorial|cenas, lições e resultados"
+msgstr "练习与教程|场景、课程和结果"
+
+#: scripts/audio/commentator.gd:38
+msgid "Online|quem entrou, saiu, caiu ou voltou"
+msgstr "联机|谁进入、离开、掉线或回来"
+
+#: scripts/audio/commentator.gd:39
+msgid "Avisos gerais|começo da partida, bots assumindo e outros avisos"
+msgstr "通用提示|比赛开始、电脑接管和其他提示"
+
+#: scripts/audio/commentator.gd:188
+msgid "Sem voz de narração neste idioma. O leitor de tela fala no lugar."
+msgstr "此语言没有解说语音，由屏幕阅读器代替播报。"
+
 #: scripts/core/audio_mix.gd:191 scripts/core/audio_mix.gd:192
 msgid "Volume da música"
 msgstr "音乐音量"
@@ -1412,6 +1504,22 @@ msgstr "无；稍后再设置"
 msgid "nada no controle"
 msgstr "手柄上无"
 
+#: scripts/core/error_report.gd:65
+msgid "Não deu para salvar o relatório."
+msgstr "无法保存报告。"
+
+#: scripts/core/error_report.gd:70
+msgid "na pasta do jogo"
+msgstr "游戏文件夹"
+
+#: scripts/core/error_report.gd:70
+msgid "na pasta de dados do Lance"
+msgstr "兰西的数据文件夹"
+
+#: scripts/core/error_report.gd:71
+msgid "Relatório salvo {onde}, no arquivo {arquivo}, e copiado. Mande para quem cuida do jogo."
+msgstr "报告已保存到{onde}，文件 {arquivo}，并已复制。请发给负责这个游戏的人。"
+
 #: scripts/core/features.gd:16 scripts/ui/help_menu.gd:30
 msgid "F segurado, de qualquer lugar do campo: cruzamento. A mira passa de um lado ao outro da área, como a do chute, e soa onde passa. O clique é grave na esquerda da área, médio no centro e agudo na direita; quando passa pelo lado de um aliado na área, vira um bipe. Solte F para cruzar ali; soltando no bipe, a bola vai na cabeça do aliado. O cruzamento passa por cima de quem está no caminho. De longe, o cruzamento erra mais; o Passe faz errar menos. Vale com a bola rolando e no escanteio, na falta e no lateral. Um toque curto em F continua sendo passe."
 msgstr "按住 F，球场任何位置：传中。准星从禁区一侧扫到另一侧，和射门一样，扫到哪里就响到哪里。点击音在禁区左侧低、中间中、右侧高；扫过禁区内队友时变成一声提示音。在那里松开 F 即传中；在提示音处松开，球会落到队友头上。传中会越过挡在路上的人。距离越远，传中越不准；传球属性可减少误差。球在滚动、角球、任意球和界外球时都可用。短按 F 仍是传球。"
@@ -1503,6 +1611,42 @@ msgstr "第四声，仅射门 3 点：在此时松开，射门偏高；之后松
 #: scripts/core/features.gd:49
 msgid "Bipe mais forte: soltando depois dele, o chute sai fraco"
 msgstr "更响的提示音：在它之后松开，射门力量偏弱"
+
+#: scripts/core/match_end.gd:13
+msgid "Por tempo"
+msgstr "按时间"
+
+#: scripts/core/match_end.gd:13
+msgid "Por gols"
+msgstr "按进球"
+
+#: scripts/core/match_end.gd:37 scripts/match/match_clock.gd:94 scripts/match/match_stats.gd:525
+msgid "{n} minuto"
+msgstr "{n} 分钟"
+
+#: scripts/core/match_end.gd:38 scripts/screens/tournament_menus.gd:348 scripts/screens/tournament_menus.gd:348
+msgid "{n} minutos"
+msgstr "{n} 分钟"
+
+#: scripts/core/match_end.gd:44 scripts/match/training_match.gd:473
+msgid "Primeiro a chegar a {gols}"
+msgstr "先到 {gols} 球者胜"
+
+#: scripts/core/match_end.gd:45 scripts/match/training_match.gd:474
+msgid "Dois tempos de {minutos}"
+msgstr "两半场，各 {minutos} 分钟"
+
+#: scripts/core/match_end.gd:66
+msgid "Número de gols|sem intervalo: acaba quando um time chega a esse número"
+msgstr "进球数|没有中场休息：一队达到该球数即结束"
+
+#: scripts/core/match_end.gd:67 scripts/screens/tournament_menus.gd:348
+msgid "Tempo de jogo|os minutos de cada um dos dois tempos"
+msgstr "比赛时间|两个半场各自的分钟数"
+
+#: scripts/core/match_end.gd:72
+msgid "Encerramento da partida|por tempo, são dois tempos. Por gols, não tem intervalo e vence quem chegar ao número escolhido"
+msgstr "比赛结束方式|按时间是两个半场；按进球没有中场休息，先达到所选球数者胜"
 
 #: scripts/core/skills.gd:15 scripts/screens/tutorial.gd:65 scripts/ui/sound_glossary.gd:61
 msgid "Drible"
@@ -1755,6 +1899,10 @@ msgstr "不抱球，但把球都击离球门"
 #: scripts/core/skills.gd:266
 msgid "nenhum ponto"
 msgstr "没有点数"
+
+#: scripts/core/speech.gd:71 scripts/net/chat_panel.gd:84 scripts/net/lobby_social.gd:297
+msgid "Nenhuma mensagem ainda."
+msgstr "还没有消息。"
 
 #: scripts/core/tournament.gd:14
 msgid "vitórias"
@@ -2267,6 +2415,26 @@ msgstr "扑救"
 #: scripts/core/tournament_markdown.gd:163
 msgid "Nota média"
 msgstr "平均评分"
+
+#: scripts/core/updater.gd:103
+msgid "Não consigo gravar na pasta do jogo. Baixe a versão nova no site: {site}"
+msgstr "无法写入游戏文件夹。请到网站下载新版本：{site}"
+
+#: scripts/core/updater.gd:122 scripts/core/updater.gd:142
+msgid "O download não começou."
+msgstr "下载没有开始。"
+
+#: scripts/core/updater.gd:187
+msgid "O download falhou: erro {erro}, código {codigo}. Tente mais tarde."
+msgstr "下载失败：错误 {erro}，代码 {codigo}。请稍后再试。"
+
+#: scripts/core/updater.gd:191
+msgid "O arquivo baixado veio com defeito. Tente de novo."
+msgstr "下载的文件有损坏。请重试。"
+
+#: scripts/core/updater.gd:195
+msgid "Não consegui preparar a instalação."
+msgstr "无法准备安装。"
 
 #: scripts/main.gd:60
 msgid "{n} por cento."
@@ -5652,6 +5820,10 @@ msgstr "回放结束。"
 msgid "Estilo do adversário: {estilo}."
 msgstr "对手风格：{estilo}。"
 
+#: scripts/screens/screen_online.gd:242 scripts/server/server_room.gd:338 scripts/server/server_room.gd:355
+msgid "{who} entrou na sala como espectador."
+msgstr "{who} 以观战者身份进入房间。"
+
 #: scripts/screens/screen_results.gd:18 scripts/screens/screen_results.gd:22
 msgid "Começar o segundo tempo"
 msgstr "开始下半场"
@@ -7244,6 +7416,1618 @@ msgstr "门将教程完成！想多练可以踢门将位置或使用专项训练
 msgid "Tutorial concluído! A Prática repete cada lição. F1 mostra as teclas. No gol há outro tutorial."
 msgstr "教程完成！专项训练可以重复每一课。F1 显示按键。门将位置另有一套教程。"
 
+#: scripts/server/account_codes.gd:43
+msgid "Pedidos de código demais deste endereço. Tente daqui a uma hora."
+msgstr "此地址请求验证码过多。请一小时后再试。"
+
+#: scripts/server/account_codes.gd:45
+msgid "Um código já foi pedido para esse e-mail. Espere {back} segundos para pedir outro."
+msgstr "该邮箱已请求过验证码。请等 {back} 秒后再请求。"
+
+#: scripts/server/account_codes.gd:47
+msgid "Códigos demais para esse e-mail. Tente daqui a uma hora."
+msgstr "该邮箱请求验证码过多。请一小时后再试。"
+
+#: scripts/server/account_codes.gd:49
+msgid "O servidor chegou ao limite de e-mails por agora. Tente mais tarde."
+msgstr "服务器本时段邮件发送已达上限。请稍后再试。"
+
+#: scripts/server/account_store.gd:20
+msgid "Esse apelido já está em uso."
+msgstr "该昵称已被使用。"
+
+#: scripts/server/account_store.gd:189 scripts/server/account_store.gd:203 scripts/server/account_store.gd:263
+msgid "Conta não encontrada."
+msgstr "找不到账号。"
+
+#: scripts/server/account_store.gd:195
+msgid "O servidor não conseguiu gravar o e-mail. Avise quem cuida dele."
+msgstr "服务器无法保存邮箱。请联系管理员。"
+
+#: scripts/server/account_store.gd:209
+msgid "O servidor não conseguiu apagar a conta. Avise quem cuida dele."
+msgstr "服务器无法删除账号。请联系管理员。"
+
+#: scripts/server/account_store.gd:231
+msgid "O servidor não aceita mais contas novas agora."
+msgstr "服务器现已停止接受新账号。"
+
+#: scripts/server/account_store.gd:233
+msgid "Os dados da conta vieram errados. Atualize o Lance e tente de novo."
+msgstr "账号数据异常。请更新兰西后重试。"
+
+#: scripts/server/account_store.gd:238
+msgid "O servidor não conseguiu gravar a conta. Avise quem cuida dele."
+msgstr "服务器无法保存账号。请联系管理员。"
+
+#: scripts/server/account_store.gd:265
+msgid "Os dados da senha vieram errados. Atualize o Lance e tente de novo."
+msgstr "密码数据异常。请更新兰西后重试。"
+
+#: scripts/server/account_store.gd:270
+msgid "O servidor não conseguiu gravar a senha. Avise quem cuida dele."
+msgstr "服务器无法保存密码。请联系管理员。"
+
+#: scripts/server/admin_service.gd:90
+msgid "Só quem administra o servidor faz isso."
+msgstr "只有服务器管理员才能执行此操作。"
+
+#: scripts/server/admin_service.gd:95
+msgid "Isso é só para administradores."
+msgstr "仅限管理员。"
+
+#: scripts/server/admin_service.gd:97
+msgid "Só o dono do servidor lê o registro de segurança."
+msgstr "只有服务器所有者能查看安全日志。"
+
+#: scripts/server/admin_service.gd:99
+msgid "Só o dono do servidor começa e encerra temporadas."
+msgstr "只有服务器所有者能开启和结束赛季。"
+
+#: scripts/server/admin_service.gd:101
+msgid "Só o dono do servidor agenda."
+msgstr "只有服务器所有者能安排日程。"
+
+#: scripts/server/admin_service.gd:183 scripts/server/server_feedbacks.gd:105
+msgid "Esse feedback não existe mais."
+msgstr "该反馈已不存在。"
+
+#: scripts/server/admin_service.gd:188
+msgid "Escolha a situação. Para marcar como repetido, junte ao original."
+msgstr "请选择状态。要标记为重复，请合并到原反馈。"
+
+#: scripts/server/admin_service.gd:193
+msgid "Escolha a prioridade."
+msgstr "请选择优先级。"
+
+#: scripts/server/admin_service.gd:197
+msgid "Não dá para juntar ao feedback {num}. Escolha o número de outro feedback, que não seja repetido deste."
+msgstr "无法合并到反馈 {num}。请选择另一条反馈编号，且不能是它本身的重复项。"
+
+#: scripts/server/admin_service.gd:212
+msgid "triagem de feedback"
+msgstr "反馈分诊"
+
+#: scripts/server/admin_service.gd:218
+msgid "marcou o feedback {num} como lido"
+msgstr "将反馈 {num} 标记为已读"
+
+#: scripts/server/admin_service.gd:218
+msgid "marcou o feedback {num} como não lido"
+msgstr "将反馈 {num} 标记为未读"
+
+#: scripts/server/admin_service.gd:219
+msgid "feedback marcado"
+msgstr "反馈已标记"
+
+#: scripts/server/admin_service.gd:220
+msgid "Marcado como lido."
+msgstr "已标记为已读。"
+
+#: scripts/server/admin_service.gd:220
+msgid "Marcado como não lido."
+msgstr "已标记为未读。"
+
+#: scripts/server/admin_service.gd:223
+msgid "apagou o feedback {num}"
+msgstr "删除了反馈 {num}"
+
+#: scripts/server/admin_service.gd:224
+msgid "feedback apagado"
+msgstr "反馈已删除"
+
+#: scripts/server/admin_service.gd:225
+msgid "Feedback apagado."
+msgstr "反馈已删除。"
+
+#: scripts/server/admin_service.gd:231
+msgid "mudou a situação do feedback {num} para {situacao}"
+msgstr "将反馈 {num} 的状态改为 {situacao}"
+
+#: scripts/server/admin_service.gd:232
+msgid "Resolvido na versão {versao}."
+msgstr "已在 {versao} 版解决。"
+
+#: scripts/server/admin_service.gd:232
+msgid "Situação: {situacao}."
+msgstr "状态：{situacao}。"
+
+#: scripts/server/admin_service.gd:237
+msgid "mudou a prioridade do feedback {num} para {prioridade}"
+msgstr "将反馈 {num} 的优先级改为 {prioridade}"
+
+#: scripts/server/admin_service.gd:238
+msgid "Prioridade: {prioridade}."
+msgstr "优先级：{prioridade}。"
+
+#: scripts/server/admin_service.gd:242
+msgid "juntou o feedback {num} ao {original}"
+msgstr "将反馈 {num} 合并到 {original}"
+
+#: scripts/server/admin_service.gd:243
+msgid "Feedback {num} juntado ao {original}."
+msgstr "反馈 {num} 已合并到 {original}。"
+
+#: scripts/server/admin_service.gd:245
+msgid "{n} pessoa relatou."
+msgstr "{n} 人报告。"
+
+#: scripts/server/admin_service.gd:250
+msgid "Quem mandou esse feedback não tem mais conta: não há a quem responder."
+msgstr "该反馈的提交者已没有账号，无法回复。"
+
+#: scripts/server/admin_service.gd:253
+msgid "respondeu o feedback {num}"
+msgstr "回复了反馈 {num}"
+
+#: scripts/server/admin_service.gd:254
+msgid "Resposta apagada."
+msgstr "回复已删除。"
+
+#: scripts/server/admin_service.gd:254
+msgid "Resposta enviada."
+msgstr "回复已发送。"
+
+#: scripts/server/admin_service.gd:262
+msgid "mudou a anotação do feedback {num}"
+msgstr "修改了反馈 {num} 的备注"
+
+#: scripts/server/admin_service.gd:263
+msgid "Anotação apagada."
+msgstr "备注已删除。"
+
+#: scripts/server/admin_service.gd:263
+msgid "Anotação guardada."
+msgstr "备注已保存。"
+
+#: scripts/server/admin_service.gd:265 scripts/server/admin_service.gd:395 scripts/server/admin_service.gd:475
+msgid "O servidor não conseguiu gravar. Nada mudou."
+msgstr "服务器无法保存。没有任何更改。"
+
+#: scripts/server/admin_service.gd:297 scripts/server/admin_service.gd:681 scripts/server/admin_service.gd:765
+msgid "Essa pessoa não está mais no servidor."
+msgstr "此人已不在服务器。"
+
+#: scripts/server/admin_service.gd:302
+msgid "Não existe conta com o apelido {nick}."
+msgstr "没有昵称为 {nick} 的账号。"
+
+#: scripts/server/admin_service.gd:316 scripts/server/admin_service.gd:458
+msgid "Isso não vale para você mesmo."
+msgstr "不能对自己执行此操作。"
+
+#: scripts/server/admin_service.gd:321
+msgid "{name} é dono do servidor; pelo jogo ninguém mexe nele."
+msgstr "{name} 是服务器所有者；游戏内无人能更改其身份。"
+
+#: scripts/server/admin_service.gd:323
+msgid "{name} é administrador. Só um dono do servidor pode fazer isso."
+msgstr "{name} 是管理员。只有服务器所有者才能执行此操作。"
+
+#: scripts/server/admin_service.gd:325
+msgid "{name} é moderador do servidor. Só um administrador pode fazer isso."
+msgstr "{name} 是服务器版主。只有管理员才能执行此操作。"
+
+#: scripts/server/admin_service.gd:350 scripts/server/admin_service.gd:392 scripts/server/admin_service.gd:592
+msgid "Essa denúncia não existe mais."
+msgstr "该举报已不存在。"
+
+#: scripts/server/admin_service.gd:397
+msgid "marcou a denúncia {num} como resolvida"
+msgstr "将举报 {num} 标记为已解决"
+
+#: scripts/server/admin_service.gd:397
+msgid "reabriu a denúncia {num}"
+msgstr "重新打开举报 {num}"
+
+#: scripts/server/admin_service.gd:397
+msgid "denúncia"
+msgstr "举报"
+
+#: scripts/server/admin_service.gd:400
+msgid "Denúncia marcada como resolvida."
+msgstr "举报已标记为已解决。"
+
+#: scripts/server/admin_service.gd:400
+msgid "Denúncia reaberta."
+msgstr "举报已重新打开。"
+
+#: scripts/server/admin_service.gd:415 scripts/server/admin_service.gd:997 scripts/server/server_social.gd:467
+msgid "Você foi silenciado no chat do servidor."
+msgstr "你已被禁言（服务器聊天）。"
+
+#: scripts/server/admin_service.gd:416 scripts/server/admin_service.gd:998
+msgid "silenciou {name} no chat do servidor"
+msgstr "在服务器聊天中禁言了 {name}"
+
+#: scripts/server/admin_service.gd:416 scripts/server/admin_service.gd:974 scripts/server/admin_service.gd:998
+msgid "chat do servidor"
+msgstr "服务器聊天"
+
+#: scripts/server/admin_service.gd:417
+msgid "{name} foi silenciado no chat."
+msgstr "{name} 已被禁言。"
+
+#: scripts/server/admin_service.gd:437 scripts/server/admin_service.gd:453
+msgid "{name} é convidado. Só uma conta pode ter um cargo."
+msgstr "{name} 是访客。一个账号只能有一个身份。"
+
+#: scripts/server/admin_service.gd:446
+msgid "Escolha o cargo."
+msgstr "请选择身份。"
+
+#: scripts/server/admin_service.gd:461
+msgid "{name} é dono do servidor; isso só muda no arquivo de configuração do servidor."
+msgstr "{name} 是服务器所有者；只能在服务器配置文件中修改。"
+
+#: scripts/server/admin_service.gd:465
+msgid "Só os donos do servidor dão ou tiram o cargo de administrador."
+msgstr "只有服务器所有者才能授予或撤销管理员身份。"
+
+#: scripts/server/admin_service.gd:469
+msgid "{name} já não tem cargo."
+msgstr "{name} 已没有身份。"
+
+#: scripts/server/admin_service.gd:469
+msgid "{name} já tem esse cargo."
+msgstr "{name} 已有该身份。"
+
+#: scripts/server/admin_service.gd:472
+msgid "Essa conta está banida. Tire o banimento antes."
+msgstr "该账号已被封禁。请先解除封禁。"
+
+#: scripts/server/admin_service.gd:482
+msgid "deu o cargo de administrador a {nome}"
+msgstr "授予 {nome} 管理员身份"
+
+#: scripts/server/admin_service.gd:483
+msgid "Agora você é administrador do servidor. O menu do servidor ganhou o item Administração."
+msgstr "你现在是服务器管理员。服务器菜单新增了“管理”项。"
+
+#: scripts/server/admin_service.gd:484 scripts/server/server_room.gd:444
+msgid "{nome} agora é administrador."
+msgstr "{nome} 现在是管理员。"
+
+#: scripts/server/admin_service.gd:486
+msgid "deu o cargo de moderador a {nome}"
+msgstr "授予 {nome} 版主身份"
+
+#: scripts/server/admin_service.gd:487
+msgid "Agora você é moderador do servidor. O menu do servidor ganhou o item Moderação."
+msgstr "你现在是服务器版主。服务器菜单新增了“版务”项。"
+
+#: scripts/server/admin_service.gd:488 scripts/server/server_room.gd:446
+msgid "{nome} agora é moderador do servidor."
+msgstr "{nome} 现在是服务器版主。"
+
+#: scripts/server/admin_service.gd:490
+msgid "tirou o cargo de {nome}"
+msgstr "撤销了 {nome} 的身份"
+
+#: scripts/server/admin_service.gd:491 scripts/server/admin_service.gd:720
+msgid "Você não tem mais cargo no servidor."
+msgstr "你在服务器上已没有身份。"
+
+#: scripts/server/admin_service.gd:492
+msgid "{nome} não tem mais cargo."
+msgstr "{nome} 已没有身份。"
+
+#: scripts/server/admin_service.gd:493
+msgid "cargo mudado"
+msgstr "身份已更改"
+
+#: scripts/server/admin_service.gd:534
+msgid "marcar como resolvida"
+msgstr "标记为已解决"
+
+#: scripts/server/admin_service.gd:534
+msgid "reabrir"
+msgstr "重新打开"
+
+#: scripts/server/admin_service.gd:537
+msgid "resolvido na versão {versao}"
+msgstr "已在 {versao} 版解决"
+
+#: scripts/server/admin_service.gd:538
+msgid "situação {situacao}"
+msgstr "状态 {situacao}"
+
+#: scripts/server/admin_service.gd:542
+msgid "juntar ao feedback {num}"
+msgstr "合并到反馈 {num}"
+
+#: scripts/server/admin_service.gd:544
+msgid "denúncia {num}: {que}"
+msgstr "举报 {num}：{que}"
+
+#: scripts/server/admin_service.gd:544
+msgid "feedback {num}: {que}"
+msgstr "反馈 {num}：{que}"
+
+#: scripts/server/admin_service.gd:582
+msgid "Sugestões são dos moderadores. Você pode fazer isso direto."
+msgstr "建议由版主处理。你可以直接操作。"
+
+#: scripts/server/admin_service.gd:587
+msgid "Isso não dá para sugerir."
+msgstr "此项无法建议。"
+
+#: scripts/server/admin_service.gd:595
+msgid "A denúncia já está assim."
+msgstr "该举报已是此状态。"
+
+#: scripts/server/admin_service.gd:606
+msgid "Não deu para guardar a sugestão: há sugestões suas demais esperando, ou o servidor não conseguiu gravar."
+msgstr "无法保存建议：你等待处理的建议过多，或服务器保存失败。"
+
+#: scripts/server/admin_service.gd:609
+msgid "fez a sugestão {num}, {que}"
+msgstr "提交了建议 {num}，{que}"
+
+#: scripts/server/admin_service.gd:609 scripts/server/admin_service.gd:635
+msgid "sugestão"
+msgstr "建议"
+
+#: scripts/server/admin_service.gd:610
+msgid "Sugestão {num} registrada. Um administrador decide."
+msgstr "建议 {num} 已记录。由管理员决定。"
+
+#: scripts/server/admin_service.gd:619
+msgid "Essa sugestão não está mais esperando decisão."
+msgstr "该建议已不再等待处理。"
+
+#: scripts/server/admin_service.gd:635
+msgid "aprovou a sugestão {num} de {nome}"
+msgstr "批准了 {nome} 的建议 {num}"
+
+#: scripts/server/admin_service.gd:635
+msgid "recusou a sugestão {num} de {nome}"
+msgstr "驳回了 {nome} 的建议 {num}"
+
+#: scripts/server/admin_service.gd:636
+msgid "Sugestão {num} aprovada e feita."
+msgstr "建议 {num} 已批准并执行。"
+
+#: scripts/server/admin_service.gd:636
+msgid "Sugestão {num} recusada."
+msgstr "建议 {num} 已驳回。"
+
+#: scripts/server/admin_service.gd:640
+msgid "{nome} aprovou a sua sugestão {num}, {que}."
+msgstr "{nome} 批准了你的建议 {num}，{que}。"
+
+#: scripts/server/admin_service.gd:641
+msgid "{nome} recusou a sua sugestão {num}, {que}."
+msgstr "{nome} 驳回了你的建议 {num}，{que}。"
+
+#: scripts/server/admin_service.gd:675
+msgid "Escolha quem está online para expulsar."
+msgstr "请选择要踢出的在线用户。"
+
+#: scripts/server/admin_service.gd:683
+msgid "Um administrador expulsou você do servidor."
+msgstr "管理员将你踢出了服务器。"
+
+#: scripts/server/admin_service.gd:684
+msgid "expulsou {name} do servidor"
+msgstr "将 {name} 踢出服务器"
+
+#: scripts/server/admin_service.gd:684
+msgid "expulsão"
+msgstr "踢出"
+
+#: scripts/server/admin_service.gd:685
+msgid "{name} foi expulso do servidor."
+msgstr "{name} 已被踢出服务器。"
+
+#: scripts/server/admin_service.gd:692
+msgid "Escolha o que banir e por quanto tempo."
+msgstr "请选择封禁对象和时长。"
+
+#: scripts/server/admin_service.gd:695
+msgid "Como moderador, você bane por no máximo um dia."
+msgstr "作为版主，你最多只能封禁一天。"
+
+#: scripts/server/admin_service.gd:703
+msgid "{name} é convidado, sem conta. Para barrar, escolha banir o endereço."
+msgstr "{name} 是访客，没有账号。要阻止他，请选择封禁地址。"
+
+#: scripts/server/admin_service.gd:706
+msgid "Só dá para banir o endereço de quem está online."
+msgstr "只能封禁在线用户的地址。"
+
+#: scripts/server/admin_service.gd:712
+msgid "Esse endereço é o seu ou o de alguém da administração. Bana só a conta."
+msgstr "该地址是你或管理组成员的。请只封账号。"
+
+#: scripts/server/admin_service.gd:716
+msgid "O servidor não conseguiu gravar o banimento."
+msgstr "服务器无法保存封禁。"
+
+#: scripts/server/admin_service.gd:731
+msgid "baniu {target_text} de {name}, {how}"
+msgstr "封禁了 {target_text}，来自 {name}，{how}"
+
+#: scripts/server/admin_service.gd:732
+msgid "Banido: {target_text} de {name}, {how}."
+msgstr "已封禁：{target_text}，来自 {name}，{how}。"
+
+#: scripts/server/admin_service.gd:736
+msgid "Você está banido deste servidor, {now}."
+msgstr "你已被本服务器封禁，{now}。"
+
+#: scripts/server/admin_service.gd:742
+msgid "Esse banimento não existe mais."
+msgstr "该封禁已不存在。"
+
+#: scripts/server/admin_service.gd:745
+msgid "Esse banimento foi feito por um dono do servidor. Só um dono tira."
+msgstr "该封禁由服务器所有者作出。只有所有者能解除。"
+
+#: scripts/server/admin_service.gd:750
+msgid "tirou o banimento de {apelido}"
+msgstr "解除了 {apelido} 的封禁"
+
+#: scripts/server/admin_service.gd:750
+msgid "fim de banimento"
+msgstr "封禁结束"
+
+#: scripts/server/admin_service.gd:751
+msgid "{apelido} não está mais banido."
+msgstr "{apelido} 已不再被封禁。"
+
+#: scripts/server/admin_service.gd:759
+msgid "Escolha quem tirar da sala."
+msgstr "请选择要移出房间的人。"
+
+#: scripts/server/admin_service.gd:769
+msgid "{name} não está numa sala."
+msgstr "{name} 不在任何房间。"
+
+#: scripts/server/admin_service.gd:771
+msgid "A moderação tirou você da sala."
+msgstr "版务将你移出了房间。"
+
+#: scripts/server/admin_service.gd:772
+msgid "tirou {name} da sala {title}"
+msgstr "将 {name} 移出房间 {title}"
+
+#: scripts/server/admin_service.gd:772
+msgid "remoção de sala"
+msgstr "移出房间"
+
+#: scripts/server/admin_service.gd:773
+msgid "{name} saiu da sala {title}."
+msgstr "{name} 已离开房间 {title}。"
+
+#: scripts/server/admin_service.gd:779 scripts/server/admin_service.gd:800 scripts/server/room_manager.gd:673
+msgid "Essa sala não existe mais."
+msgstr "该房间已不存在。"
+
+#: scripts/server/admin_service.gd:783
+msgid "O dono dessa sala é da administração. Você não pode fechá-la."
+msgstr "该房间的主人是管理组成员。你不能关闭它。"
+
+#: scripts/server/admin_service.gd:786
+msgid "fechou a sala {title}"
+msgstr "关闭了房间 {title}"
+
+#: scripts/server/admin_service.gd:786
+msgid "sala fechada"
+msgstr "房间已关闭"
+
+#: scripts/server/admin_service.gd:787
+msgid "Um administrador fechou a sala."
+msgstr "管理员关闭了房间。"
+
+#: scripts/server/admin_service.gd:788
+msgid "Sala {title} fechada."
+msgstr "房间 {title} 已关闭。"
+
+#: scripts/server/admin_service.gd:804
+msgid "Espere {left} segundos para mandar outro aviso."
+msgstr "请等 {left} 秒后再发送通知。"
+
+#: scripts/server/admin_service.gd:807
+msgid "Aviso do administrador {name}: {text}"
+msgstr "管理员 {name} 的通知：{text}"
+
+#: scripts/server/admin_service.gd:813
+msgid "mandou um aviso {one_room}: {text}"
+msgstr "发送了通知 {one_room}：{text}"
+
+#: scripts/server/admin_service.gd:813
+msgid "à sala {sala}"
+msgstr "至房间 {sala}"
+
+#: scripts/server/admin_service.gd:813
+msgid "a todo o servidor"
+msgstr "至整个服务器"
+
+#: scripts/server/admin_service.gd:813
+msgid "aviso falado"
+msgstr "语音通知"
+
+#: scripts/server/admin_service.gd:814
+msgid "Aviso mandado para a sala {title}."
+msgstr "通知已发送至房间 {title}。"
+
+#: scripts/server/admin_service.gd:814
+msgid "Aviso mandado para todo o servidor."
+msgstr "通知已发送至整个服务器。"
+
+#: scripts/server/admin_service.gd:820
+msgid "O servidor não conseguiu gravar o aviso do dia."
+msgstr "服务器无法保存当日通知。"
+
+#: scripts/server/admin_service.gd:822
+msgid "tirou o aviso do dia"
+msgstr "撤下了当日通知"
+
+#: scripts/server/admin_service.gd:822
+msgid "mudou o aviso do dia: {text}"
+msgstr "修改了当日通知：{text}"
+
+#: scripts/server/admin_service.gd:822
+msgid "aviso do dia"
+msgstr "当日通知"
+
+#: scripts/server/admin_service.gd:826
+msgid "Aviso do dia tirado."
+msgstr "当日通知已撤下。"
+
+#: scripts/server/admin_service.gd:826
+msgid "Aviso do dia guardado."
+msgstr "当日通知已保存。"
+
+#: scripts/server/admin_service.gd:836
+msgid "Este servidor não tem ranking."
+msgstr "本服务器没有排位。"
+
+#: scripts/server/admin_service.gd:841
+msgid "Não há temporada em andamento."
+msgstr "当前没有进行中的赛季。"
+
+#: scripts/server/admin_service.gd:843
+msgid "A temporada {n} já começou. Encerre-a primeiro."
+msgstr "第 {n} 赛季已经开始。请先结束它。"
+
+#: scripts/server/admin_service.gd:845
+msgid "Já há uma temporada ou pré-temporada aberta."
+msgstr "已有开启的赛季或季前赛。"
+
+#: scripts/server/admin_service.gd:847
+msgid "Não há pré-temporada aberta."
+msgstr "没有开启的季前赛。"
+
+#: scripts/server/admin_service.gd:856
+msgid "A temporada {n} do ranking terminou. A ranqueada fica fechada até a próxima."
+msgstr "排位第 {n} 赛季已结束。排位赛将关闭，直到下一个赛季。"
+
+#: scripts/server/admin_service.gd:857
+msgid "encerrou a temporada {n}"
+msgstr "结束了第 {n} 赛季"
+
+#: scripts/server/admin_service.gd:860
+msgid "Começou a temporada {n} do ranking! Todos recomeçam com {pts} pontos."
+msgstr "排位第 {n} 赛季开始！所有人以 {pts} 分重新开始。"
+
+#: scripts/server/admin_service.gd:861
+msgid "começou a temporada {n}"
+msgstr "开始了第 {n} 赛季"
+
+#: scripts/server/admin_service.gd:864
+msgid "Começou a pré-temporada: a ranqueada vale só para treinar até a temporada {m} começar."
+msgstr "季前赛开始：在赛季 {m} 开始前，排位赛仅供练习。"
+
+#: scripts/server/admin_service.gd:865
+msgid "abriu a pré-temporada da temporada {n}"
+msgstr "开启了第 {n} 赛季的季前赛"
+
+#: scripts/server/admin_service.gd:868
+msgid "A pré-temporada foi encerrada. A ranqueada fica fechada até a próxima."
+msgstr "季前赛已结束。排位赛将关闭，直到下一个赛季。"
+
+#: scripts/server/admin_service.gd:869
+msgid "fechou a pré-temporada da temporada {n}"
+msgstr "关闭了第 {n} 赛季的季前赛"
+
+#: scripts/server/admin_service.gd:871
+msgid "O servidor não conseguiu gravar o ranking."
+msgstr "服务器无法保存排位。"
+
+#: scripts/server/admin_service.gd:890
+msgid "temporada do ranking"
+msgstr "排位赛季"
+
+#: scripts/server/admin_service.gd:903
+msgid "O servidor não sabe agendar isso."
+msgstr "服务器无法安排此项。"
+
+#: scripts/server/admin_service.gd:909
+msgid "A agenda está cheia: cancele algum antes."
+msgstr "日程已满：请先取消一些。"
+
+#: scripts/server/admin_service.gd:911
+msgid "O servidor não conseguiu gravar a agenda."
+msgstr "服务器无法保存日程。"
+
+#: scripts/server/admin_service.gd:915
+msgid "agendou {o_que}"
+msgstr "安排了{o_que}"
+
+#: scripts/server/admin_service.gd:915 scripts/server/admin_service.gd:923
+msgid "agenda"
+msgstr "日程"
+
+#: scripts/server/admin_service.gd:916
+msgid "Agendado."
+msgstr "已安排。"
+
+#: scripts/server/admin_service.gd:921
+msgid "Esse agendamento não existe mais."
+msgstr "该日程已不存在。"
+
+#: scripts/server/admin_service.gd:923
+msgid "cancelou um agendamento"
+msgstr "取消了一项日程"
+
+#: scripts/server/admin_service.gd:924
+msgid "Agendamento cancelado."
+msgstr "日程已取消。"
+
+#: scripts/server/admin_service.gd:942
+msgid "Aviso do servidor: {text}"
+msgstr "服务器通知：{text}"
+
+#: scripts/server/admin_service.gd:973
+msgid "O chat do servidor foi ligado."
+msgstr "服务器聊天已开启。"
+
+#: scripts/server/admin_service.gd:973
+msgid "O chat do servidor foi desligado."
+msgstr "服务器聊天已关闭。"
+
+#: scripts/server/admin_service.gd:974
+msgid "ligou o chat do servidor"
+msgstr "开启了服务器聊天"
+
+#: scripts/server/admin_service.gd:974
+msgid "desligou o chat do servidor"
+msgstr "关闭了服务器聊天"
+
+#: scripts/server/admin_service.gd:992
+msgid "Quem silenciou {name} tem um cargo acima do seu. Só com esse cargo se libera."
+msgstr "禁言 {name} 的人身份高于你。只有该身份才能解除。"
+
+#: scripts/server/admin_service.gd:997
+msgid "Você pode escrever no chat do servidor de novo."
+msgstr "你可以再次在服务器聊天中发言。"
+
+#: scripts/server/admin_service.gd:998
+msgid "liberou {name} no chat do servidor"
+msgstr "在服务器聊天中解除 {name} 的禁言"
+
+#: scripts/server/admin_service.gd:1011
+msgid "{name} é convidado, não tem senha."
+msgstr "{name} 是访客，没有密码。"
+
+#: scripts/server/admin_service.gd:1015
+msgid "Espere {left} segundos para redefinir outra senha."
+msgstr "请等 {left} 秒后再重置另一个密码。"
+
+#: scripts/server/admin_service.gd:1030
+msgid "Um administrador redefiniu a sua senha. Peça a senha temporária a ele, entre e troque a senha."
+msgstr "管理员重置了你的密码。向他索取临时密码，登录后修改密码。"
+
+#: scripts/server/admin_service.gd:1031
+msgid "redefiniu a senha da conta {name}"
+msgstr "重置了账号 {name} 的密码"
+
+#: scripts/server/admin_service.gd:1031
+msgid "senha redefinida"
+msgstr "密码已重置"
+
+#: scripts/server/admin_service.gd:1059 scripts/server/room_manager.gd:292
+msgid "no menu do servidor"
+msgstr "在服务器菜单中"
+
+#: scripts/server/admin_service.gd:1059
+msgid "na sala {title}{is_private}{in_match}"
+msgstr "在房间 {title}{is_private}{in_match}"
+
+#: scripts/server/admin_service.gd:1059 scripts/server/room_manager.gd:295
+msgid ", em partida"
+msgstr "，比赛中"
+
+#: scripts/server/admin_service.gd:1073
+msgid "espectador"
+msgstr "观战者"
+
+#: scripts/server/admin_service.gd:1083
+msgid "conta e endereço"
+msgstr "账号和地址"
+
+#: scripts/server/admin_store.gd:190
+msgid "por mais {left} horas"
+msgstr "再 {left} 小时"
+
+#: scripts/server/admin_store.gd:192
+msgid "por mais 1 minuto"
+msgstr "再 1 分钟"
+
+#: scripts/server/admin_store.gd:192
+msgid "por mais {minutes} minutos"
+msgstr "再 {minutes} 分钟"
+
+#: scripts/server/feedback_store.gd:144
+msgid "A caixa de feedback do servidor está cheia por enquanto."
+msgstr "服务器反馈箱暂时已满。"
+
+#: scripts/server/feedback_store.gd:147
+msgid "O servidor não conseguiu gravar o feedback. Avise quem cuida dele."
+msgstr "服务器无法保存反馈。请联系管理员。"
+
+#: scripts/server/room_manager.gd:32
+msgid "Para mandar feedback, crie uma conta ou entre numa, em Minha conta."
+msgstr "要发送反馈，请在“我的账号”中创建或登录账号。"
+
+#: scripts/server/room_manager.gd:271
+msgid "O servidor vai fechar."
+msgstr "服务器即将关闭。"
+
+#: scripts/server/room_manager.gd:295
+msgid "numa sala privada"
+msgstr "在私密房间"
+
+#: scripts/server/room_manager.gd:295
+msgid "na sala {title}{in_match}"
+msgstr "在房间 {title}{in_match}"
+
+#: scripts/server/room_manager.gd:471
+msgid "O servidor tem a versão {version} do Lance, e você a {msg}. Atualize o Lance para entrar."
+msgstr "服务器的兰西版本是 {version}，你的是 {msg}。请更新兰西后再进入。"
+
+#: scripts/server/room_manager.gd:559 scripts/server/room_manager.gd:669
+msgid "Você já está numa sala. Saia dela primeiro."
+msgstr "你已在房间中。请先离开。"
+
+#: scripts/server/room_manager.gd:562
+msgid "A senha da sala tem de ter de quatro a oito números."
+msgstr "房间密码必须为四到八位数字。"
+
+#: scripts/server/room_manager.gd:566
+msgid "Espere alguns segundos para criar outra sala."
+msgstr "请等几秒再创建另一个房间。"
+
+#: scripts/server/room_manager.gd:570
+msgid "O servidor está com todas as salas em uso. Tente entrar em uma ou espere."
+msgstr "服务器上的房间已全部占用。请加入一个或稍等。"
+
+#: scripts/server/room_manager.gd:583
+msgid "Só quem está numa conta continua um torneio salvo."
+msgstr "只有登录账号的人才能继续已保存的赛事。"
+
+#: scripts/server/room_manager.gd:585
+msgid "Esse torneio já está aberto numa sala."
+msgstr "该赛事已在某个房间中打开。"
+
+#: scripts/server/room_manager.gd:591
+msgid "Não deu para criar o torneio."
+msgstr "无法创建赛事。"
+
+#: scripts/server/room_manager.gd:593
+msgid "Ranqueada de {name}"
+msgstr "{name} 的排位赛"
+
+#: scripts/server/room_manager.gd:595
+msgid "Sala de {name}"
+msgstr "{name} 的房间"
+
+#: scripts/server/room_manager.gd:609
+msgid "{nome} criou a sala pública {sala}."
+msgstr "{nome} 创建了公开房间 {sala}。"
+
+#: scripts/server/room_manager.gd:623
+msgid "Você tem uma partida ranqueada em andamento na sala {sala}. Volte para ela ou espere o prazo acabar."
+msgstr "你在房间 {sala} 有一场排位赛正在进行。请回到该房间，或等待时限结束。"
+
+#: scripts/server/room_manager.gd:650
+msgid "Entre numa conta para ter torneios salvos no servidor."
+msgstr "登录账号后即可在服务器保存赛事。"
+
+#: scripts/server/room_manager.gd:655
+msgid "Esse torneio está aberto numa sala. Feche a sala antes de apagar."
+msgstr "该赛事已在房间中打开。请先关闭房间再删除。"
+
+#: scripts/server/room_manager.gd:658 scripts/server/server_tournament.gd:113
+msgid "Não achei esse torneio salvo na sua conta."
+msgstr "在你的账号中找不到该赛事存档。"
+
+#: scripts/server/room_manager.gd:681
+msgid "Senhas erradas demais nessa sala. Espere {wait} segundos."
+msgstr "该房间密码错误次数过多。请等 {wait} 秒。"
+
+#: scripts/server/room_manager.gd:692
+msgid "Senha errada."
+msgstr "密码错误。"
+
+#: scripts/server/room_manager.gd:694
+msgid "senhas erradas demais"
+msgstr "密码错误次数过多"
+
+#: scripts/server/room_manager.gd:708 scripts/server/server_social.gd:224
+msgid "A sala está cheia."
+msgstr "房间已满。"
+
+#: scripts/server/room_manager.gd:739
+msgid "Esta conta está banida deste servidor, {now}."
+msgstr "该账号已被本服务器封禁，{now}。"
+
+#: scripts/server/server_accounts.gd:9
+msgid "Código errado ou vencido. Confira o e-mail ou peça outro."
+msgstr "验证码错误或已过期。请检查邮箱或重新获取。"
+
+#: scripts/server/server_accounts.gd:34
+msgid "Tentativas demais. Espere {seconds} segundos e tente de novo."
+msgstr "尝试次数过多。请等 {seconds} 秒后重试。"
+
+#: scripts/server/server_accounts.gd:41
+msgid "Sua conta entrou em outro lugar."
+msgstr "你的账号在其他地方登录了。"
+
+#: scripts/server/server_accounts.gd:55
+msgid " Sua conta ainda não tem e-mail. Cadastre um em Minha conta para poder recuperar a senha."
+msgstr " 你的账号还没有邮箱。请在“我的账号”中登记，以便找回密码。"
+
+#: scripts/server/server_accounts.gd:56
+msgid "Você entrou na conta {name}.{extra}"
+msgstr "你已登录账号 {name}。{extra}"
+
+#: scripts/server/server_accounts.gd:70
+msgid "Você tem {n} pedido de amizade. Veja em Amigos."
+msgstr "你有 {n} 个好友申请。请在“好友”中查看。"
+
+#: scripts/server/server_accounts.gd:104 scripts/server/server_accounts.gd:122 scripts/server/server_accounts.gd:139
+msgid "Saia da sala antes de mexer na conta."
+msgstr "请先离开房间再操作账号。"
+
+#: scripts/server/server_accounts.gd:119
+msgid "Apelido ou senha errados."
+msgstr "昵称或密码错误。"
+
+#: scripts/server/server_accounts.gd:136
+msgid "A entrada automática não vale mais. Entre com a senha."
+msgstr "自动登录已失效。请用密码登录。"
+
+#: scripts/server/server_accounts.gd:146
+msgid "Você saiu da conta. Agora joga como convidado, com o nome {name}."
+msgstr "你已退出账号。现在以访客身份游戏，名字为 {name}。"
+
+#: scripts/server/server_accounts.gd:159
+msgid "Entre numa conta para trocar a senha."
+msgstr "请登录账号后修改密码。"
+
+#: scripts/server/server_accounts.gd:165
+msgid "A senha de agora está errada."
+msgstr "当前密码错误。"
+
+#: scripts/server/server_accounts.gd:174
+msgid "Senha trocada. Quem estava lembrado em outros computadores precisa entrar de novo."
+msgstr "密码已修改。在其他电脑上记住登录的人需要重新登录。"
+
+#: scripts/server/server_accounts.gd:194
+msgid "Entre numa conta para cadastrar o e-mail."
+msgstr "请登录账号后登记邮箱。"
+
+#: scripts/server/server_accounts.gd:194
+msgid "Saia da conta antes disso."
+msgstr "请先退出账号。"
+
+#: scripts/server/server_accounts.gd:210
+msgid "Pedido recebido. Veja o seu e-mail, também a caixa de spam. O código vale por 15 minutos."
+msgstr "请求已收到。请查看邮箱，也看看垃圾邮件箱。验证码 15 分钟内有效。"
+
+#: scripts/server/server_accounts.gd:212
+msgid "Se esse e-mail estiver numa conta, o código chega em instantes. Veja também a caixa de spam. Ele vale por 15 minutos."
+msgstr "如果该邮箱属于某个账号，验证码会马上发送。也请查看垃圾邮件箱。验证码 15 分钟内有效。"
+
+#: scripts/server/server_accounts.gd:224
+msgid "Lance: seu código é {code}"
+msgstr "兰西：你的验证码是 {code}"
+
+#: scripts/server/server_accounts.gd:225
+msgid "Lance: este e-mail já tem conta"
+msgstr "兰西：该邮箱已有账号"
+
+#: scripts/server/server_accounts.gd:229
+msgid "{saudacao}\\n\\nBoas-vindas ao Lance.\\nFalta muito pouco para você se tornar o maior craque da história do futebol!\\n\\nPara verificar sua conta, insira este código no jogo:\\n\\n{code}\\n\\nO código vale por 15 minutos.\\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\\n\\nCordialmente,\\nEquipe Lance"
+msgstr "{saudacao}\\n\\n欢迎来到兰西。\\n你离成为足球史上最伟大的球星只差一步！\\n\\n要验证你的账号，请在游戏中输入以下验证码：\\n\\n{code}\\n\\n验证码 15 分钟内有效。\\n如果这不是你请求的邮件，可以放心忽略。\\n\\n此致，\\n兰西团队"
+
+#: scripts/server/server_accounts.gd:231
+msgid "Olá!\\n\\nAlguém pediu para criar uma conta no Lance com este e-mail.\\nEle já está na conta {holder}.\\n\\nSe você esqueceu a senha, escolha Esqueci a senha no jogo.\\n\\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\\n\\nCordialmente,\\nEquipe Lance"
+msgstr "你好！\\n\\n有人请求用这个邮箱在兰西创建账号。\\n它已属于账号 {holder}。\\n\\n如果忘了密码，请在游戏中选择“忘记密码”。\\n\\n如果这不是你请求的邮件，可以放心忽略。\\n\\n此致，\\n兰西团队"
+
+#: scripts/server/server_accounts.gd:234
+msgid "{saudacao}\\n\\nPara trocar sua senha, insira este código no jogo:\\n\\n{code}\\n\\nO código vale por 15 minutos.\\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\\n\\nCordialmente,\\nEquipe Lance"
+msgstr "{saudacao}\\n\\n要修改密码，请在游戏中输入以下验证码：\\n\\n{code}\\n\\n验证码 15 分钟内有效。\\n如果这不是你请求的邮件，可以放心忽略。\\n\\n此致，\\n兰西团队"
+
+#: scripts/server/server_accounts.gd:237
+msgid "{saudacao}\\n\\nPara cadastrar este e-mail na sua conta, insira este código no jogo:\\n\\n{code}\\n\\nO código vale por 15 minutos.\\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\\n\\nCordialmente,\\nEquipe Lance"
+msgstr "{saudacao}\\n\\n要把这个邮箱登记到你的账号，请在游戏中输入以下验证码：\\n\\n{code}\\n\\n验证码 15 分钟内有效。\\n如果这不是你请求的邮件，可以放心忽略。\\n\\n此致，\\n兰西团队"
+
+#: scripts/server/server_accounts.gd:239
+msgid "Olá!\\n\\nAlguém pediu para pôr este e-mail em outra conta do Lance.\\nEle já está na conta {holder}.\\n\\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\\n\\nCordialmente,\\nEquipe Lance"
+msgstr "你好！\\n\\n有人请求把这个邮箱添加到另一个兰西账号。\\n它已属于账号 {holder}。\\n\\n如果这不是你请求的邮件，可以放心忽略。\\n\\n此致，\\n兰西团队"
+
+#: scripts/server/server_accounts.gd:246
+msgid "Olá!"
+msgstr "你好！"
+
+#: scripts/server/server_accounts.gd:247
+msgid "Olá, {nome}!"
+msgstr "你好，{nome}！"
+
+#: scripts/server/server_accounts.gd:281
+msgid "Você já está numa conta. Saia dela antes de criar outra."
+msgstr "你已登录账号。请先退出再创建新账号。"
+
+#: scripts/server/server_accounts.gd:296
+msgid "Esse e-mail já está numa conta. Use Esqueci a senha."
+msgstr "该邮箱已有账号。请使用“忘记密码”。"
+
+#: scripts/server/server_accounts.gd:300
+msgid "Mude o apelido e confirme de novo com o mesmo código."
+msgstr "请修改昵称，并用同一验证码再次确认。"
+
+#: scripts/server/server_accounts.gd:300
+msgid "Peça um código novo."
+msgstr "请重新获取验证码。"
+
+#: scripts/server/server_accounts.gd:304
+msgid "Contas demais criadas deste endereço. Tente mais tarde."
+msgstr "此地址创建的账号过多。请稍后再试。"
+
+#: scripts/server/server_accounts.gd:316
+msgid " Ela é sua: só você entra com ela."
+msgstr " 它属于你：只有你能用它登录。"
+
+#: scripts/server/server_accounts.gd:322
+msgid "Saia da sala e da conta antes disso."
+msgstr "请先离开房间并退出账号。"
+
+#: scripts/server/server_accounts.gd:342
+msgid " A senha nova está valendo."
+msgstr " 新密码已生效。"
+
+#: scripts/server/server_accounts.gd:359
+msgid "A senha está errada."
+msgstr "密码错误。"
+
+#: scripts/server/server_accounts.gd:384
+msgid "E-mail cadastrado. Ele serve para recuperar a senha."
+msgstr "邮箱已登记。可用于找回密码。"
+
+#: scripts/server/server_accounts.gd:398
+msgid "Você é dono do servidor. Para apagar esta conta, primeiro tire o apelido de --admins na configuração do servidor."
+msgstr "你是服务器所有者。要删除此账号，请先在服务器配置中把该昵称从 --admins 移除。"
+
+#: scripts/server/server_accounts.gd:408
+msgid "Esta conta foi apagada."
+msgstr "该账号已删除。"
+
+#: scripts/server/server_accounts.gd:413
+msgid "Conta apagada. O apelido já pode ser usado de novo. Agora você é convidado, com o nome {name}."
+msgstr "账号已删除。昵称可以重新使用。你现在是访客，名字为 {name}。"
+
+#: scripts/server/server_feedbacks.gd:16
+msgid "A caixa de feedback do servidor está quase cheia: {por_cento} por cento. Apague os que não precisam mais ficar."
+msgstr "服务器反馈箱快满了：{por_cento}%。请删除不再需要的反馈。"
+
+#: scripts/server/server_feedbacks.gd:29
+msgid "Escreva um pouco mais, pelo menos {valor} letras."
+msgstr "请多写一点，至少 {valor} 个字母。"
+
+#: scripts/server/server_feedbacks.gd:32
+msgid "Escolha o tipo e o assunto do feedback."
+msgstr "请选择反馈的类型和主题。"
+
+#: scripts/server/server_feedbacks.gd:44
+msgid "Feedback {num} enviado. Obrigado!"
+msgstr "反馈 {num} 已发送。谢谢！"
+
+#: scripts/server/server_feedbacks.gd:69
+msgid "Há {n} resposta nova a um feedback seu. Veja em Meus feedbacks."
+msgstr "你有 {n} 条针对自己反馈的新回复。请在“我的反馈”中查看。"
+
+#: scripts/server/server_feedbacks.gd:79
+msgid "Só quem administra o servidor vê os feedbacks."
+msgstr "只有服务器管理员能查看反馈。"
+
+#: scripts/server/server_pending.gd:28
+msgid "{n} denúncia aberta"
+msgstr "{n} 条待处理举报"
+
+#: scripts/server/server_pending.gd:32
+msgid "{n} sugestão de moderador esperando a sua decisão"
+msgstr "{n} 条等待你决定的版主建议"
+
+#: scripts/server/server_pending.gd:35
+msgid "{n} feedback novo"
+msgstr "{n} 条新反馈"
+
+#: scripts/server/server_pending.gd:37
+msgid "{n} é problema"
+msgstr "{n} 项异常"
+
+#: scripts/server/server_pending.gd:43
+msgid "Pendências: {lista}."
+msgstr "待处理：{lista}。"
+
+#: scripts/server/server_pending.gd:68
+msgid "Nova denúncia no servidor, em Administração, Denúncias."
+msgstr "服务器有新举报，在“管理”“举报”中。"
+
+#: scripts/server/server_pending.gd:75
+msgid "Feedback novo no servidor, número {num}, em Feedbacks recebidos."
+msgstr "服务器有新反馈，编号 {num}，在“收到的反馈”中。"
+
+#: scripts/server/server_pending.gd:83
+msgid "Sugestão nova de {nome}, esperando a sua decisão, em Administração, Sugestões dos moderadores."
+msgstr "{nome} 有新建议，等待你决定，在“管理”“版主建议”中。"
+
+#: scripts/server/server_ranking.gd:188
+msgid "Muitos pedidos seguidos. Espere alguns segundos."
+msgstr "连续请求过多。请等几秒。"
+
+#: scripts/server/server_ranking.gd:204
+msgid "Só quem tem conta aparece no ranking."
+msgstr "只有登录账号的人才会出现在排位榜上。"
+
+#: scripts/server/server_room.gd:136
+msgid "A sala foi fechada."
+msgstr "房间已关闭。"
+
+#: scripts/server/server_room.gd:318
+msgid "Você é o dono da sala do torneio."
+msgstr "你是赛事房间的房主。"
+
+#: scripts/server/server_room.gd:318 scripts/server/server_room_owner.gd:239
+msgid "Você é o novo dono da sala. Agora as regras são suas."
+msgstr "你成为新的房主。现在规则由你定。"
+
+#: scripts/server/server_room.gd:354
+msgid "{nome}, administrador,"
+msgstr "{nome}，管理员，"
+
+#: scripts/server/server_room.gd:354
+msgid "{nome}, moderador do servidor,"
+msgstr "{nome}，服务器版主，"
+
+#: scripts/server/server_room.gd:355
+msgid "{who} entrou na sala, no {team}."
+msgstr "{who} 以 {team} 身份进入房间。"
+
+#: scripts/server/server_room.gd:385 scripts/server/server_room_owner.gd:250
+msgid "Você está travado pelo dono da sala."
+msgstr "你已被房主锁定。"
+
+#: scripts/server/server_room.gd:412 scripts/server/server_room.gd:420 scripts/server/server_room.gd:425
+msgid "Só o dono da sala faz isso."
+msgstr "只有房主才能执行此操作。"
+
+#: scripts/server/server_room.gd:448
+msgid "{nome} deixou de ser administrador."
+msgstr "{nome} 已不再是管理员。"
+
+#: scripts/server/server_room.gd:450
+msgid "{nome} deixou de ser moderador do servidor."
+msgstr "{nome} 已不再是服务器版主。"
+
+#: scripts/server/server_room.gd:473
+msgid "Um administrador tirou você da sala."
+msgstr "管理员将你移出了房间。"
+
+#: scripts/server/server_room.gd:509
+msgid "{name} caiu. {news}"
+msgstr "{name} 掉线了。{news}"
+
+#: scripts/server/server_room.gd:510
+msgid "{name} caiu."
+msgstr "{name} 掉线了。"
+
+#: scripts/server/server_room.gd:517
+msgid "Ninguém está jogando agora. A partida fica parada, esperando quem saiu voltar."
+msgstr "现在没人在玩。比赛暂停，等待离开的人回来。"
+
+#: scripts/server/server_room.gd:520
+msgid "Ninguém está jogando agora. A partida do torneio fica parada até {rejoin_grace_s} segundos, esperando quem caiu voltar."
+msgstr "现在没人在玩。赛事比赛将暂停，最多 {rejoin_grace_s} 秒，等待掉线的人回来。"
+
+#: scripts/server/server_room_chat.gd:55
+msgid "{name} é administrador do servidor: você não pode silenciar."
+msgstr "{name} 是服务器管理员：你不能禁言。"
+
+#: scripts/server/server_room_chat.gd:67
+msgid "Pelo cargo de moderador você não pode fazer isso com {name}."
+msgstr "以版主身份，你不能对 {name} 执行此操作。"
+
+#: scripts/server/server_room_chat.gd:114
+msgid "Agora todos na sala podem convidar."
+msgstr "现在房间内所有人都可以邀请。"
+
+#: scripts/server/server_room_chat.gd:114
+msgid "Agora só o dono e a administração convidam."
+msgstr "现在只有房主和管理组可以邀请。"
+
+#: scripts/server/server_room_cup.gd:32
+msgid "Esta sala não é de torneio."
+msgstr "此房间不是赛事房间。"
+
+#: scripts/server/server_room_cup.gd:41
+msgid "Só o dono da sala cuida do torneio."
+msgstr "只有房主能管理赛事。"
+
+#: scripts/server/server_room_cup.gd:44
+msgid "A partida está em andamento. Espere ela acabar."
+msgstr "比赛正在进行。请等它结束。"
+
+#: scripts/server/server_room_cup.gd:55
+msgid "Ninguém com vaga ainda"
+msgstr "还没有人占位"
+
+#: scripts/server/server_room_cup.gd:55
+msgid "1 pessoa com vaga"
+msgstr "1 人占位"
+
+#: scripts/server/server_room_cup.gd:55
+msgid "{here} pessoas com vaga"
+msgstr "{here} 人占位"
+
+#: scripts/server/server_room_match.gd:113
+msgid "A partida continua."
+msgstr "比赛继续。"
+
+#: scripts/server/server_room_match.gd:118
+msgid "Partida interrompida: quem jogava não voltou. Ela continua faltando jogar."
+msgstr "比赛中断：参赛者没有回来。该场仍为未赛。"
+
+#: scripts/server/server_room_owner.gd:7
+msgid "jogadores por time"
+msgstr "每队人数"
+
+#: scripts/server/server_room_owner.gd:7
+msgid "duração de cada tempo"
+msgstr "每半场时长"
+
+#: scripts/server/server_room_owner.gd:7
+msgid "encerramento da partida"
+msgstr "比赛结束方式"
+
+#: scripts/server/server_room_owner.gd:7
+msgid "número de gols"
+msgstr "进球数"
+
+#: scripts/server/server_room_owner.gd:8
+msgid "dificuldade dos bots"
+msgstr "电脑难度"
+
+#: scripts/server/server_room_owner.gd:8
+msgid "disputa de pênaltis"
+msgstr "点球大战"
+
+#: scripts/server/server_room_owner.gd:8
+msgid "escolha do cobrador"
+msgstr "主罚者选择"
+
+#: scripts/server/server_room_owner.gd:9
+msgid "bots com nomes"
+msgstr "电脑球员使用名字"
+
+#: scripts/server/server_room_owner.gd:42
+msgid "O dono fechou a sala."
+msgstr "房主关闭了房间。"
+
+#: scripts/server/server_room_owner.gd:53
+msgid "A sala agora é privada, com a senha nova."
+msgstr "房间现已设为私密，使用新密码。"
+
+#: scripts/server/server_room_owner.gd:53
+msgid "A sala agora é pública, sem senha."
+msgstr "房间现已公开，无密码。"
+
+#: scripts/server/server_room_owner.gd:55
+msgid "A sala agora é privada."
+msgstr "房间现已设为私密。"
+
+#: scripts/server/server_room_owner.gd:55
+msgid "A sala agora é pública."
+msgstr "房间现已公开。"
+
+#: scripts/server/server_room_owner.gd:61
+msgid "As regras só mudam na sala, não durante a partida."
+msgstr "规则只能在房间内修改，比赛中不能改。"
+
+#: scripts/server/server_room_owner.gd:82 scripts/server/server_room_ranked.gd:97
+msgid "O dono mudou: {news}."
+msgstr "房主已变更：{news}。"
+
+#: scripts/server/server_room_owner.gd:88
+msgid "ligada"
+msgstr "开启"
+
+#: scripts/server/server_room_owner.gd:88
+msgid "desligada"
+msgstr "关闭"
+
+#: scripts/server/server_room_owner.gd:90
+msgid "por gols"
+msgstr "按进球"
+
+#: scripts/server/server_room_owner.gd:90
+msgid "por tempo"
+msgstr "按时间"
+
+#: scripts/server/server_room_owner.gd:105
+msgid "{name} não está no {team}."
+msgstr "{name} 不在 {team}。"
+
+#: scripts/server/server_room_owner.gd:148
+msgid "O dono travou a sala: ninguém troca de time até ele destravar."
+msgstr "房主锁定了房间：在他解锁前，任何人都不能换队。"
+
+#: scripts/server/server_room_owner.gd:149
+msgid "O dono destravou a sala: todos podem trocar de time."
+msgstr "房主解锁了房间：所有人可以换队。"
+
+#: scripts/server/server_room_owner.gd:156
+msgid "{name} é administrador do servidor: você não pode travar nem expulsar."
+msgstr "{name} 是服务器管理员：你不能锁定或踢出。"
+
+#: scripts/server/server_room_owner.gd:165
+msgid "Você foi travado pelo dono: não troca de time nem de posição, nem marca pronto."
+msgstr "你被房主锁定：不能换队、不能换位置，也不能标记就绪。"
+
+#: scripts/server/server_room_owner.gd:166
+msgid "{nome} foi travado pelo dono."
+msgstr "{nome} 被房主锁定。"
+
+#: scripts/server/server_room_owner.gd:197
+msgid "O dono expulsou você da sala."
+msgstr "房主将你移出了房间。"
+
+#: scripts/server/server_room_owner.gd:212
+msgid "Ainda falta marcar pronto: {waiting}."
+msgstr "还有人未标记就绪：{waiting}。"
+
+#: scripts/server/server_room_owner.gd:215
+msgid "Ninguém ocupa vaga ainda."
+msgstr "还没有人占位。"
+
+#: scripts/server/server_room_owner.gd:240
+msgid "{name} é o novo dono da sala."
+msgstr "{name} 是新的房主。"
+
+#: scripts/server/server_room_owner.gd:252
+msgid "A sala está travada pelo dono."
+msgstr "房间已被房主锁定。"
+
+#: scripts/server/server_room_owner.gd:263
+msgid "Os times estão travados: a partida vai começar. Para mudar, desmarque pronto."
+msgstr "队伍已锁定：比赛即将开始。要更改，请取消就绪。"
+
+#: scripts/server/server_room_owner.gd:275
+msgid "No torneio o seu time é o do cadastro; não dá para trocar."
+msgstr "赛事中你的球队以登记为准，不能更换。"
+
+#: scripts/server/server_room_owner.gd:291
+msgid "O dono te moveu para {where}."
+msgstr "房主将你移到 {where}。"
+
+#: scripts/server/server_room_owner.gd:292
+msgid "O dono moveu {name} para {where}."
+msgstr "房主将 {name} 移到 {where}。"
+
+#: scripts/server/server_room_owner.gd:306
+msgid "O dono te moveu para espectador."
+msgstr "房主将你移到观战席。"
+
+#: scripts/server/server_room_owner.gd:307
+msgid "O dono moveu {name} para espectador."
+msgstr "房主将 {name} 移到观战席。"
+
+#: scripts/server/server_room_ranked.gd:40
+msgid "Todos prontos. A partida ranqueada começa em {n} segundos. Os times estão travados."
+msgstr "全部就绪。排位赛将在 {n} 秒后开始。队伍已锁定。"
+
+#: scripts/server/server_room_ranked.gd:43 scripts/server/server_room_ranked.gd:56
+msgid "A contagem parou. A partida começa quando todos marcarem pronto."
+msgstr "倒计时已停止。所有人标记就绪后比赛开始。"
+
+#: scripts/server/server_room_ranked.gd:68
+msgid "Os times estão travados: a partida vai começar."
+msgstr "队伍已锁定：比赛即将开始。"
+
+#: scripts/server/server_room_ranked.gd:79
+msgid "Na sala ranqueada, a partida começa sozinha quando todos marcam pronto."
+msgstr "排位房间中，所有人标记就绪后比赛会自动开始。"
+
+#: scripts/server/server_room_ranked.gd:81 scripts/server/server_room_ranked.gd:90
+msgid "Na sala ranqueada isto é fixo: o dono escolhe só o tamanho dos times."
+msgstr "排位房间中此项固定：房主只能选择队伍人数。"
+
+#: scripts/server/server_room_ranked.gd:114
+msgid "{name} saiu da partida ranqueada. Se não voltar em 1 minuto, perde."
+msgstr "{name} 离开了排位赛。1 分钟内不回来判负。"
+
+#: scripts/server/server_room_ranked.gd:139
+msgid "{name} não volta mais: derrota por abandono. Um bot fica no lugar."
+msgstr "{name} 不会再回来：判负。由电脑球员顶替。"
+
+#: scripts/server/server_social.gd:71
+msgid "Você já denunciou isso."
+msgstr "你已经举报过此项。"
+
+#: scripts/server/server_social.gd:86
+msgid "O servidor não conseguiu guardar a denúncia. Tente mais tarde."
+msgstr "服务器无法保存举报。请稍后再试。"
+
+#: scripts/server/server_social.gd:96
+msgid "Denúncia enviada. A administração vai ver. Obrigado."
+msgstr "举报已发送。管理组会查看。谢谢。"
+
+#: scripts/server/server_social.gd:138 scripts/server/server_social.gd:465
+msgid "O chat do servidor está desligado."
+msgstr "服务器聊天已关闭。"
+
+#: scripts/server/server_social.gd:216
+msgid "Você já está na sala."
+msgstr "你已在房间中。"
+
+#: scripts/server/server_social.gd:218
+msgid "{name} já está na sala."
+msgstr "{name} 已在房间中。"
+
+#: scripts/server/server_social.gd:220
+msgid "Você foi silenciado: não dá para convidar."
+msgstr "你已被禁言：无法邀请。"
+
+#: scripts/server/server_social.gd:222
+msgid "A sala está travada. Destrave para convidar."
+msgstr "房间已锁定。请解锁后再邀请。"
+
+#: scripts/server/server_social.gd:237
+msgid "Espere {n} segundo para convidar de novo."
+msgstr "请等 {n} 秒后再邀请。"
+
+#: scripts/server/server_social.gd:242
+msgid "Convite enviado a {name}."
+msgstr "已向 {name} 发送邀请。"
+
+#: scripts/server/server_social.gd:278
+msgid "{name} recusou o convite."
+msgstr "{name} 拒绝了邀请。"
+
+#: scripts/server/server_social.gd:283
+msgid "A sala do convite foi fechada."
+msgstr "邀请的房间已关闭。"
+
+#: scripts/server/server_social.gd:288
+msgid "Você já está nessa sala."
+msgstr "你已在该房间中。"
+
+#: scripts/server/server_social.gd:293
+msgid "Você está numa partida. Aceite quando ela acabar."
+msgstr "你正在比赛中。比赛结束后再接受。"
+
+#: scripts/server/server_social.gd:295
+msgid "A sala do convite está travada."
+msgstr "邀请的房间已锁定。"
+
+#: scripts/server/server_social.gd:298
+msgid "A sala do convite está cheia."
+msgstr "邀请的房间已满。"
+
+#: scripts/server/server_social.gd:312
+msgid "{name} aceitou o convite."
+msgstr "{name} 接受了邀请。"
+
+#: scripts/server/server_social.gd:355
+msgid "A lista de amigos é só para quem tem conta."
+msgstr "好友列表仅限已登录账号的用户。"
+
+#: scripts/server/server_social.gd:372
+msgid "Essa pessoa não está no servidor numa conta."
+msgstr "此人未以账号身份在服务器上。"
+
+#: scripts/server/server_social.gd:375
+msgid "Você não pode ser seu próprio amigo na lista."
+msgstr "不能把自己加为好友。"
+
+#: scripts/server/server_social.gd:382
+msgid "Pedidos de amizade demais. Espere um minuto."
+msgstr "好友申请过多。请等一分钟。"
+
+#: scripts/server/server_social.gd:387
+msgid "{name} já está na sua lista de amigos."
+msgstr "{name} 已在你的好友列表中。"
+
+#: scripts/server/server_social.gd:389 scripts/server/server_social.gd:404
+msgid "A lista de amigos está cheia."
+msgstr "好友列表已满。"
+
+#: scripts/server/server_social.gd:392 scripts/server/server_social.gd:407
+msgid "Agora você e {name} são amigos."
+msgstr "你和 {name} 现在是好友了。"
+
+#: scripts/server/server_social.gd:393 scripts/server/server_social.gd:408
+msgid "{name} aceitou a sua amizade."
+msgstr "{name} 接受了你的好友申请。"
+
+#: scripts/server/server_social.gd:395 scripts/server/server_social.gd:398
+msgid "Pedido de amizade enviado."
+msgstr "好友申请已发送。"
+
+#: scripts/server/server_social.gd:396
+msgid "{name} pediu para ser seu amigo. Veja em Amigos."
+msgstr "{name} 请求加你为好友。请在“好友”中查看。"
+
+#: scripts/server/server_social.gd:402 scripts/server/server_social.gd:413
+msgid "Esse pedido não existe mais."
+msgstr "该申请已不存在。"
+
+#: scripts/server/server_social.gd:411
+msgid "Pedido recusado."
+msgstr "申请已拒绝。"
+
+#: scripts/server/server_social.gd:416
+msgid "{name} saiu da sua lista de amigos."
+msgstr "{name} 已将你从好友列表中移除。"
+
+#: scripts/server/server_social.gd:418
+msgid "Essa pessoa não está na sua lista de amigos."
+msgstr "此人不在你的好友列表中。"
+
+#: scripts/server/server_tournament.gd:17
+msgid "O dono da sala ainda não escolheu a partida do torneio. Quando ele escolher, quem é dos times da partida entra sozinho no time."
+msgstr "房主还没有选择赛事比赛。选定后，属于参赛球队的人会自动加入对应球队。"
+
+#: scripts/server/server_tournament.gd:39
+msgid "O cadastro do torneio não serve. Confira os times e as fases."
+msgstr "赛事登记无效。请检查球队和阶段。"
+
+#: scripts/server/server_tournament.gd:47
+msgid "{p} está cadastrado em dois times: {key} e {name}."
+msgstr "{p} 同时登记在两支球队中：{key} 和 {name}。"
+
+#: scripts/server/server_tournament.gd:62
+msgid "Você já tem {mine} torneios salvos no servidor. Apague um para criar outro."
+msgstr "你在服务器上已有 {mine} 个赛事存档。请删除一个再创建。"
+
+#: scripts/server/server_tournament.gd:65
+msgid "O servidor não tem lugar para mais torneios salvos agora."
+msgstr "服务器当前没有空间保存更多赛事。"
+
+#: scripts/server/server_tournament.gd:69
+msgid "Você já tem um torneio salvo com o nome {title}. Continue esse ou escolha outro nome."
+msgstr "你已有名为 {title} 的赛事存档。请继续该赛事或换一个名称。"
+
+#: scripts/server/server_tournament.gd:74
+msgid "O servidor não conseguiu gravar o torneio."
+msgstr "服务器无法保存赛事。"
+
+#: scripts/server/server_tournament.gd:153
+msgid "Seu nome, {name}, não está cadastrado no torneio. Entre com o nome igual ao do cadastro."
+msgstr "你的名字 {name} 没有登记在赛事中。请用与登记一致的名字进入。"
+
+#: scripts/server/server_tournament.gd:181
+msgid "Essa partida não está mais pendente."
+msgstr "该场比赛已不再待赛。"
+
+#: scripts/server/server_tournament.gd:199
+msgid "Resultado guardado: {i}. {standing_text}"
+msgstr "结果已保存：{i}。{standing_text}"
+
+#: scripts/server/server_tournament.gd:206
+msgid "Torneio terminado! Campeão: {pod}."
+msgstr "赛事结束！冠军：{pod}。"
+
+#: scripts/server/server_tournament.gd:206
+msgid "Torneio terminado!"
+msgstr "赛事结束！"
+
+#: scripts/server/server_tournament.gd:208
+msgid "Falta 1 partida marcada."
+msgstr "还剩 1 场待赛。"
+
+#: scripts/server/server_tournament.gd:208
+msgid "Faltam {left} partidas marcadas."
+msgstr "还剩 {left} 场待赛。"
+
+#: scripts/server/server_tournament.gd:218
+msgid "Essa partida não existe."
+msgstr "该场比赛不存在。"
+
+#: scripts/server/server_tournament.gd:220
+msgid "Esse time não existe."
+msgstr "该球队不存在。"
+
+#: scripts/server/server_tournament.gd:229
+msgid "Partida do torneio: {i}. Na sala, o Time azul será {home} e o Time vermelho, {away}."
+msgstr "赛事比赛：{i}。在房间中，蓝队为 {home}，红队为 {away}。"
+
+#: scripts/server/server_tournament.gd:238
+msgid "Vitória por ausência registrada: {i}. {standing_text}"
+msgstr "缺席判胜已记录：{i}。{standing_text}"
+
+#: scripts/server/server_tournament.gd:241
+msgid "Essa partida ainda não foi jogada."
+msgstr "该场比赛尚未进行。"
+
+#: scripts/server/server_tournament.gd:245
+msgid "Partida anulada: {label}. Ela volta a faltar jogar."
+msgstr "比赛已取消：{label}。该场重新变为未赛。"
+
+#: scripts/server/server_tournament.gd:250
+msgid "Esse time já tem jogadores demais."
+msgstr "该球队人数已满。"
+
+#: scripts/server/server_tournament.gd:254
+msgid "{name} entrou no time {t}."
+msgstr "{name} 加入了 {t} 队。"
+
+#: scripts/server/server_tournament.gd:257 scripts/server/server_tournament.gd:262
+msgid "Esse jogador não está no time."
+msgstr "该球员不在球队中。"
+
+#: scripts/server/server_tournament.gd:259
+msgid "{name} saiu do time {t}."
+msgstr "{name} 离开了 {t} 队。"
+
+#: scripts/server/server_tournament.gd:266
+msgid "{name} agora se chama {valor}."
+msgstr "{name} 现在改名为 {valor}。"
+
+#: scripts/server/server_tournament.gd:271
+msgid "O time agora se chama {new_name}."
+msgstr "球队现在改名为 {new_name}。"
+
+#: scripts/server/server_tournament.gd:276
+msgid "Regras do torneio guardadas: desempate e vitória por ausência."
+msgstr "赛事规则已保存：决胜顺序和缺席判胜。"
+
+#: scripts/server/server_tournament.gd:278
+msgid "Comando de torneio desconhecido."
+msgstr "未知的赛事指令。"
+
+#: scripts/server/server_tournament.gd:293
+msgid "Há gol de quem não é de um dos times da partida."
+msgstr "有非参赛球队球员的进球记录。"
+
+#: scripts/server/server_tournament.gd:306
+msgid "Placar guardado: {i}. {standing_text}"
+msgstr "比分已保存：{i}。{standing_text}"
+
 #: scripts/ui/controls_menu.gd:9
 msgid "Andar e correr"
 msgstr "移动与奔跑"
@@ -8687,6 +10471,14 @@ msgstr "就绪"
 #: scripts/visual/menu_view.gd:562
 msgid "AGUARDANDO"
 msgstr "等待中"
+
+#: scripts/core/i18n.gd
+msgid "{inicio} e {fim}"
+msgstr "{inicio} 和 {fim}"
+
+#: scripts/core/i18n.gd
+msgid "{dia}/{mes}/{ano}"
+msgstr "{dia}/{mes}/{ano}"
 
 #: data/estilos.txt:42
 msgid "Sufoco"
