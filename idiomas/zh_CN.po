@@ -1,5 +1,5 @@
 # Simplified Chinese translation for Lance
-# Generated for the volunteer localization project; see COVERAGE.md
+# Generated for the volunteer localization project; see TRANSLATION.md
 msgid ""
 msgstr ""
 "Language: zh_CN\n"
@@ -226,7 +226,7 @@ msgstr "南美杯；欧洲杯；非洲国家杯；亚洲杯；北美洲杯"
 
 #: scripts/core/career.gd:97
 msgid "Mundial Sub-20"
-msgstr "U20 世界杯"
+msgstr "世青赛"
 
 #: scripts/core/career.gd:97
 msgid "Olimpíadas"
@@ -246,15 +246,15 @@ msgstr "最佳新人"
 
 #: scripts/core/career.gd:329
 msgid "R$ {n} mil"
-msgstr "R$ {n} 千"
+msgstr "{n} 千雷亚尔"
 
 #: scripts/core/career.gd:332
 msgid "milhão"
-msgstr "百万"
+msgstr "百万雷亚尔"
 
 #: scripts/core/career.gd:332
 msgid "milhões"
-msgstr "百万"
+msgstr "百万雷亚尔"
 
 #: scripts/core/career.gd:336 scripts/net/lobby_ranking.gd:82 scripts/ui/skills_menu.gd:55
 msgid "goleiro"
@@ -566,7 +566,7 @@ msgstr "较早阶段"
 
 #: scripts/core/career_close.gd:322
 msgid "habilidade, dos que estavam livres"
-msgstr "能力，从自由身中选"
+msgstr "能力，从待业者中挑选"
 
 #: scripts/core/career_extras.gd:12
 msgid "preparador físico"
@@ -794,11 +794,11 @@ msgstr "赛季中期与{club_name}签约！月薪 {salary}，{temporadas}。原�
 
 #: scripts/core/career_nations.gd:213 scripts/core/career_nations.gd:213
 msgid "{name} Sub-20"
-msgstr "{name} U20"
+msgstr "{name}青年队"
 
 #: scripts/core/career_nations.gd:214 scripts/core/career_nations.gd:214
 msgid "{name} Olímpico"
-msgstr "{name} 国奥"
+msgstr "{name}国奥队"
 
 #: scripts/core/career_player.gd:59
 msgid "No {nome} você joga de {kind}"
@@ -1582,7 +1582,7 @@ msgstr "精通：某项技能达到 3 点后，会获得专属能力。传球：
 
 #: scripts/core/features.gd:42 scripts/ui/help_menu.gd:58
 msgid "Falta perigosa, até uns 26 metros: o outro time faz barreira a 9 metros. A mira soa abafada com a barreira ou o goleiro na frente. Procure o canto limpo, ou, com 3 de Finalização, segure J até o bipe agudo para chutar por cima."
-msgstr "危险任意球，约 26 米以内：对方在 9 米处排人墙。人墙或门将挡在前面时，准星声音发闷。找空当，或在射门 3 点时按住 J 到高音提示，吊过人墙射门。"
+msgstr "危险任意球，约 26 米以内：对方在 9 米处排人墙。人墙或门将挡在前面时，准星声音发闷。找空当；射门达到 3 点后，也可按住 J 直到高音提示，吊过人墙射门。"
 
 #: scripts/core/features.gd:43
 msgid "Falta perigosa, até uns 26 metros: o outro time faz barreira a 9 metros. A mira soa abafada com a barreira ou o goleiro na frente. Procure o canto limpo, ou segure J até o bipe agudo para chutar por cima."
@@ -1594,7 +1594,7 @@ msgstr "16 到 25 米的危险任意球，左右两侧轮换，三人人墙。�
 
 #: scripts/core/features.gd:45
 msgid "Faltas perigosas de 16 a 25 metros, de lados diferentes, com barreira de três. Mira abafada: barreira ou goleiro na frente. Procure o canto limpo, ou segure J até o bipe agudo para chutar por cima. Eu digo o resultado e os seus gols."
-msgstr "16 到 25 米的危险任意球，左右两侧轮换，三人人墙。准星发闷：人墙或门将挡在前面。找空当，或在射门 3 点时按住 J 到高音提示吊射。我会播报结果和你的进球。"
+msgstr "16 到 25 米的危险任意球，左右两侧轮换，三人人墙。准星发闷：人墙或门将挡在前面。找空当；射门达到 3 点后，也可按住 J 直到高音提示吊射。我会播报结果和你的进球。"
 
 #: scripts/core/features.gd:46
 msgid "Mira abafada: barreira ou goleiro na frente. Com 3 de Finalização, segure J até o bipe agudo para chutar por cima."
@@ -4766,7 +4766,7 @@ msgstr "该昵称已被保留。请换一个。"
 
 #: scripts/net/account_crypto.gd:160
 msgid "Esse e-mail não parece certo. Confira: nome, arroba, provedor, ponto com."
-msgstr "该邮箱格式不对。请检查：名称、@、域名、.com。"
+msgstr "该邮箱格式不对。请检查：用户名、@、域名和 .com 后缀。"
 
 #: scripts/net/account_crypto.gd:184
 msgid "A senha tem de ter de {valor} a {valor2} caracteres."
@@ -9442,7 +9442,7 @@ msgstr "永久消耗 {pontos}：{parts}。{left}"
 
 #: scripts/screens/career_menus.gd:743
 msgid "Ficam {n} livre."
-msgstr "剩余 {n} 点自由。"
+msgstr "还剩 {n} 点可自由分配。"
 
 #: scripts/screens/career_menus.gd:743
 msgid "Todos os pontos serão distribuídos."
@@ -9466,7 +9466,7 @@ msgstr "已用 {n} 点"
 
 #: scripts/screens/career_menus.gd:759
 msgid "Ficaram {n} livre."
-msgstr "剩余 {n} 点自由。"
+msgstr "还剩 {n} 点可自由分配。"
 
 #: scripts/screens/career_menus.gd:759
 msgid "Todos os pontos distribuídos."
@@ -9522,7 +9522,7 @@ msgstr "目前的国家队阵容：{squad}。"
 
 #: scripts/screens/career_menus.gd:824
 msgid "Seleções de base: nesta temporada não tem torneio. O Mundial Sub-20 é nas temporadas ímpares e as Olimpíadas, a cada 4 (2, 6, 10...)."
-msgstr "青年国家队：本赛季没有赛事。U20 世界杯在奇数赛季举行，奥运会在每 4 个赛季（第 2、6、10……）。"
+msgstr "青年国家队：本赛季没有赛事。世青赛在奇数赛季举行，奥运会在每 4 个赛季（第 2、6、10……）。"
 
 #: scripts/screens/career_menus.gd:828
 msgid "{name} nesta temporada, até {limit} anos: você já passou da idade."
