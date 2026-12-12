@@ -282,7 +282,8 @@ msgstr "{short}，{t}，{level}，{t2}。月薪 {salary}，合同 {temporadas}�
 
 #: scripts/core/career.gd:360 scripts/core/career_close.gd:140 scripts/core/career_close.gd:144
 msgid "{n} temporada"
-msgstr "{n} 个赛季"
+msgid_plural "{n} temporadas"
+msgstr[0] "{n} 个赛季"
 
 #: scripts/core/career.gd:360 scripts/screens/career_menus.gd:1023
 msgid ". Posição: {posicao}"
@@ -326,7 +327,8 @@ msgstr "你出场 {partidas}"
 
 #: scripts/core/career_close.gd:29 scripts/core/career_extras.gd:463 scripts/core/career_season.gd:489
 msgid "{n} partida"
-msgstr "{n} 场"
+msgid_plural "{n} partidas"
+msgstr[0] "{n} 场"
 
 #: scripts/core/career_close.gd:31
 msgid ", com {defesas3}, {gols} e {jogos} sem sofrer gol"
@@ -334,15 +336,18 @@ msgstr "，完成 {defesas3}、{gols}，{jogos} 场零封"
 
 #: scripts/core/career_close.gd:31 scripts/core/tournament.gd:809 scripts/match/match_summary.gd:163
 msgid "{n} defesa"
-msgstr "{n} 次扑救"
+msgid_plural "{n} defesas"
+msgstr[0] "{n} 次扑救"
 
 #: scripts/core/career_close.gd:31 scripts/screens/career_menus.gd:689
 msgid "{n} gol sofrido"
-msgstr "{n} 个失球"
+msgid_plural "{n} gols sofridos"
+msgstr[0] "{n} 个失球"
 
 #: scripts/core/career_close.gd:31 scripts/core/career_close.gd:41 scripts/core/career_close.gd:44
 msgid "{n} jogo"
-msgstr "{n} 场"
+msgid_plural "{n} jogos"
+msgstr[0] "{n} 场"
 
 #: scripts/core/career_close.gd:33
 msgid ", com {gols3} e {assistencias}"
@@ -350,11 +355,13 @@ msgstr "，打进 {gols3}，助攻 {assistencias}"
 
 #: scripts/core/career_close.gd:33 scripts/core/career_close.gd:41 scripts/core/career_close.gd:44
 msgid "{n} gol"
-msgstr "{n} 球"
+msgid_plural "{n} gols"
+msgstr[0] "{n} 球"
 
 #: scripts/core/career_close.gd:33 scripts/core/tournament.gd:776 scripts/match/match_summary.gd:169
 msgid "{n} assistência"
-msgstr "{n} 次助攻"
+msgid_plural "{n} assistências"
+msgstr[0] "{n} 次助攻"
 
 #: scripts/core/career_close.gd:35
 msgid ". Nota média {season_rating}"
@@ -410,7 +417,8 @@ msgstr "你获得 {pontos} 点能力值可分配。"
 
 #: scripts/core/career_close.gd:83 scripts/core/tournament.gd:823 scripts/net/lobby_ranking.gd:86
 msgid "{n} ponto"
-msgstr "{n} 点"
+msgid_plural "{n} pontos"
+msgstr[0] "{n} 点"
 
 #: scripts/core/career_close.gd:85
 msgid "Você já está no máximo de {num} pontos."
@@ -466,7 +474,8 @@ msgstr "转会窗口开启：{propostas}{abroad}。"
 
 #: scripts/core/career_close.gd:146 scripts/core/career_extras.gd:542 scripts/screens/career_menus.gd:273
 msgid "{n} proposta"
-msgstr "{n} 份报价"
+msgid_plural "{n} propostas"
+msgstr[0] "{n} 份报价"
 
 #: scripts/core/career_close.gd:146
 msgid ", {n} de fora"
@@ -906,7 +915,8 @@ msgstr " 还需 {partidas} 才能复出。"
 
 #: scripts/core/career_season.gd:516
 msgid "{n} rodada sem você em campo, sorteada."
-msgstr "第 {n} 轮你未上场，随机产生。"
+msgid_plural "{n} rodadas sem você em campo, sorteadas."
+msgstr[0] "你未上场的 {n} 轮已随机安排。"
 
 #: scripts/core/career_season.gd:518
 msgid " Você foi convocado: {short}!"
@@ -1142,7 +1152,8 @@ msgstr "进球。"
 
 #: scripts/core/championship.gd:985
 msgid "{n} gol contra."
-msgstr "{n} 个乌龙球。"
+msgid_plural "{n} gols contra."
+msgstr[0] "{n} 个乌龙球。"
 
 #: scripts/core/controls.gd:14
 msgid "Andar para cima (para o ataque)"
@@ -1622,7 +1633,8 @@ msgstr "按进球"
 
 #: scripts/core/match_end.gd:37 scripts/match/match_clock.gd:94 scripts/match/match_stats.gd:525
 msgid "{n} minuto"
-msgstr "{n} 分钟"
+msgid_plural "{n} minutos"
+msgstr[0] "{n} 分钟"
 
 #: scripts/core/match_end.gd:38 scripts/screens/tournament_menus.gd:348 scripts/screens/tournament_menus.gd:348
 msgid "{n} minutos"
@@ -2122,11 +2134,13 @@ msgstr "传球最多"
 
 #: scripts/core/tournament.gd:785 scripts/match/match_summary.gd:172
 msgid "{n} drible"
-msgstr "{n} 次过人"
+msgid_plural "{n} dribles"
+msgstr[0] "{n} 次过人"
 
 #: scripts/core/tournament.gd:785
 msgid "{n} passe"
-msgstr "{n} 次传球"
+msgid_plural "{n} passes"
+msgstr[0] "{n} 次传球"
 
 #: scripts/core/tournament.gd:795
 msgid "Melhor jogador"
@@ -2194,7 +2208,8 @@ msgstr "，双循环"
 
 #: scripts/core/tournament_markdown.gd:32 scripts/screens/tournament_menus.gd:263
 msgid ", passa {n}"
-msgstr "，出线 {n} 支"
+msgid_plural ", passam {n}"
+msgstr[0] "，出线 {n} 支"
 
 #: scripts/core/tournament_markdown.gd:34
 msgid "mata-mata com ida e volta"
@@ -2206,7 +2221,8 @@ msgstr "已结束"
 
 #: scripts/core/tournament_markdown.gd:41
 msgid "Em andamento: {n} partida por jogar"
-msgstr "进行中：还有 {n} 场未赛"
+msgid_plural "Em andamento: {n} partidas por jogar"
+msgstr[0] "进行中：还有 {n} 场未赛"
 
 #: scripts/core/tournament_markdown.gd:43
 msgid ", e fases ainda por montar"
@@ -2249,32 +2265,39 @@ msgid "Pts"
 msgstr "积分"
 
 #: scripts/core/tournament_markdown.gd:66
+msgctxt "tabela"
 msgid "J"
 msgstr "场次"
 
 #: scripts/core/tournament_markdown.gd:66
+msgctxt "tabela"
 msgid "V"
 msgstr "胜"
 
 #: scripts/core/tournament_markdown.gd:66
+msgctxt "tabela"
 msgid "E"
 msgstr "平"
 
 #: scripts/core/tournament_markdown.gd:66
+msgctxt "tabela"
 msgid "D"
 msgstr "负"
 
 #: scripts/core/tournament_markdown.gd:66
+msgctxt "tabela"
 msgid "GP"
 msgstr "进球"
 
 #: scripts/core/tournament_markdown.gd:66
+msgctxt "tabela"
 msgid "GC"
 msgstr "失球"
 
 #: scripts/core/tournament_markdown.gd:66
+msgctxt "tabela"
 msgid "SG"
-msgstr "净胜"
+msgstr "净胜球"
 
 #: scripts/core/tournament_markdown.gd:68
 msgid "\n✔ = classificado ({passam} por grupo)\n"
@@ -3150,7 +3173,8 @@ msgstr "禁区左侧"
 
 #: scripts/match/match_clock.gd:96 scripts/match/match_stats.gd:522 scripts/match/training_narrator.gd:1149
 msgid "{n} segundo"
-msgstr "{n} 秒"
+msgid_plural "{n} segundos"
+msgstr[0] "{n} 秒"
 
 #: scripts/match/match_stats.gd:370
 msgid "Defesas: {n}, {encaixes}"
@@ -3158,7 +3182,8 @@ msgstr "扑救：{n}，{encaixes}"
 
 #: scripts/match/match_stats.gd:370
 msgid "{n} encaixe"
-msgstr "{n} 次稳稳接住"
+msgid_plural "{n} encaixes"
+msgstr[0] "{n} 次稳稳接住"
 
 #: scripts/match/match_stats.gd:371
 msgid "Gols sofridos: {n}"
@@ -3358,11 +3383,13 @@ msgstr "{quem}，下半场第 {minuto} 分钟"
 
 #: scripts/match/match_summary.gd:165
 msgid "{n} saída certa"
-msgstr "{n} 次成功出击"
+msgid_plural "{n} saídas certas"
+msgstr[0] "{n} 次成功出击"
 
 #: scripts/match/match_summary.gd:171
 msgid "{n} desarme"
-msgstr "{n} 次抢断"
+msgid_plural "{n} desarmes"
+msgstr[0] "{n} 次抢断"
 
 #: scripts/match/sim_shooting.gd:76
 msgid "direita"
@@ -3702,7 +3729,8 @@ msgstr "身后没有队友。"
 
 #: scripts/match/training_narrator.gd:307
 msgid "{n} segundo."
-msgstr "{n} 秒。"
+msgid_plural "{n} segundos."
+msgstr[0] "{n} 秒。"
 
 #: scripts/match/training_narrator.gd:310
 msgid "Você não escolheu. A vez é de {nome}."
@@ -3774,7 +3802,8 @@ msgstr "没体力了！稍等一下。"
 
 #: scripts/match/training_narrator.gd:359
 msgid "{n} segundo de acréscimo."
-msgstr "补时 {n} 秒。"
+msgid_plural "{n} segundos de acréscimo."
+msgstr[0] "补时 {n} 秒。"
 
 #: scripts/match/training_narrator.gd:361
 msgid "Falta um minuto no primeiro tempo."
@@ -3946,7 +3975,8 @@ msgstr "还不能铲球。"
 
 #: scripts/match/training_narrator.gd:503
 msgid "Carrinho ainda não, espere {n} segundo."
-msgstr "还不能铲球，等 {n} 秒。"
+msgid_plural "Carrinho ainda não, espere {n} segundos."
+msgstr[0] "还不能铲球，等 {n} 秒。"
 
 #: scripts/match/training_narrator.gd:505
 msgid "Você ainda está se recuperando."
@@ -4034,7 +4064,8 @@ msgstr "体力：{n}%。"
 
 #: scripts/match/training_narrator.gd:588
 msgid "Pênaltis: {placar}, depois de {n} cobrança."
-msgstr "点球：{placar}，已罚 {n} 轮。"
+msgid_plural "Pênaltis: {placar}, depois de {n} cobranças."
+msgstr[0] "点球：{placar}，已罚 {n} 次。"
 
 #: scripts/match/training_narrator.gd:589
 msgid "No tempo normal, empate."
@@ -4218,7 +4249,8 @@ msgstr "点球：你的球队 {a}，对手 {b}。"
 
 #: scripts/match/training_narrator.gd:716
 msgid "{n} jogador na barreira"
-msgstr "{n} 名球员排人墙"
+msgid_plural "barreira com {n}"
+msgstr[0] "{n} 名球员排人墙"
 
 #: scripts/match/training_narrator.gd:721
 msgid "Placar: {placar}."
@@ -4266,7 +4298,8 @@ msgstr "你在 {regiao}，距对方球门 {distancia}。"
 
 #: scripts/match/training_narrator.gd:774 scripts/match/training_narrator.gd:939
 msgid "{n} metro"
-msgstr "{n} 米"
+msgid_plural "{n} metros"
+msgstr[0] "{n} 米"
 
 #: scripts/match/training_narrator.gd:780
 msgid "à frente"
@@ -4938,7 +4971,8 @@ msgstr "延迟 {tempo}"
 
 #: scripts/net/feedback_info.gd:70 scripts/net/online_lobby.gd:436
 msgid "{n} milissegundo"
-msgstr "{n} 毫秒"
+msgid_plural "{n} milissegundos"
+msgstr[0] "{n} 毫秒"
 
 #: scripts/net/feedback_info.gd:73
 msgid "última partida: {partida}"
@@ -4962,7 +4996,8 @@ msgstr "优先级 {prioridade}"
 
 #: scripts/net/feedback_info.gd:103
 msgid "{n} pessoa relatou"
-msgstr "{n} 人报告"
+msgid_plural "{n} pessoas relataram"
+msgstr[0] "{n} 人报告"
 
 #: scripts/net/feedback_info.gd:105
 msgid "lido"
@@ -5046,7 +5081,8 @@ msgstr "你还没有发送过反馈。"
 
 #: scripts/net/feedback_menus.gd:153
 msgid "{n} feedback seu"
-msgstr "你的 {n} 条反馈"
+msgid_plural "{n} feedbacks seus"
+msgstr[0] "你的 {n} 条反馈"
 
 #: scripts/net/feedback_menus.gd:159 scripts/net/lobby_cup.gd:200 scripts/net/lobby_ranking.gd:255
 msgid "Carregando"
@@ -5594,7 +5630,8 @@ msgstr "还没有人占位。"
 
 #: scripts/net/lobby_cup.gd:125
 msgid "{n} pessoa com vaga."
-msgstr "{n} 人占位。"
+msgid_plural "{n} pessoas com vaga."
+msgstr[0] "{n} 人已占位。"
 
 #: scripts/net/lobby_cup.gd:139 scripts/server/server_tournament.gd:198
 msgid "Resultado não guardado. {err}"
@@ -5986,15 +6023,18 @@ msgstr "场上"
 
 #: scripts/net/lobby_ranking.gd:90 scripts/screens/cup_menus.gd:369 scripts/screens/tournament_menus.gd:444
 msgid "{n} vitória"
-msgstr "{n} 胜"
+msgid_plural "{n} vitórias"
+msgstr[0] "{n} 胜"
 
 #: scripts/net/lobby_ranking.gd:91 scripts/screens/cup_menus.gd:369 scripts/screens/tournament_menus.gd:444
 msgid "{n} empate"
-msgstr "{n} 平"
+msgid_plural "{n} empates"
+msgstr[0] "{n} 平"
 
 #: scripts/net/lobby_ranking.gd:91 scripts/screens/cup_menus.gd:370 scripts/screens/tournament_menus.gd:445
 msgid "{n} derrota"
-msgstr "{n} 负"
+msgid_plural "{n} derrotas"
+msgstr[0] "{n} 负"
 
 #: scripts/net/lobby_ranking.gd:95
 msgid "conta apagada"
@@ -6002,7 +6042,8 @@ msgstr "账号已删除"
 
 #: scripts/net/lobby_ranking.gd:100
 msgid "falta {n} partida para aparecer no ranking"
-msgstr "还需 {n} 场才能上榜"
+msgid_plural "faltam {n} partidas para aparecer no ranking"
+msgstr[0] "还需 {n} 场才能上榜"
 
 #: scripts/net/lobby_ranking.gd:110
 msgid "vitória"
@@ -6106,7 +6147,8 @@ msgstr "还没有人上榜。"
 
 #: scripts/net/lobby_ranking.gd:183
 msgid "{n} pessoa na tabela"
-msgstr "榜上 {n} 人"
+msgid_plural "{n} pessoas na tabela"
+msgstr[0] "榜上 {n} 人"
 
 #: scripts/net/lobby_ranking.gd:189 scripts/net/lobby_ranking.gd:261
 msgid "Ainda não jogou ranqueadas nesta temporada."
@@ -6122,7 +6164,8 @@ msgstr "还没有已结束的赛季。"
 
 #: scripts/net/lobby_ranking.gd:193
 msgid "{n} temporada encerrada"
-msgstr "{n} 个已结束的赛季"
+msgid_plural "{n} temporadas encerradas"
+msgstr[0] "{n} 个已结束的赛季"
 
 #: scripts/net/lobby_ranking.gd:212
 msgid "Ranking e estatísticas"
@@ -6398,7 +6441,8 @@ msgstr "被房主锁定"
 
 #: scripts/net/lobby_room.gd:77 scripts/net/lobby_room.gd:372
 msgid "{n} bot"
-msgstr "{n} 名电脑球员"
+msgid_plural "{n} bots"
+msgstr[0] "{n} 名电脑球员"
 
 #: scripts/net/lobby_room.gd:78 scripts/net/lobby_room.gd:92 scripts/net/lobby_server.gd:265
 msgid "ninguém"
@@ -6586,7 +6630,8 @@ msgstr "没有观战者"
 
 #: scripts/net/lobby_room.gd:255
 msgid "{n} espectador"
-msgstr "{n} 名观战者"
+msgid_plural "{n} espectadores"
+msgstr[0] "{n} 名观战者"
 
 #: scripts/net/lobby_room.gd:260
 msgid "Espectador: não precisa marcar pronto|Quem só assiste não espera ninguém nem é esperado"
@@ -6630,7 +6675,8 @@ msgstr "你是 {team} 的队长。"
 
 #: scripts/net/lobby_room.gd:334
 msgid "{n} pessoa na sala"
-msgstr "房间内 {n} 人"
+msgid_plural "{n} pessoas na sala"
+msgstr[0] "房间内 {n} 人"
 
 #: scripts/net/lobby_room.gd:339
 msgid "Espectadores: {nomes}."
@@ -6666,7 +6712,8 @@ msgstr "你在 {team} 的场上|按 1 到己方场上"
 
 #: scripts/net/lobby_room.gd:390 scripts/net/lobby_server.gd:268
 msgid "{n} vaga"
-msgstr "{n} 个空位"
+msgid_plural "{n} vagas"
+msgstr[0] "{n} 个空位"
 
 #: scripts/net/lobby_room.gd:390
 msgid "cheia"
@@ -6958,7 +7005,8 @@ msgstr "没有开放房间"
 
 #: scripts/net/lobby_server.gd:290
 msgid "{n} sala aberta"
-msgstr "{n} 个开放房间"
+msgid_plural "{n} salas abertas"
+msgstr[0] "{n} 个开放房间"
 
 #: scripts/net/lobby_server.gd:329
 msgid "Aviso do dia: {aviso}"
@@ -7198,7 +7246,8 @@ msgstr "房间聊天已关闭。"
 
 #: scripts/net/lobby_social.gd:67 scripts/net/lobby_social.gd:267 scripts/server/server_social.gd:143
 msgid "Espere {n} segundo para mandar outra mensagem."
-msgstr "请等 {n} 秒后再发送消息。"
+msgid_plural "Espere {n} segundos para mandar outra mensagem."
+msgstr[0] "请等 {n} 秒后再发送消息。"
 
 #: scripts/net/lobby_social.gd:91 scripts/net/lobby_social.gd:212
 msgid "Denunciar {nome}"
@@ -7290,11 +7339,13 @@ msgstr "已复制。"
 
 #: scripts/net/lobby_social.gd:312
 msgid "Na sala, {n} pessoa"
-msgstr "房间内 {n} 人"
+msgid_plural "Na sala, {n} pessoas"
+msgstr[0] "房间内 {n} 人"
 
 #: scripts/net/lobby_social.gd:334
 msgid "No servidor, {n} pessoa"
-msgstr "服务器上 {n} 人"
+msgid_plural "No servidor, {n} pessoas"
+msgstr[0] "服务器上 {n} 人"
 
 #: scripts/net/lobby_social.gd:350
 msgid "Convidar para a sala: {nome}|a pessoa entra sem digitar a senha. O convite vale 5 minutos"
@@ -7310,7 +7361,8 @@ msgstr "只有房主或管理员能邀请。"
 
 #: scripts/net/lobby_social.gd:381
 msgid "{n} convite recebido|Enter para aceitar ou recusar"
-msgstr "收到 {n} 个邀请|回车接受或拒绝"
+msgid_plural "{n} convites recebidos|Enter para aceitar ou recusar"
+msgstr[0] "收到 {n} 个邀请|回车接受或拒绝"
 
 #: scripts/net/lobby_social.gd:397
 msgid "{de}, sala {sala}"
@@ -7354,7 +7406,8 @@ msgstr "{de} 邀请你进入房间 {sala}。要回复，请在菜单中打开“
 
 #: scripts/net/lobby_social.gd:460
 msgid "Você tem {n} convite esperando resposta."
-msgstr "你有 {n} 个邀请等待回复。"
+msgid_plural "Você tem {n} convites esperando resposta."
+msgstr[0] "你有 {n} 个邀请等待回复。"
 
 #: scripts/net/lobby_social.gd:468
 msgid "Amigos. A lista é só para quem tem conta. Crie a sua em Minha conta, e depois peça amizade pela lista de jogadores online"
@@ -7418,7 +7471,8 @@ msgstr "不能举报自己。"
 
 #: scripts/net/lobby_social.gd:561 scripts/server/server_social.gd:80
 msgid "Espere {n} segundo para denunciar de novo."
-msgstr "请等 {n} 秒后再举报。"
+msgid_plural "Espere {n} segundos para denunciar de novo."
+msgstr[0] "请等 {n} 秒后再举报。"
 
 #: scripts/net/lobby_social.gd:566
 msgid "{de} denunciou {contra}."
@@ -7462,7 +7516,8 @@ msgstr "没有消息"
 
 #: scripts/net/message_buffers.gd:145
 msgid "{n} mensagem"
-msgstr "{n} 条消息"
+msgid_plural "{n} mensagens"
+msgstr[0] "{n} 条消息"
 
 #: scripts/net/message_buffers.gd:149
 msgid "chat desativado"
@@ -8418,7 +8473,8 @@ msgstr "列表为空"
 
 #: scripts/net/server_admin_menus.gd:327
 msgid "{n} item"
-msgstr "{n} 项"
+msgid_plural "{n} itens"
+msgstr[0] "{n} 项"
 
 #: scripts/net/server_admin_menus.gd:346 scripts/net/server_admin_menus.gd:377
 msgid "com conta"
@@ -8502,7 +8558,8 @@ msgstr "等待中"
 
 #: scripts/net/server_admin_menus.gd:420
 msgid "{n} pessoa"
-msgstr "{n} 人"
+msgid_plural "{n} pessoas"
+msgstr[0] "{n} 人"
 
 #: scripts/net/server_admin_menus.gd:430
 msgid "Entrar na sala|sem senha, mesmo privada; com a partida em andamento, só numa sala de torneio"
@@ -8962,7 +9019,8 @@ msgstr "{nome}，{anos} 岁，{posicao}，{nacao}。能力：{ficha}。"
 
 #: scripts/screens/career_menus.gd:193
 msgid "{n} clube quer você."
-msgstr "{n} 家具乐部想要你。"
+msgid_plural "{n} clubes querem você."
+msgstr[0] "{n} 家俱乐部想要你。"
 
 #: scripts/screens/career_menus.gd:193
 msgid "Escolha uma proposta para começar."
@@ -9282,7 +9340,8 @@ msgstr "，{pontos}"
 
 #: scripts/screens/career_menus.gd:624 scripts/screens/career_menus.gd:706 scripts/ui/skill_sheet.gd:32
 msgid "{n} ponto livre"
-msgstr "{n} 点自由点数"
+msgid_plural "{n} pontos livres"
+msgstr[0] "自由点数 {n} 点"
 
 #: scripts/screens/career_menus.gd:630 scripts/screens/career_menus.gd:1026 scripts/screens/career_menus.gd:1026
 msgid "Meu jogador"
@@ -9302,7 +9361,8 @@ msgstr "，还有 {livres} 点可分配"
 
 #: scripts/screens/career_menus.gd:642
 msgid "{n} livre"
-msgstr "{n} 点自由"
+msgid_plural "{n} livres"
+msgstr[0] "{n} 点可分配"
 
 #: scripts/screens/career_menus.gd:645
 msgid "Posição principal: {positions_line}."
@@ -9386,7 +9446,8 @@ msgstr "；{titulos}"
 
 #: scripts/screens/career_menus.gd:680 scripts/screens/career_menus.gd:1108
 msgid "{n} título"
-msgstr "{n} 个冠军"
+msgid_plural "{n} títulos"
+msgstr[0] "{n} 个冠军"
 
 #: scripts/screens/career_menus.gd:681
 msgid ". Títulos: {titles}."
@@ -9442,7 +9503,8 @@ msgstr "永久消耗 {pontos}：{parts}。{left}"
 
 #: scripts/screens/career_menus.gd:743
 msgid "Ficam {n} livre."
-msgstr "还剩 {n} 点可自由分配。"
+msgid_plural "Ficam {n} livres."
+msgstr[0] "还剩 {n} 点可自由分配。"
 
 #: scripts/screens/career_menus.gd:743
 msgid "Todos os pontos serão distribuídos."
@@ -9462,11 +9524,13 @@ msgstr "{pontos} 永久生效。{free}"
 
 #: scripts/screens/career_menus.gd:759
 msgid "{n} ponto gasto"
-msgstr "已用 {n} 点"
+msgid_plural "{n} pontos gastos"
+msgstr[0] "已用 {n} 点"
 
 #: scripts/screens/career_menus.gd:759
 msgid "Ficaram {n} livre."
-msgstr "还剩 {n} 点可自由分配。"
+msgid_plural "Ficaram {n} livres."
+msgstr[0] "还剩 {n} 点可自由分配。"
 
 #: scripts/screens/career_menus.gd:759
 msgid "Todos os pontos distribuídos."
@@ -9662,7 +9726,8 @@ msgstr "，你的"
 
 #: scripts/screens/career_menus.gd:949 scripts/screens/tournament_menus.gd:141
 msgid "{n} time"
-msgstr "{n} 支球队"
+msgid_plural "{n} times"
+msgstr[0] "{n} 支球队"
 
 #: scripts/screens/career_menus.gd:950
 msgid ". Enter dá o elenco"
@@ -10246,7 +10311,8 @@ msgstr "侧向视角：球场从左到右，观战球队向右进攻。"
 
 #: scripts/screens/screen_spectator.gd:138
 msgid "O time tem {n} jogador para assistir."
-msgstr "该队有 {n} 名球员可观战。"
+msgid_plural "O time tem {n} jogadores para assistir."
+msgstr[0] "该队有 {n} 名球员可观战。"
 
 #: scripts/screens/tournament_menus.gd:10
 msgid "Cima e baixo leem as linhas, esquerda e direita trocam de página, Enter dá os detalhes."
@@ -10310,7 +10376,8 @@ msgstr "还没有球队"
 
 #: scripts/screens/tournament_menus.gd:141 scripts/screens/tournament_menus.gd:183 scripts/screens/tournament_menus.gd:523
 msgid "{n} jogador"
-msgstr "{n} 名球员"
+msgid_plural "{n} jogadores"
+msgstr[0] "{n} 名球员"
 
 #: scripts/screens/tournament_menus.gd:155
 msgid "A ordem do desempate repete \"{k}\". Cada critério aparece uma vez."
@@ -10566,11 +10633,13 @@ msgstr "已结束。"
 
 #: scripts/screens/tournament_menus.gd:415
 msgid "{n} partida para jogar agora, e mais fases a montar."
-msgstr "现在有 {n} 场可赛，另有阶段待排定。"
+msgid_plural "{n} partidas para jogar agora, e mais fases a montar."
+msgstr[0] "现在有 {n} 场可赛，另有阶段待排定。"
 
 #: scripts/screens/tournament_menus.gd:416
 msgid "{n} partida para jogar agora."
-msgstr "现在有 {n} 场可赛。"
+msgid_plural "{n} partidas para jogar agora."
+msgstr[0] "现在有 {n} 场可赛。"
 
 #: scripts/screens/tournament_menus.gd:423
 msgid "Nenhuma partida pendente. "
@@ -10614,7 +10683,8 @@ msgstr "首轮比赛后显示奖项。"
 
 #: scripts/screens/tournament_menus.gd:515
 msgid "Melhor jogador: nota média, mínimo de {n} jogo. Os pesos estão em data/torneio_notas.txt."
-msgstr "最佳球员：按平均评分，至少 {n} 场。权重在 data/torneio_notas.txt 中。"
+msgid_plural "Melhor jogador: nota média, mínimo de {n} jogos. Os pesos estão em data/torneio_notas.txt."
+msgstr[0] "最佳球员：按平均评分，至少 {n} 场。权重在 data/torneio_notas.txt 中。"
 
 #: scripts/screens/tournament_menus.gd:524
 msgid "ninguém cadastrado"
@@ -10622,7 +10692,8 @@ msgstr "还没有登记"
 
 #: scripts/screens/tournament_menus.gd:541
 msgid "{n} jogo de volta fechado, que abre depois da ida."
-msgstr "{n} 场次回合待进行，首回合结束后开放。"
+msgid_plural "{n} jogos de volta fechados, que abrem depois da ida."
+msgstr[0] "还有 {n} 场第二回合未开放，首回合结束后进行。"
 
 #: scripts/screens/tournament_menus.gd:543
 msgid "Não há partida pendente. "
@@ -10662,7 +10733,8 @@ msgstr "后续阶段的比赛不会被重赛。"
 
 #: scripts/screens/tournament_menus.gd:584
 msgid "Atenção: {n} partida já jogada das fases seguintes será refeita."
-msgstr "注意：后续阶段已有 {n} 场需要重赛。"
+msgid_plural "Atenção: {n} partidas já jogadas das fases seguintes serão refeitas."
+msgstr[0] "注意：后续阶段已有 {n} 场需要重赛。"
 
 #: scripts/screens/tournament_menus.gd:590
 msgid "Vitória por ausência para {name}. {warn} Confirmar?"
@@ -11842,7 +11914,8 @@ msgstr "反馈 {num} 已合并到 {original}。"
 
 #: scripts/server/admin_service.gd:245
 msgid "{n} pessoa relatou."
-msgstr "{n} 人报告。"
+msgid_plural "{n} pessoas relataram."
+msgstr[0] "{n} 人报告。"
 
 #: scripts/server/admin_service.gd:250
 msgid "Quem mandou esse feedback não tem mais conta: não há a quem responder."
@@ -12578,7 +12651,8 @@ msgstr "你已登录账号 {name}。{extra}"
 
 #: scripts/server/server_accounts.gd:70
 msgid "Você tem {n} pedido de amizade. Veja em Amigos."
-msgstr "你有 {n} 个好友申请。请在“好友”中查看。"
+msgid_plural "Você tem {n} pedidos de amizade. Veja em Amigos."
+msgstr[0] "你有 {n} 个好友申请。请在“好友”中查看。"
 
 #: scripts/server/server_accounts.gd:104 scripts/server/server_accounts.gd:122 scripts/server/server_accounts.gd:139
 msgid "Saia da sala antes de mexer na conta."
@@ -12730,7 +12804,8 @@ msgstr "反馈 {num} 已发送。谢谢！"
 
 #: scripts/server/server_feedbacks.gd:69
 msgid "Há {n} resposta nova a um feedback seu. Veja em Meus feedbacks."
-msgstr "你有 {n} 条针对自己反馈的新回复。请在“我的反馈”中查看。"
+msgid_plural "Há {n} respostas novas a feedbacks seus. Veja em Meus feedbacks."
+msgstr[0] "你有 {n} 条针对自己反馈的新回复。请在“我的反馈”中查看。"
 
 #: scripts/server/server_feedbacks.gd:79
 msgid "Só quem administra o servidor vê os feedbacks."
@@ -12738,19 +12813,23 @@ msgstr "只有服务器管理员能查看反馈。"
 
 #: scripts/server/server_pending.gd:28
 msgid "{n} denúncia aberta"
-msgstr "{n} 条待处理举报"
+msgid_plural "{n} denúncias abertas"
+msgstr[0] "{n} 条待处理举报"
 
 #: scripts/server/server_pending.gd:32
 msgid "{n} sugestão de moderador esperando a sua decisão"
-msgstr "{n} 条等待你决定的版主建议"
+msgid_plural "{n} sugestões de moderador esperando a sua decisão"
+msgstr[0] "{n} 条等待你决定的版主建议"
 
 #: scripts/server/server_pending.gd:35
 msgid "{n} feedback novo"
-msgstr "{n} 条新反馈"
+msgid_plural "{n} feedbacks novos"
+msgstr[0] "{n} 条新反馈"
 
 #: scripts/server/server_pending.gd:37
 msgid "{n} é problema"
-msgstr "{n} 项异常"
+msgid_plural "{n} são problemas"
+msgstr[0] "{n} 项异常"
 
 #: scripts/server/server_pending.gd:43
 msgid "Pendências: {lista}."
@@ -13090,7 +13169,8 @@ msgstr "房间已锁定。请解锁后再邀请。"
 
 #: scripts/server/server_social.gd:237
 msgid "Espere {n} segundo para convidar de novo."
-msgstr "请等 {n} 秒后再邀请。"
+msgid_plural "Espere {n} segundos para convidar de novo."
+msgstr[0] "请等 {n} 秒后再邀请。"
 
 #: scripts/server/server_social.gd:242
 msgid "Convite enviado a {name}."
@@ -14078,7 +14158,8 @@ msgstr "，已锁定"
 
 #: scripts/ui/skill_sheet.gd:56
 msgid ", {n} travado"
-msgstr "，锁定 {n} 点"
+msgid_plural ", {n} travados"
+msgstr[0] "，锁定 {n} 点"
 
 #: scripts/ui/skill_sheet.gd:98
 msgid "Usar ficha pronta"
@@ -14090,7 +14171,8 @@ msgstr "确认：没有新点数"
 
 #: scripts/ui/skill_sheet.gd:103
 msgid "Confirmar: gastar {n} ponto para sempre"
-msgstr "确认：永久消耗 {n} 点"
+msgid_plural "Confirmar: gastar {n} pontos para sempre"
+msgstr[0] "确认：永久消耗 {n} 点"
 
 #: scripts/ui/skill_sheet.gd:121
 msgid "Ficha escolhida: {nome}."
@@ -14614,7 +14696,8 @@ msgstr "空"
 
 #: scripts/ui/text_field_voice.gd:160
 msgid "{n} espaço"
-msgstr "{n} 个空格"
+msgid_plural "{n} espaços"
+msgstr[0] "{n} 个空格"
 
 #: scripts/ui/text_field_voice.gd:165
 msgid "{letra} maiúsculo"
@@ -14622,7 +14705,8 @@ msgstr "大写 {letra}"
 
 #: scripts/ui/text_field_voice.gd:170
 msgid "{n} caractere"
-msgstr "{n} 个字符"
+msgid_plural "{n} caracteres"
+msgstr[0] "{n} 个字符"
 
 #: scripts/visual/match_view.gd:75
 msgid "ESCANTEIO"

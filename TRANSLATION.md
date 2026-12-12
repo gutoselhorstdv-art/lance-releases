@@ -37,11 +37,16 @@ All 3,870 strings are translated, every module of `modelo.pot`:
 | Commentary categories | 23 |
 | Misc messages | 22 |
 
+The pack also follows the current template structure: 77 entries use
+`msgid_plural` with one Chinese `msgstr[0]` (`nplurals=1`), and the seven
+league-table headers carry `msgctxt "tabela"`.
+
 ## Checks
 
 Every entry was compared with the source for:
 
-- identical set of `{...}` placeholders;
+- identical set of `{...}` placeholders, in both the singular and plural source
+  forms of plural entries;
 - identical number of `|` separators (name|description);
 - identical `\n` line breaks and blank lines;
 - Chinese punctuation at fragment boundaries where the source splits a sentence
