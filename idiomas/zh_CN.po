@@ -307,7 +307,7 @@ msgstr "转会窗口"
 
 #: scripts/core/career.gd:368
 msgid "escolhendo o primeiro clube"
-msgstr "选择第一家具乐部"
+msgstr "选择第一家俱乐部"
 
 #: scripts/core/career.gd:369
 msgid "{nome}, {anos} anos, {onde}, {quando}"
@@ -9819,7 +9819,7 @@ msgstr "你挂靴了。"
 
 #: scripts/screens/career_menus.gd:1044
 msgid "Escolha o seu primeiro clube"
-msgstr "选择你的第一家具乐部"
+msgstr "选择你的第一家俱乐部"
 
 #: scripts/screens/career_menus.gd:1044
 msgid "Janela de transferências"
