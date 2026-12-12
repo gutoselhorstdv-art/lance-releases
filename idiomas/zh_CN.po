@@ -2213,12 +2213,12 @@ msgid ", e fases ainda por montar"
 msgstr "，另有阶段尚未排定"
 
 #: scripts/core/tournament_markdown.gd:44
-msgid "- **Formato:** {stage_defs}\\n- **Times:** {roster}, {team_size} por time, {trim_suffix} minutos por tempo\\n- **Situação:** {status}\\n"
-msgstr "- **赛制：** {stage_defs}\\n- **球队：** {roster}，每队 {team_size} 人，每半场 {trim_suffix} 分钟\\n- **状态：** {status}\\n"
+msgid "- **Formato:** {stage_defs}\n- **Times:** {roster}, {team_size} por time, {trim_suffix} minutos por tempo\n- **Situação:** {status}\n"
+msgstr "- **赛制：** {stage_defs}\n- **球队：** {roster}，每队 {team_size} 人，每半场 {trim_suffix} 分钟\n- **状态：** {status}\n"
 
 #: scripts/core/tournament_markdown.gd:47
-msgid "- **Campeão:** {pod}{pod2}\\n"
-msgstr "- **冠军：** {pod}{pod2}\\n"
+msgid "- **Campeão:** {pod}{pod2}\n"
+msgstr "- **冠军：** {pod}{pod2}\n"
 
 #: scripts/core/tournament_markdown.gd:47
 msgid " (vice: {time})"
@@ -2233,8 +2233,8 @@ msgid "Classificação"
 msgstr "积分榜"
 
 #: scripts/core/tournament_markdown.gd:57
-msgid "_Ainda sem partidas._\\n\\n"
-msgstr "_还没有比赛。_\\n\\n"
+msgid "_Ainda sem partidas._\n\n"
+msgstr "_还没有比赛。_\n\n"
 
 #: scripts/core/tournament_markdown.gd:66
 msgid "Pos"
@@ -2277,12 +2277,12 @@ msgid "SG"
 msgstr "净胜"
 
 #: scripts/core/tournament_markdown.gd:68
-msgid "\\n✔ = classificado ({passam} por grupo)\\n"
-msgstr "\\n✔ = 出线（每组 {passam} 支）\\n"
+msgid "\n✔ = classificado ({passam} por grupo)\n"
+msgstr "\n✔ = 出线（每组 {passam} 支）\n"
 
 #: scripts/core/tournament_markdown.gd:78
-msgid "### {name}\\n\\n_Espera a fase anterior: os times ainda não estão definidos._\\n\\n"
-msgstr "### {name}\\n\\n_等待上一阶段结束：球队尚未确定。_\\n\\n"
+msgid "### {name}\n\n_Espera a fase anterior: os times ainda não estão definidos._\n\n"
+msgstr "### {name}\n\n_等待上一阶段结束：球队尚未确定。_\n\n"
 
 #: scripts/core/tournament_markdown.gd:92
 msgid "{i} (falta jogar)"
@@ -2313,12 +2313,12 @@ msgid "Avançou"
 msgstr "晋级"
 
 #: scripts/core/tournament_markdown.gd:115
-msgid "## Partidas jogadas\\n\\n"
-msgstr "## 已赛\\n\\n"
+msgid "## Partidas jogadas\n\n"
+msgstr "## 已赛\n\n"
 
 #: scripts/core/tournament_markdown.gd:117
-msgid "_Nenhuma ainda._\\n\\n"
-msgstr "_还没有。_\\n\\n"
+msgid "_Nenhuma ainda._\n\n"
+msgstr "_还没有。_\n\n"
 
 #: scripts/core/tournament_markdown.gd:122
 msgid "à mão"
@@ -2337,8 +2337,8 @@ msgid "Obs."
 msgstr "备注"
 
 #: scripts/core/tournament_markdown.gd:124
-msgid "## Partidas que faltam\\n\\n"
-msgstr "## 未赛\\n\\n"
+msgid "## Partidas que faltam\n\n"
+msgstr "## 未赛\n\n"
 
 #: scripts/core/tournament_markdown.gd:126
 msgid "_Nenhuma._"
@@ -2365,24 +2365,24 @@ msgid "Pode jogar agora"
 msgstr "现在可赛"
 
 #: scripts/core/tournament_markdown.gd:133
-msgid "\\nHá fases ainda por montar.\\n"
-msgstr "\\n还有阶段尚未排定。\\n"
+msgid "\nHá fases ainda por montar.\n"
+msgstr "\n还有阶段尚未排定。\n"
 
 #: scripts/core/tournament_markdown.gd:136
-msgid "## Prêmios\\n\\n"
-msgstr "## 奖项\\n\\n"
+msgid "## Prêmios\n\n"
+msgstr "## 奖项\n\n"
 
 #: scripts/core/tournament_markdown.gd:139
-msgid "_Aparecem depois das primeiras partidas._\\n\\n"
-msgstr "_首轮比赛后显示。_\\n\\n"
+msgid "_Aparecem depois das primeiras partidas._\n\n"
+msgstr "_首轮比赛后显示。_\n\n"
 
 #: scripts/core/tournament_markdown.gd:148 scripts/ui/sound_glossary.gd:33
 msgid "Jogadores"
 msgstr "球员"
 
 #: scripts/core/tournament_markdown.gd:150
-msgid "_Sem números de jogadores ainda._\\n"
-msgstr "_还没有球员数据。_\\n"
+msgid "_Sem números de jogadores ainda._\n"
+msgstr "_还没有球员数据。_\n"
 
 #: scripts/core/tournament_markdown.gd:163
 msgid "Jogador"
@@ -10313,7 +10313,7 @@ msgid "{n} jogador"
 msgstr "{n} 名球员"
 
 #: scripts/screens/tournament_menus.gd:155
-msgid "A ordem do desempate repete \\\"{k}\\\". Cada critério aparece uma vez."
+msgid "A ordem do desempate repete \"{k}\". Cada critério aparece uma vez."
 msgstr "决胜顺序中重复出现“{k}”。每个标准只能出现一次。"
 
 #: scripts/screens/tournament_menus.gd:168
@@ -10785,7 +10785,7 @@ msgid "Guardar a ordem do desempate|vale na hora para as tabelas"
 msgstr "保存决胜顺序|立即用于榜单"
 
 #: scripts/screens/tournament_menus.gd:770
-msgid "A ordem repete \\\"{k}\\\". Cada critério aparece uma vez."
+msgid "A ordem repete \"{k}\". Cada critério aparece uma vez."
 msgstr "顺序中重复出现“{k}”。每个标准只能出现一次。"
 
 #: scripts/screens/tournament_menus.gd:778
@@ -12633,24 +12633,24 @@ msgid "Lance: este e-mail já tem conta"
 msgstr "兰西：该邮箱已有账号"
 
 #: scripts/server/server_accounts.gd:229
-msgid "{saudacao}\\n\\nBoas-vindas ao Lance.\\nFalta muito pouco para você se tornar o maior craque da história do futebol!\\n\\nPara verificar sua conta, insira este código no jogo:\\n\\n{code}\\n\\nO código vale por 15 minutos.\\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\\n\\nCordialmente,\\nEquipe Lance"
-msgstr "{saudacao}\\n\\n欢迎来到兰西。\\n你离成为足球史上最伟大的球星只差一步！\\n\\n要验证你的账号，请在游戏中输入以下验证码：\\n\\n{code}\\n\\n验证码 15 分钟内有效。\\n如果这不是你请求的邮件，可以放心忽略。\\n\\n此致，\\n兰西团队"
+msgid "{saudacao}\n\nBoas-vindas ao Lance.\nFalta muito pouco para você se tornar o maior craque da história do futebol!\n\nPara verificar sua conta, insira este código no jogo:\n\n{code}\n\nO código vale por 15 minutos.\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\n\nCordialmente,\nEquipe Lance"
+msgstr "{saudacao}\n\n欢迎来到兰西。\n你离成为足球史上最伟大的球星只差一步！\n\n要验证你的账号，请在游戏中输入以下验证码：\n\n{code}\n\n验证码 15 分钟内有效。\n如果这不是你请求的邮件，可以放心忽略。\n\n此致，\n兰西团队"
 
 #: scripts/server/server_accounts.gd:231
-msgid "Olá!\\n\\nAlguém pediu para criar uma conta no Lance com este e-mail.\\nEle já está na conta {holder}.\\n\\nSe você esqueceu a senha, escolha Esqueci a senha no jogo.\\n\\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\\n\\nCordialmente,\\nEquipe Lance"
-msgstr "你好！\\n\\n有人请求用这个邮箱在兰西创建账号。\\n它已属于账号 {holder}。\\n\\n如果忘了密码，请在游戏中选择“忘记密码”。\\n\\n如果这不是你请求的邮件，可以放心忽略。\\n\\n此致，\\n兰西团队"
+msgid "Olá!\n\nAlguém pediu para criar uma conta no Lance com este e-mail.\nEle já está na conta {holder}.\n\nSe você esqueceu a senha, escolha Esqueci a senha no jogo.\n\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\n\nCordialmente,\nEquipe Lance"
+msgstr "你好！\n\n有人请求用这个邮箱在兰西创建账号。\n它已属于账号 {holder}。\n\n如果忘了密码，请在游戏中选择“忘记密码”。\n\n如果这不是你请求的邮件，可以放心忽略。\n\n此致，\n兰西团队"
 
 #: scripts/server/server_accounts.gd:234
-msgid "{saudacao}\\n\\nPara trocar sua senha, insira este código no jogo:\\n\\n{code}\\n\\nO código vale por 15 minutos.\\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\\n\\nCordialmente,\\nEquipe Lance"
-msgstr "{saudacao}\\n\\n要修改密码，请在游戏中输入以下验证码：\\n\\n{code}\\n\\n验证码 15 分钟内有效。\\n如果这不是你请求的邮件，可以放心忽略。\\n\\n此致，\\n兰西团队"
+msgid "{saudacao}\n\nPara trocar sua senha, insira este código no jogo:\n\n{code}\n\nO código vale por 15 minutos.\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\n\nCordialmente,\nEquipe Lance"
+msgstr "{saudacao}\n\n要修改密码，请在游戏中输入以下验证码：\n\n{code}\n\n验证码 15 分钟内有效。\n如果这不是你请求的邮件，可以放心忽略。\n\n此致，\n兰西团队"
 
 #: scripts/server/server_accounts.gd:237
-msgid "{saudacao}\\n\\nPara cadastrar este e-mail na sua conta, insira este código no jogo:\\n\\n{code}\\n\\nO código vale por 15 minutos.\\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\\n\\nCordialmente,\\nEquipe Lance"
-msgstr "{saudacao}\\n\\n要把这个邮箱登记到你的账号，请在游戏中输入以下验证码：\\n\\n{code}\\n\\n验证码 15 分钟内有效。\\n如果这不是你请求的邮件，可以放心忽略。\\n\\n此致，\\n兰西团队"
+msgid "{saudacao}\n\nPara cadastrar este e-mail na sua conta, insira este código no jogo:\n\n{code}\n\nO código vale por 15 minutos.\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\n\nCordialmente,\nEquipe Lance"
+msgstr "{saudacao}\n\n要把这个邮箱登记到你的账号，请在游戏中输入以下验证码：\n\n{code}\n\n验证码 15 分钟内有效。\n如果这不是你请求的邮件，可以放心忽略。\n\n此致，\n兰西团队"
 
 #: scripts/server/server_accounts.gd:239
-msgid "Olá!\\n\\nAlguém pediu para pôr este e-mail em outra conta do Lance.\\nEle já está na conta {holder}.\\n\\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\\n\\nCordialmente,\\nEquipe Lance"
-msgstr "你好！\\n\\n有人请求把这个邮箱添加到另一个兰西账号。\\n它已属于账号 {holder}。\\n\\n如果这不是你请求的邮件，可以放心忽略。\\n\\n此致，\\n兰西团队"
+msgid "Olá!\n\nAlguém pediu para pôr este e-mail em outra conta do Lance.\nEle já está na conta {holder}.\n\nSe você não pediu este e-mail, pode ignorá-lo com segurança.\n\nCordialmente,\nEquipe Lance"
+msgstr "你好！\n\n有人请求把这个邮箱添加到另一个兰西账号。\n它已属于账号 {holder}。\n\n如果这不是你请求的邮件，可以放心忽略。\n\n此致，\n兰西团队"
 
 #: scripts/server/server_accounts.gd:246
 msgid "Olá!"
