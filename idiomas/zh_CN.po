@@ -1506,7 +1506,7 @@ msgstr "{n}%。"
 
 #: scripts/main.gd:67
 msgid "Pronto. O Lance vai fechar e abrir na versão nova."
-msgstr "好了。Lance 将关闭，并以新版本重新打开。"
+msgstr "好了。兰西将关闭，并以新版本重新打开。"
 
 #: scripts/main.gd:169 scripts/screens/training_screen.gd:690
 msgid "Continuando."
@@ -1530,7 +1530,7 @@ msgstr "窗口。"
 
 #: scripts/main.gd:227
 msgid "É a sua primeira vez no Lance. Quer fazer o tutorial? Ele ensina pelos sons, passo a passo"
-msgstr "这是你第一次玩 Lance。要做教程吗？它会用声音一步步教你"
+msgstr "这是你第一次玩兰西。要做教程吗？它会用声音一步步教你"
 
 #: scripts/main.gd:228
 msgid "Sim, como jogador de linha|andar, achar a bola, chutar, o duelo e o passe"
@@ -1826,7 +1826,7 @@ msgstr "场上球员教程：选择课程"
 
 #: scripts/main.gd:566
 msgid "Sair do Lance?"
-msgstr "退出 Lance？"
+msgstr "退出兰西？"
 
 #: scripts/main.gd:567
 msgid "Não"
@@ -4250,7 +4250,7 @@ msgstr "关于服务器：版本、在线人数、房间、账号和当日公告
 
 #: scripts/ui/help_menu.gd:101
 msgid "Sair da sala volta à lista. Sair do menu do servidor desconecta. Se o servidor não responder, confira a internet e tente mais tarde. Versão diferente: atualize o Lance. Erro de senha, apelido, código ou feedback toca o sino de erro."
-msgstr "离开房间返回列表。离开服务器菜单即断开连接。服务器无响应时请检查网络，稍后再试。版本不同：请更新 Lance。密码、昵称、验证码或反馈出错时会响错误提示音。"
+msgstr "离开房间返回列表。离开服务器菜单即断开连接。服务器无响应时请检查网络，稍后再试。版本不同：请更新兰西。密码、昵称、验证码或反馈出错时会响错误提示音。"
 
 #: scripts/ui/help_menu.gd:103
 msgid "Chat de texto"
