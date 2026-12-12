@@ -4628,6 +4628,4278 @@ msgstr "{time}，{nome}，守门。"
 msgid "{time}, {nome}, na linha."
 msgstr "{time}，{nome}，场上。"
 
+#: scripts/net/account_crypto.gd:23
+msgid "Tucano"
+msgstr "巨嘴鸟"
+
+#: scripts/net/account_crypto.gd:23
+msgid "Arara"
+msgstr "金刚鹦鹉"
+
+#: scripts/net/account_crypto.gd:23
+msgid "Onça"
+msgstr "美洲豹"
+
+#: scripts/net/account_crypto.gd:23
+msgid "Lobo"
+msgstr "狼"
+
+#: scripts/net/account_crypto.gd:23
+msgid "Gato"
+msgstr "猫"
+
+#: scripts/net/account_crypto.gd:23
+msgid "Boto"
+msgstr "淡水豚"
+
+#: scripts/net/account_crypto.gd:23
+msgid "Coruja"
+msgstr "猫头鹰"
+
+#: scripts/net/account_crypto.gd:23
+msgid "Tatu"
+msgstr "犰狳"
+
+#: scripts/net/account_crypto.gd:23
+msgid "Jacaré"
+msgstr "鳄鱼"
+
+#: scripts/net/account_crypto.gd:23
+msgid "Macaco"
+msgstr "猴子"
+
+#: scripts/net/account_crypto.gd:23
+msgid "Falcão"
+msgstr "猎鹰"
+
+#: scripts/net/account_crypto.gd:23
+msgid "Coelho"
+msgstr "兔子"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Panda"
+msgstr "熊猫"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Tigre"
+msgstr "老虎"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Garça"
+msgstr "白鹭"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Quati"
+msgstr "长鼻浣熊"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Gavião"
+msgstr "鹰"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Pato"
+msgstr "鸭子"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Sapo"
+msgstr "青蛙"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Raposa"
+msgstr "狐狸"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Urso"
+msgstr "熊"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Foca"
+msgstr "海豹"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Zebra"
+msgstr "斑马"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Leão"
+msgstr "狮子"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Lontra"
+msgstr "水獭"
+
+#: scripts/net/account_crypto.gd:24
+msgid "Anta"
+msgstr "貘"
+
+#: scripts/net/account_crypto.gd:25
+msgid "Cutia"
+msgstr "刺豚鼠"
+
+#: scripts/net/account_crypto.gd:25
+msgid "Sagui"
+msgstr "狨猴"
+
+#: scripts/net/account_crypto.gd:25
+msgid "Canário"
+msgstr "金丝雀"
+
+#: scripts/net/account_crypto.gd:25
+msgid "Veado"
+msgstr "鹿"
+
+#: scripts/net/account_crypto.gd:25
+msgid "Pinguim"
+msgstr "企鹅"
+
+#: scripts/net/account_crypto.gd:106
+msgid "O apelido tem de ter de {valor} a {valor2} letras ou números."
+msgstr "昵称必须为 {valor} 到 {valor2} 个字母或数字。"
+
+#: scripts/net/account_crypto.gd:111
+msgid "O apelido só pode ter letras, números, ponto, hífen e sublinhado, sem espaços."
+msgstr "昵称只能包含字母、数字、点、连字符和下划线，不能有空格。"
+
+#: scripts/net/account_crypto.gd:114
+msgid "Esse apelido é reservado. Escolha outro."
+msgstr "该昵称已被保留。请换一个。"
+
+#: scripts/net/account_crypto.gd:160
+msgid "Esse e-mail não parece certo. Confira: nome, arroba, provedor, ponto com."
+msgstr "该邮箱格式不对。请检查：名称、@、域名、.com。"
+
+#: scripts/net/account_crypto.gd:184
+msgid "A senha tem de ter de {valor} a {valor2} caracteres."
+msgstr "密码必须为 {valor} 到 {valor2} 个字符。"
+
+#: scripts/net/account_crypto.gd:187
+msgid "A senha tem caracteres que não podem ser usados."
+msgstr "密码包含不能使用的字符。"
+
+#: scripts/net/chat_panel.gd:59 scripts/net/server_admin_menus.gd:275
+msgid "Chat do servidor"
+msgstr "服务器聊天"
+
+#: scripts/net/chat_panel.gd:59
+msgid "Chat da sala"
+msgstr "房间聊天"
+
+#: scripts/net/chat_panel.gd:72 scripts/net/chat_panel.gd:109 scripts/net/chat_panel.gd:130
+msgid "Mensagem"
+msgstr "消息"
+
+#: scripts/net/chat_panel.gd:91
+msgid "Histórico do chat"
+msgstr "聊天记录"
+
+#: scripts/net/chat_panel.gd:118
+msgid "Mensagem privada para {nome}"
+msgstr "发给 {nome} 的私信"
+
+#: scripts/net/chat_panel.gd:139
+msgid "Resposta para {nome}"
+msgstr "回复 {nome}"
+
+#: scripts/net/chat_panel.gd:153
+msgid "Mensagem privada para {nome}: {mensagem}"
+msgstr "发给 {nome} 的私信：{mensagem}"
+
+#: scripts/net/chat_panel.gd:155
+msgid "Mensagem privada de {nome}: {mensagem}"
+msgstr "{nome} 的私信：{mensagem}"
+
+#: scripts/net/chat_rules.gd:12
+msgid "O chat está desativado. Para usar, desmarque Desativar o chat em Opções, Online e chat."
+msgstr "聊天已关闭。要使用，请在“选项”“联机与聊天”中取消勾选“关闭聊天”。"
+
+#: scripts/net/feedback_info.gd:27
+msgid "Problema"
+msgstr "问题"
+
+#: scripts/net/feedback_info.gd:27
+msgid "Ideia"
+msgstr "想法"
+
+#: scripts/net/feedback_info.gd:27
+msgid "Elogio"
+msgstr "称赞"
+
+#: scripts/net/feedback_info.gd:27
+msgid "Dúvida"
+msgstr "疑问"
+
+#: scripts/net/feedback_info.gd:27
+msgid "Sem tipo"
+msgstr "无类型"
+
+#: scripts/net/feedback_info.gd:28
+msgid "Online"
+msgstr "联机"
+
+#: scripts/net/feedback_info.gd:28
+msgid "Treino"
+msgstr "训练"
+
+#: scripts/net/feedback_info.gd:28
+msgid "Menus e fala"
+msgstr "菜单与语音"
+
+#: scripts/net/feedback_info.gd:28 scripts/ui/help_menu.gd:169
+msgid "Sons"
+msgstr "音效"
+
+#: scripts/net/feedback_info.gd:28
+msgid "Outro"
+msgstr "其他"
+
+#: scripts/net/feedback_info.gd:29
+msgid "Novo"
+msgstr "新增"
+
+#: scripts/net/feedback_info.gd:29
+msgid "Em análise"
+msgstr "分析中"
+
+#: scripts/net/feedback_info.gd:29
+msgid "Planejado"
+msgstr "已计划"
+
+#: scripts/net/feedback_info.gd:29
+msgid "Resolvido"
+msgstr "已解决"
+
+#: scripts/net/feedback_info.gd:29
+msgid "Recusado"
+msgstr "已拒绝"
+
+#: scripts/net/feedback_info.gd:29
+msgid "Repetido"
+msgstr "重复"
+
+#: scripts/net/feedback_info.gd:30
+msgid "Alta"
+msgstr "高"
+
+#: scripts/net/feedback_info.gd:30
+msgid "Baixa"
+msgstr "低"
+
+#: scripts/net/feedback_info.gd:31
+msgid "treino livre"
+msgstr "自由训练"
+
+#: scripts/net/feedback_info.gd:31
+msgid "prática de uma situação"
+msgstr "单项练习"
+
+#: scripts/net/feedback_info.gd:31
+msgid "Tutorial"
+msgstr "教程"
+
+#: scripts/net/feedback_info.gd:31
+msgid "partida contra o computador"
+msgstr "对电脑比赛"
+
+#: scripts/net/feedback_info.gd:32 scripts/screens/cup_menus.gd:47
+msgid "Campeonato"
+msgstr "锦标赛"
+
+#: scripts/net/feedback_info.gd:32 scripts/screens/career_menus.gd:47
+msgid "Carreira"
+msgstr "生涯"
+
+#: scripts/net/feedback_info.gd:32
+msgid "online no jogo local"
+msgstr "本地联机"
+
+#: scripts/net/feedback_info.gd:32
+msgid "online no Servidor principal"
+msgstr "主服务器联机"
+
+#: scripts/net/feedback_info.gd:33 scripts/ui/controls_menu.gd:25 scripts/ui/help_menu.gd:231
+msgid "Teclado"
+msgstr "键盘"
+
+#: scripts/net/feedback_info.gd:33 scripts/ui/controls_menu.gd:25 scripts/ui/help_menu.gd:232
+msgid "Controle"
+msgstr "手柄"
+
+#: scripts/net/feedback_info.gd:61
+msgid "versão {versao}"
+msgstr "版本 {versao}"
+
+#: scripts/net/feedback_info.gd:64
+msgid "idioma {idioma}"
+msgstr "语言 {idioma}"
+
+#: scripts/net/feedback_info.gd:70
+msgid "ping {tempo}"
+msgstr "延迟 {tempo}"
+
+#: scripts/net/feedback_info.gd:70 scripts/net/online_lobby.gd:436
+msgid "{n} milissegundo"
+msgstr "{n} 毫秒"
+
+#: scripts/net/feedback_info.gd:73
+msgid "última partida: {partida}"
+msgstr "最近一场：{partida}"
+
+#: scripts/net/feedback_info.gd:88
+msgid " (texto cortado, abra para ler tudo)"
+msgstr " （文字已截断，打开可读全文）"
+
+#: scripts/net/feedback_info.gd:92 scripts/net/feedback_menus.gd:412
+msgid "repetido do feedback {num}"
+msgstr "与反馈 {num} 重复"
+
+#: scripts/net/feedback_info.gd:96 scripts/net/feedback_menus.gd:178 scripts/net/feedback_menus.gd:410
+msgid "Resolvido na versão {versao}"
+msgstr "已在 {versao} 版解决"
+
+#: scripts/net/feedback_info.gd:100 scripts/server/admin_service.gd:540
+msgid "prioridade {prioridade}"
+msgstr "优先级 {prioridade}"
+
+#: scripts/net/feedback_info.gd:103
+msgid "{n} pessoa relatou"
+msgstr "{n} 人报告"
+
+#: scripts/net/feedback_info.gd:105
+msgid "lido"
+msgstr "已读"
+
+#: scripts/net/feedback_info.gd:107
+msgid "Feedback {num}"
+msgstr "反馈 {num}"
+
+#: scripts/net/feedback_info.gd:109
+msgid "de uma conta apagada"
+msgstr "来自已删除的账号"
+
+#: scripts/net/feedback_info.gd:111
+msgid "de {nome}"
+msgstr "来自 {nome}"
+
+#: scripts/net/feedback_info.gd:113
+msgid "de {nome}, convidado"
+msgstr "来自 {nome}（访客）"
+
+#: scripts/net/feedback_menus.gd:89
+msgid "Dados técnicos: nenhum vai junto|marque Mandar os dados técnicos para ajudar a achar o problema"
+msgstr "技术数据：不附带任何数据|勾选“发送技术数据”以帮助定位问题"
+
+#: scripts/net/feedback_menus.gd:92
+msgid "nenhuma partida desde que o jogo abriu"
+msgstr "游戏启动后没有进行过比赛"
+
+#: scripts/net/feedback_menus.gd:93
+msgid "Dados técnicos que vão junto: {dados}|Enter repete. O chat e o e-mail nunca vão"
+msgstr "附带的技术数据：{dados}|回车重听。聊天内容和邮箱绝不会发送"
+
+#: scripts/net/feedback_menus.gd:100
+msgid "Enviar feedback. Escolha o tipo e o assunto, escreva e depois escolha Enviar"
+msgstr "发送反馈。选择类型和主题，写好后选择“发送”"
+
+#: scripts/net/feedback_menus.gd:101
+msgid "Tipo"
+msgstr "类型"
+
+#: scripts/net/feedback_menus.gd:102
+msgid "Assunto"
+msgstr "主题"
+
+#: scripts/net/feedback_menus.gd:103
+msgid "Seu feedback"
+msgstr "你的反馈"
+
+#: scripts/net/feedback_menus.gd:104
+msgid "Até cinco mil letras, em um parágrafo só. Quem cuida do servidor lê. O que você escreveu fica guardado até ser enviado ou até fechar o jogo"
+msgstr "最多五千字，只能一段。服务器管理员会读。你写的内容会保留到发送或关闭游戏为止"
+
+#: scripts/net/feedback_menus.gd:105
+msgid "Mandar os dados técnicos"
+msgstr "发送技术数据"
+
+#: scripts/net/feedback_menus.gd:106
+msgid "Versão do jogo, idioma, se você usa teclado ou controle, ping e o tipo da última partida. Nada do chat nem do e-mail"
+msgstr "游戏版本、语言、使用键盘还是手柄、延迟和最近一场的类型。不含聊天和邮箱内容"
+
+#: scripts/net/feedback_menus.gd:108
+msgid "Enviar feedback|manda o texto ao servidor"
+msgstr "发送反馈|把文本发送到服务器"
+
+#: scripts/net/feedback_menus.gd:118 scripts/net/feedback_menus.gd:207
+msgid "Enviando. Espere a confirmação."
+msgstr "正在发送。请等待确认。"
+
+#: scripts/net/feedback_menus.gd:121 scripts/net/feedback_menus.gd:210
+msgid "Escreva um pouco mais, pelo menos cinco letras."
+msgstr "请多写一点，至少五个字。"
+
+#: scripts/net/feedback_menus.gd:143
+msgid "Meus feedbacks"
+msgstr "我的反馈"
+
+#: scripts/net/feedback_menus.gd:153 scripts/net/feedback_menus.gd:161
+msgid "Você ainda não mandou nenhum feedback."
+msgstr "你还没有发送过反馈。"
+
+#: scripts/net/feedback_menus.gd:153
+msgid "{n} feedback seu"
+msgstr "你的 {n} 条反馈"
+
+#: scripts/net/feedback_menus.gd:159 scripts/net/lobby_cup.gd:200 scripts/net/lobby_ranking.gd:255
+msgid "Carregando"
+msgstr "正在加载"
+
+#: scripts/net/feedback_menus.gd:182
+msgid "Resposta nova: {texto}"
+msgstr "新回复：{texto}"
+
+#: scripts/net/feedback_menus.gd:182
+msgid "Resposta: {texto}"
+msgstr "回复：{texto}"
+
+#: scripts/net/feedback_menus.gd:183
+msgid "Feedback {num}, {situacao}: {texto}"
+msgstr "反馈 {num}，{situacao}：{texto}"
+
+#: scripts/net/feedback_menus.gd:194
+msgid "Responder ao feedback {num}. Quem cuida do servidor lê como um feedback novo"
+msgstr "回复反馈 {num}。服务器管理员会当作新反馈阅读"
+
+#: scripts/net/feedback_menus.gd:196
+msgid "Sua resposta"
+msgstr "你的回复"
+
+#: scripts/net/feedback_menus.gd:197
+msgid "Enviar resposta|manda ao servidor como um feedback novo"
+msgstr "发送回复|作为新反馈发送到服务器"
+
+#: scripts/net/feedback_menus.gd:223
+msgid "Responder a quem mandou o feedback {num}. A pessoa vê em Meus feedbacks"
+msgstr "回复反馈 {num} 的提交者。对方可在“我的反馈”中看到"
+
+#: scripts/net/feedback_menus.gd:224
+msgid "Resposta"
+msgstr "回复"
+
+#: scripts/net/feedback_menus.gd:225
+msgid "Enviar resposta|em branco apaga a resposta"
+msgstr "发送回复|留空则删除回复"
+
+#: scripts/net/feedback_menus.gd:241
+msgid "Feedbacks recebidos. Carregando"
+msgstr "收到的反馈。正在加载"
+
+#: scripts/net/feedback_menus.gd:263
+msgid "Carregando os feedbacks"
+msgstr "正在加载反馈"
+
+#: scripts/net/feedback_menus.gd:265
+msgid "Nenhum feedback recebido ainda"
+msgstr "还没有收到反馈"
+
+#: scripts/net/feedback_menus.gd:265
+msgid "Nenhum feedback neste filtro"
+msgstr "此筛选下没有反馈"
+
+#: scripts/net/feedback_menus.gd:270 scripts/net/feedback_menus.gd:550
+msgid "Página mais antiga|vai para a página seguinte, com os feedbacks mais velhos"
+msgstr "更早一页|翻到下一页，查看更早的反馈"
+
+#: scripts/net/feedback_menus.gd:273
+msgid "Esta é a última página."
+msgstr "已是最后一页。"
+
+#: scripts/net/feedback_menus.gd:276 scripts/net/feedback_menus.gd:552
+msgid "Página mais nova|volta para a página anterior, com os feedbacks mais novos"
+msgstr "更新一页|返回上一页，查看更新的反馈"
+
+#: scripts/net/feedback_menus.gd:279
+msgid "Esta é a primeira página."
+msgstr "已是第一页。"
+
+#: scripts/net/feedback_menus.gd:282
+msgid "Todos"
+msgstr "全部"
+
+#: scripts/net/feedback_menus.gd:284
+msgid "Filtrar por situação"
+msgstr "按状态筛选"
+
+#: scripts/net/feedback_menus.gd:285
+msgid "Todas"
+msgstr "全部"
+
+#: scripts/net/feedback_menus.gd:287
+msgid "Filtrar por tipo"
+msgstr "按类型筛选"
+
+#: scripts/net/feedback_menus.gd:289
+msgid "Filtrar por assunto"
+msgstr "按主题筛选"
+
+#: scripts/net/feedback_menus.gd:291
+msgid "Atualizar|pede esta página de novo ao servidor"
+msgstr "刷新|向服务器重新请求此页"
+
+#: scripts/net/feedback_menus.gd:297
+msgid "todas as situações"
+msgstr "所有状态"
+
+#: scripts/net/feedback_menus.gd:319
+msgid "Feedbacks recebidos: {filtro}. Página {pagina} de {paginas}, {total} no total"
+msgstr "收到的反馈：{filtro}。第 {pagina} 页，共 {paginas} 页，合计 {total} 条"
+
+#: scripts/net/feedback_menus.gd:339
+msgid "Carregando o feedback {num}"
+msgstr "正在加载反馈 {num}"
+
+#: scripts/net/feedback_menus.gd:351
+msgid "Feedback {num}, {tipo}"
+msgstr "反馈 {num}，{tipo}"
+
+#: scripts/net/feedback_menus.gd:384
+msgid "Sugerir para o feedback {num}"
+msgstr "为反馈 {num} 提建议"
+
+#: scripts/net/feedback_menus.gd:397 scripts/net/lobby_social.gd:201
+msgid "Ouvir de novo"
+msgstr "重听"
+
+#: scripts/net/feedback_menus.gd:399
+msgid "Ouvir por partes|o texto longo em pedaços, para andar com as setas"
+msgstr "分段朗读|把长文分段，便于用方向键移动"
+
+#: scripts/net/feedback_menus.gd:407
+msgid "Marcar como não lido"
+msgstr "标记为未读"
+
+#: scripts/net/feedback_menus.gd:407
+msgid "Marcar como lido"
+msgstr "标记为已读"
+
+#: scripts/net/feedback_menus.gd:413
+msgid "|Enter sugere outra; um administrador decide"
+msgstr "|回车提出另一条建议；由管理员决定"
+
+#: scripts/net/feedback_menus.gd:414
+msgid "Situação: {situacao}"
+msgstr "状态：{situacao}"
+
+#: scripts/net/feedback_menus.gd:415
+msgid "Prioridade: {prioridade}"
+msgstr "优先级：{prioridade}"
+
+#: scripts/net/feedback_menus.gd:416
+msgid "Juntar a outro, repetido|este passa a contar no original, que mostra quantas pessoas relataram"
+msgstr "合并到另一条（重复）|本条计入原反馈，原反馈会显示报告人数"
+
+#: scripts/net/feedback_menus.gd:417
+msgid "Sugerir juntar a outro, repetido|um administrador decide"
+msgstr "建议合并到另一条（重复）|由管理员决定"
+
+#: scripts/net/feedback_menus.gd:422
+msgid "Responder à pessoa|ela vê a resposta em Meus feedbacks"
+msgstr "回复提交者|对方可在“我的反馈”中看到"
+
+#: scripts/net/feedback_menus.gd:422
+msgid "Resposta enviada: {texto}"
+msgstr "回复已发送：{texto}"
+
+#: scripts/net/feedback_menus.gd:424
+msgid "Anotação interna: nenhuma"
+msgstr "内部备注：无"
+
+#: scripts/net/feedback_menus.gd:424
+msgid "Anotação interna: {anotacao}"
+msgstr "内部备注：{anotacao}"
+
+#: scripts/net/feedback_menus.gd:425
+msgid "|só os administradores veem"
+msgstr "|仅管理员可见"
+
+#: scripts/net/feedback_menus.gd:426
+msgid "Apagar este feedback"
+msgstr "删除此反馈"
+
+#: scripts/net/feedback_menus.gd:426
+msgid "Apagar este feedback? Não volta"
+msgstr "删除此反馈？无法恢复"
+
+#: scripts/net/feedback_menus.gd:427 scripts/net/lobby_account.gd:146 scripts/net/lobby_cup.gd:234
+msgid "Não, voltar"
+msgstr "否，返回"
+
+#: scripts/net/feedback_menus.gd:428 scripts/net/lobby_account.gd:147 scripts/net/lobby_cup.gd:235
+msgid "Sim, apagar"
+msgstr "是，删除"
+
+#: scripts/net/feedback_menus.gd:441
+msgid "Parte {n} de {total}: {texto}"
+msgstr "第 {n} 部分，共 {total} 部分：{texto}"
+
+#: scripts/net/feedback_menus.gd:444
+msgid "Texto por partes"
+msgstr "分段文本"
+
+#: scripts/net/feedback_menus.gd:453
+msgid "|pede a versão em que foi resolvido"
+msgstr "|请求查看解决该问题的版本"
+
+#: scripts/net/feedback_menus.gd:457
+msgid "|escolha o original a que ele se junta"
+msgstr "|选择要合并到的原反馈"
+
+#: scripts/net/feedback_menus.gd:459
+msgid "Situação do feedback {num}"
+msgstr "反馈 {num} 的状态"
+
+#: scripts/net/feedback_menus.gd:466
+msgid "Resolvido em que versão?"
+msgstr "在哪个版本解决？"
+
+#: scripts/net/feedback_menus.gd:467
+msgid "Versão"
+msgstr "版本"
+
+#: scripts/net/feedback_menus.gd:468
+msgid "Marcar como resolvido"
+msgstr "标记为已解决"
+
+#: scripts/net/feedback_menus.gd:470 scripts/server/admin_service.gd:190
+msgid "Diga em que versão foi resolvido."
+msgstr "请说明在哪个版本解决。"
+
+#: scripts/net/feedback_menus.gd:481
+msgid "Prioridade {prioridade}"
+msgstr "优先级 {prioridade}"
+
+#: scripts/net/feedback_menus.gd:484
+msgid "Prioridade do feedback {num}"
+msgstr "反馈 {num} 的优先级"
+
+#: scripts/net/feedback_menus.gd:489
+msgid "Anotação interna do feedback {num}"
+msgstr "反馈 {num} 的内部备注"
+
+#: scripts/net/feedback_menus.gd:490
+msgid "Anotação"
+msgstr "备注"
+
+#: scripts/net/feedback_menus.gd:491
+msgid "Até quinhentas letras. Só os administradores veem; quem mandou o feedback, não"
+msgstr "最多五百字。仅管理员可见，提交者看不到"
+
+#: scripts/net/feedback_menus.gd:492
+msgid "Guardar a anotação"
+msgstr "保存备注"
+
+#: scripts/net/feedback_menus.gd:494
+msgid "Escreva a anotação. Para apagar, escolha Apagar a anotação."
+msgstr "请输入备注。要删除，请选择“删除备注”。"
+
+#: scripts/net/feedback_menus.gd:497
+msgid "Apagar a anotação"
+msgstr "删除备注"
+
+#: scripts/net/feedback_menus.gd:511
+msgid "Juntar o feedback {num} a qual original?"
+msgstr "将反馈 {num} 合并到哪条原反馈？"
+
+#: scripts/net/feedback_menus.gd:512
+msgid "Escolher na lista|os outros feedbacks, dos mais novos aos mais antigos"
+msgstr "从列表选择|其他反馈，从新到旧"
+
+#: scripts/net/feedback_menus.gd:513
+msgid "Número do original"
+msgstr "原反馈编号"
+
+#: scripts/net/feedback_menus.gd:514
+msgid "Juntar ao número digitado"
+msgstr "合并到输入的编号"
+
+#: scripts/net/feedback_menus.gd:516
+msgid "Digite o número do feedback original."
+msgstr "请输入原反馈编号。"
+
+#: scripts/net/feedback_menus.gd:525
+msgid "Escolha o original. Carregando"
+msgstr "选择原反馈。正在加载"
+
+#: scripts/net/feedback_menus.gd:545
+msgid "Original {num}: {feedback}"
+msgstr "原反馈 {num}：{feedback}"
+
+#: scripts/net/feedback_menus.gd:548
+msgid "Não há outro feedback para juntar"
+msgstr "没有其他可合并的反馈"
+
+#: scripts/net/feedback_menus.gd:554
+msgid "Escolha o original. Página {pagina} de {paginas}"
+msgstr "选择原反馈。第 {pagina} 页，共 {paginas} 页"
+
+#: scripts/net/lobby_account.gd:34
+msgid "Minha conta. "
+msgstr "我的账号。 "
+
+#: scripts/net/lobby_account.gd:35 scripts/net/lobby_server.gd:203
+msgid "Você está na conta {server_account}."
+msgstr "你当前登录账号 {server_account}。"
+
+#: scripts/net/lobby_account.gd:35
+msgid "Você é convidado, com o nome {my_name}. Com uma conta, você escolhe o seu nome"
+msgstr "你是访客，名字为 {my_name}。登录账号后可以自己选择名字"
+
+#: scripts/net/lobby_account.gd:38
+msgid "{server_has_email}|recebe um código no e-mail; serve para recuperar a senha"
+msgstr "{server_has_email}|通过邮箱接收验证码；可用于找回密码"
+
+#: scripts/net/lobby_account.gd:38
+msgid "Trocar o e-mail"
+msgstr "更换邮箱"
+
+#: scripts/net/lobby_account.gd:38
+msgid "Cadastrar e-mail"
+msgstr "登记邮箱"
+
+#: scripts/net/lobby_account.gd:39
+msgid "Trocar a senha|pede a senha de agora e a nova, duas vezes"
+msgstr "修改密码|需要输入当前密码，并两次输入新密码"
+
+#: scripts/net/lobby_account.gd:40
+msgid "Sair da conta|volta a ser convidado e esquece a entrada automática neste computador"
+msgstr "退出账号|恢复为访客，并清除本机的自动登录"
+
+#: scripts/net/lobby_account.gd:41
+msgid "Apagar minha conta|apaga para sempre a conta, o e-mail e os torneios salvos. Pede a senha e uma confirmação"
+msgstr "删除我的账号|永久删除账号、邮箱和已保存的赛事。需要输入密码并确认"
+
+#: scripts/net/lobby_account.gd:43
+msgid "Entrar na conta|apelido e senha de uma conta que você já criou"
+msgstr "登录账号|使用已创建账号的昵称和密码"
+
+#: scripts/net/lobby_account.gd:44 scripts/net/lobby_server.gd:44
+msgid "Criar conta|escolha um apelido que só você vai usar, uma senha e confirme o seu e-mail"
+msgstr "创建账号|选择一个只有你使用的昵称、密码，并验证邮箱"
+
+#: scripts/net/lobby_account.gd:45 scripts/net/lobby_server.gd:45
+msgid "Esqueci a senha|recebe um código no e-mail da conta e escolhe uma senha nova"
+msgstr "忘记密码|通过账号邮箱接收验证码，然后设置新密码"
+
+#: scripts/net/lobby_account.gd:54
+msgid ", indisponível|"
+msgstr "，不可用|"
+
+#: scripts/net/lobby_account.gd:58
+msgid "Apelido"
+msgstr "昵称"
+
+#: scripts/net/lobby_account.gd:59
+msgid "De 3 a 16 letras, números, ponto, hífen ou sublinhado, sem espaços. O apelido da conta é o seu nome nas salas e ninguém mais pode usá-lo"
+msgstr "3 到 16 个字母、数字、点、连字符或下划线，不能有空格。账号昵称就是你在房间里的名字，别人不能使用"
+
+#: scripts/net/lobby_account.gd:64
+msgid "De 6 a 40 caracteres. O jogo não fala nem mostra o que você digita, só quantos caracteres tem. A conexão com o servidor é criptografada e o servidor guarda só um resumo, mas não use uma senha de outro lugar"
+msgstr "6 到 40 个字符。游戏不会朗读也不会显示你输入的内容，只显示字符数。与服务器的连接已加密，服务器只保存摘要，但请不要使用在其他地方用过的密码"
+
+#: scripts/net/lobby_account.gd:68
+msgid "Lembrar neste computador"
+msgstr "在本机记住"
+
+#: scripts/net/lobby_account.gd:69
+msgid "Marcada, o jogo entra sozinho na conta da próxima vez, sem pedir a senha. Só marque num computador seu"
+msgstr "勾选后，下次游戏会自动登录账号，不再要求密码。请只在自己的电脑上勾选"
+
+#: scripts/net/lobby_account.gd:73
+msgid "Entrar na conta"
+msgstr "登录账号"
+
+#: scripts/net/lobby_account.gd:75 scripts/net/lobby_account.gd:103
+msgid "Senha"
+msgstr "密码"
+
+#: scripts/net/lobby_account.gd:77
+msgid "Entrar|confere a senha no servidor"
+msgstr "登录|在服务器上校验密码"
+
+#: scripts/net/lobby_account.gd:84
+msgid "O servidor manda um código para ele. Guarda só um resumo do endereço, que ninguém vê, nem os administradores"
+msgstr "服务器会向该邮箱发送验证码。服务器只保存地址摘要，任何人都看不到，管理员也看不到"
+
+#: scripts/net/lobby_account.gd:88
+msgid "Enviar o código|manda um código de seis números para o e-mail"
+msgstr "发送验证码|向邮箱发送六位数字验证码"
+
+#: scripts/net/lobby_account.gd:92
+msgid "Código do e-mail"
+msgstr "邮箱验证码"
+
+#: scripts/net/lobby_account.gd:93
+msgid "Os seis números que chegaram no e-mail. Valem por quinze minutos"
+msgstr "邮箱收到的六位数字。15 分钟内有效"
+
+#: scripts/net/lobby_account.gd:100
+msgid "Criar conta. Preencha, envie o código, digite o que chegar no e-mail e confirme"
+msgstr "创建账号。填写信息，发送验证码，输入邮箱收到的数字并确认"
+
+#: scripts/net/lobby_account.gd:104
+msgid "Repita a senha"
+msgstr "重复密码"
+
+#: scripts/net/lobby_account.gd:108
+msgid "Confirmar e criar a conta|confere o código, cria a conta e já entra"
+msgstr "确认并创建账号|校验验证码，创建账号并直接登录"
+
+#: scripts/net/lobby_account.gd:115
+msgid "Esqueci a senha. Digite o e-mail da conta, envie o código e escolha a senha nova"
+msgstr "忘记密码。输入账号邮箱，发送验证码，然后设置新密码"
+
+#: scripts/net/lobby_account.gd:119 scripts/net/lobby_account.gd:158
+msgid "Senha nova"
+msgstr "新密码"
+
+#: scripts/net/lobby_account.gd:120 scripts/net/lobby_account.gd:159
+msgid "Repita a senha nova"
+msgstr "重复新密码"
+
+#: scripts/net/lobby_account.gd:122
+msgid "Trocar a senha e entrar|o e-mail diz qual é o apelido da conta"
+msgstr "修改密码并登录|邮件中会说明账号昵称"
+
+#: scripts/net/lobby_account.gd:130
+msgid "E-mail da conta. Digite o e-mail, envie o código, digite o que chegar e a sua senha"
+msgstr "账号邮箱。输入邮箱，发送验证码，输入收到的数字和你的密码"
+
+#: scripts/net/lobby_account.gd:134 scripts/net/lobby_account.gd:143
+msgid "Senha da conta"
+msgstr "账号密码"
+
+#: scripts/net/lobby_account.gd:135
+msgid "Confirmar o e-mail|confere o código e a senha"
+msgstr "确认邮箱|校验验证码和密码"
+
+#: scripts/net/lobby_account.gd:142
+msgid "Apagar minha conta. Digite a senha"
+msgstr "删除我的账号。请输入密码"
+
+#: scripts/net/lobby_account.gd:144
+msgid "Apagar a conta|pergunta mais uma vez antes"
+msgstr "删除账号|会再确认一次"
+
+#: scripts/net/lobby_account.gd:145
+msgid "Apagar a conta {server_account}? Não volta: somem o e-mail, a entrada automática e os torneios salvos"
+msgstr "删除账号 {server_account}？无法恢复：邮箱、自动登录和已保存的赛事都会消失"
+
+#: scripts/net/lobby_account.gd:156
+msgid "Trocar a senha"
+msgstr "修改密码"
+
+#: scripts/net/lobby_account.gd:157
+msgid "Senha de agora"
+msgstr "当前密码"
+
+#: scripts/net/lobby_account.gd:160
+msgid "Trocar a senha|quem estava lembrado em outros computadores terá de entrar de novo"
+msgstr "修改密码|在其他电脑上记住登录的人需要重新登录"
+
+#: scripts/net/lobby_account.gd:172
+msgid "Pedindo o código. Um instante."
+msgstr "正在请求验证码。请稍候。"
+
+#: scripts/net/lobby_account.gd:179
+msgid "O código do e-mail tem seis números. Peça o código e digite o que chegar."
+msgstr "邮箱验证码是六位数字。请获取验证码并输入收到的数字。"
+
+#: scripts/net/lobby_account.gd:190
+msgid "As duas senhas são diferentes. Digite de novo."
+msgstr "两次密码不一致。请重新输入。"
+
+#: scripts/net/lobby_account.gd:196
+msgid "Criando a conta. Um instante."
+msgstr "正在创建账号。请稍候。"
+
+#: scripts/net/lobby_account.gd:211 scripts/net/lobby_account.gd:273
+msgid "As duas senhas novas são diferentes. Digite de novo."
+msgstr "两次新密码不一致。请重新输入。"
+
+#: scripts/net/lobby_account.gd:215 scripts/net/lobby_account.gd:280
+msgid "Trocando a senha. Um instante."
+msgstr "正在修改密码。请稍候。"
+
+#: scripts/net/lobby_account.gd:225 scripts/net/lobby_account.gd:242 scripts/net/lobby_account.gd:269
+msgid "Entre numa conta primeiro."
+msgstr "请先登录账号。"
+
+#: scripts/net/lobby_account.gd:231 scripts/net/lobby_account.gd:245
+msgid "Digite a senha da conta."
+msgstr "请输入账号密码。"
+
+#: scripts/net/lobby_account.gd:236
+msgid "Conferindo. Um instante."
+msgstr "正在校验。请稍候。"
+
+#: scripts/net/lobby_account.gd:248
+msgid "Apagando a conta. Um instante."
+msgstr "正在删除账号。请稍候。"
+
+#: scripts/net/lobby_account.gd:255
+msgid "Digite o apelido e a senha."
+msgstr "请输入昵称和密码。"
+
+#: scripts/net/lobby_account.gd:262
+msgid "Entrando. Um instante."
+msgstr "正在登录。请稍候。"
+
+#: scripts/net/lobby_account.gd:275
+msgid "Digite a senha de agora."
+msgstr "请输入当前密码。"
+
+#: scripts/net/lobby_account.gd:286 scripts/server/server_accounts.gd:141
+msgid "Você não está numa conta."
+msgstr "你未登录账号。"
+
+#: scripts/net/lobby_account.gd:449
+msgid "{text} Você está no campo Código do e-mail."
+msgstr "{text} 你当前在“邮箱验证码”输入框。"
+
+#: scripts/net/lobby_cup.gd:46
+msgid "Sala do torneio {title}. Escolha a partida e a sala se arruma sozinha."
+msgstr "赛事房间 {title}。选择比赛后，房间会自动安排。"
+
+#: scripts/net/lobby_cup.gd:69
+msgid "O anfitrião ainda não escolheu a partida do torneio. Quando ele escolher, quem é dos times da partida entra sozinho no time."
+msgstr "房主还没有选择赛事比赛。选定后，属于参赛球队的人会自动加入对应球队。"
+
+#: scripts/net/lobby_cup.gd:72
+msgid "Seu nome, {name}, não está cadastrado no torneio. Use o nome igual ao do cadastro, em Jogar online, Seu nome."
+msgstr "你的名字 {name} 没有登记在赛事中。请在“联机游戏”“你的名字”中使用与登记一致的名字。"
+
+#: scripts/net/lobby_cup.gd:75 scripts/server/server_tournament.gd:156
+msgid "Seu time, {t}, joga no {home}. Não dá para trocar de time no torneio."
+msgstr "你的球队 {t} 在 {home} 比赛。赛事中不能更换球队。"
+
+#: scripts/net/lobby_cup.gd:76 scripts/server/server_tournament.gd:157
+msgid "Seu time, {t}, não joga esta partida: {home} contra {away}. Você assiste."
+msgstr "你的球队 {t} 不参加这场比赛：{home} 对 {away}。你进入观战。"
+
+#: scripts/net/lobby_cup.gd:123
+msgid "Partida do torneio: {partida}. Na sala, o Time azul é {casa} e o Time vermelho, {fora}."
+msgstr "赛事比赛：{partida}。在房间中，蓝队为 {casa}，红队为 {fora}。"
+
+#: scripts/net/lobby_cup.gd:125
+msgid "Ninguém com vaga ainda."
+msgstr "还没有人占位。"
+
+#: scripts/net/lobby_cup.gd:125
+msgid "{n} pessoa com vaga."
+msgstr "{n} 人占位。"
+
+#: scripts/net/lobby_cup.gd:139 scripts/server/server_tournament.gd:198
+msgid "Resultado não guardado. {err}"
+msgstr "结果未保存。{err}"
+
+#: scripts/net/lobby_cup.gd:143
+msgid "Resultado guardado: {i}."
+msgstr "结果已保存：{i}。"
+
+#: scripts/net/lobby_cup.gd:148 scripts/net/online_lobby.gd:576 scripts/screens/tournament_menus.gd:396
+msgid "Torneio {titulo}."
+msgstr "赛事 {titulo}。"
+
+#: scripts/net/lobby_cup.gd:156
+msgid "continuar {titulo}"
+msgstr "继续 {titulo}"
+
+#: scripts/net/lobby_cup.gd:158
+msgid "{titulo}, {times} times, novo"
+msgstr "{titulo}，{times} 支球队，新建"
+
+#: scripts/net/lobby_cup.gd:159
+msgid "nenhum ainda"
+msgstr "还没有"
+
+#: scripts/net/lobby_cup.gd:167
+msgid "Montar um torneio novo|nome, times, jogadores e formato. O sorteio é feito pelo servidor"
+msgstr "组建新赛事|名称、球队、球员和赛制。抽签由服务器完成"
+
+#: scripts/net/lobby_cup.gd:169
+msgid "Continuar um torneio salvo no servidor|os torneios da sua conta, de onde pararam"
+msgstr "继续服务器上保存的赛事|你账号中的赛事，从上次进度继续"
+
+#: scripts/net/lobby_cup.gd:171
+msgid "Torneios salvos|só para quem está numa conta. Como convidado, o torneio some quando a sala fecha"
+msgstr "已保存的赛事|仅限已登录账号。访客的赛事会在房间关闭后消失"
+
+#: scripts/net/lobby_cup.gd:172
+msgid "Entre numa conta para guardar torneios no servidor. Como convidado, o torneio some quando a sala fecha."
+msgstr "登录账号后即可在服务器保存赛事。访客的赛事会在房间关闭后消失。"
+
+#: scripts/net/lobby_cup.gd:174
+msgid "Torneio da sala"
+msgstr "房间赛事"
+
+#: scripts/net/lobby_cup.gd:185
+msgid "Torneio {titulo} pronto, com {times} times. Agora escolha Criar sala."
+msgstr "赛事 {titulo} 已就绪，共 {times} 支球队。现在请选择“创建房间”。"
+
+#: scripts/net/lobby_cup.gd:200
+msgid "Torneios salvos no servidor. Carregando"
+msgstr "服务器上保存的赛事。正在加载"
+
+#: scripts/net/lobby_cup.gd:211 scripts/screens/tournament_menus.gd:98
+msgid "terminado"
+msgstr "已结束"
+
+#: scripts/net/lobby_cup.gd:211
+msgid "{cup} de {cup2} partidas"
+msgstr "已赛 {cup} / {cup2} 场"
+
+#: scripts/net/lobby_cup.gd:214
+msgid "Nenhum torneio salvo ainda"
+msgstr "还没有已保存的赛事"
+
+#: scripts/net/lobby_cup.gd:218
+msgid "Torneios salvos no servidor"
+msgstr "服务器上保存的赛事"
+
+#: scripts/net/lobby_cup.gd:225 scripts/server/room_manager.gd:595
+msgid "Torneio {titulo}"
+msgstr "赛事 {titulo}"
+
+#: scripts/net/lobby_cup.gd:226
+msgid "Usar este torneio na sala"
+msgstr "在房间中使用此赛事"
+
+#: scripts/net/lobby_cup.gd:232
+msgid "Torneio {title} escolhido. Agora escolha Criar sala."
+msgstr "已选择赛事 {title}。现在请选择“创建房间”。"
+
+#: scripts/net/lobby_cup.gd:233 scripts/screens/tournament_menus.gd:393
+msgid "Apagar este torneio|isto não volta"
+msgstr "删除此赛事|无法恢复"
+
+#: scripts/net/lobby_cup.gd:233
+msgid "Apagar o torneio {title} do servidor? Não volta"
+msgstr "从服务器删除赛事 {title}？无法恢复"
+
+#: scripts/net/lobby_cup.gd:289 scripts/net/lobby_room.gd:147
+msgid "Tabela e prêmios do torneio|classificação, resultados e prêmios"
+msgstr "赛事积分榜与奖项|排名、结果和奖项"
+
+#: scripts/net/lobby_cup.gd:293
+msgid "Partida do torneio: {config}|Escolha qual partida que falta o torneio joga agora. Os times se arrumam sozinhos"
+msgstr "赛事比赛：{config}|选择赛事当前要进行的一场未赛。球队会自动安排"
+
+#: scripts/net/lobby_cup.gd:293 scripts/net/lobby_room.gd:146
+msgid "nenhuma escolhida"
+msgstr "未选择"
+
+#: scripts/net/lobby_cup.gd:294 scripts/screens/tournament_menus.gd:390
+msgid "Partidas e correções|vitória por ausência, placar à mão ou anular uma partida"
+msgstr "比赛与更正|缺席判胜、手动比分或取消某场比赛"
+
+#: scripts/net/lobby_cup.gd:295
+msgid "Times e jogadores do torneio|nomes cadastrados"
+msgstr "赛事的球队和球员|已登记的名字"
+
+#: scripts/net/lobby_cup.gd:296 scripts/screens/tournament_menus.gd:392 scripts/screens/tournament_menus.gd:780
+msgid "Desempate e vitória por ausência"
+msgstr "决胜顺序与缺席判胜"
+
+#: scripts/net/lobby_hosting.gd:40
+msgid "Espectador não precisa marcar pronto."
+msgstr "观战者无需标记就绪。"
+
+#: scripts/net/lobby_hosting.gd:44 scripts/net/online_lobby.gd:816
+msgid "Você está travado pelo anfitrião."
+msgstr "你被房主锁定。"
+
+#: scripts/net/lobby_hosting.gd:53 scripts/net/lobby_hosting.gd:63
+msgid "Você está pronto."
+msgstr "你已就绪。"
+
+#: scripts/net/lobby_hosting.gd:53 scripts/net/lobby_hosting.gd:63
+msgid "Você não está mais pronto."
+msgstr "你已取消就绪。"
+
+#: scripts/net/lobby_hosting.gd:61 scripts/server/server_room_owner.gd:319
+msgid "{nome} está pronto."
+msgstr "{nome} 已就绪。"
+
+#: scripts/net/lobby_hosting.gd:61 scripts/server/server_room_owner.gd:319
+msgid "{nome} não está mais pronto."
+msgstr "{nome} 已取消就绪。"
+
+#: scripts/net/lobby_hosting.gd:87
+msgid "de pronto"
+msgstr "就绪状态"
+
+#: scripts/net/lobby_hosting.gd:150 scripts/server/server_room_owner.gd:281
+msgid "O gol do {time} já tem alguém."
+msgstr "{time} 的球门已有人。"
+
+#: scripts/net/lobby_hosting.gd:150 scripts/server/server_room_owner.gd:281
+msgid "A linha do {time} está cheia."
+msgstr "{time} 的场上位置已满。"
+
+#: scripts/net/lobby_hosting.gd:161 scripts/server/server_room_owner.gd:288
+msgid "o gol do {time}"
+msgstr "{time} 的球门"
+
+#: scripts/net/lobby_hosting.gd:161 scripts/server/server_room_owner.gd:288
+msgid "a linha do {time}"
+msgstr "{time} 的场上位置"
+
+#: scripts/net/lobby_hosting.gd:162 scripts/server/server_room_owner.gd:294
+msgid "{name} foi para {where}."
+msgstr "{name} 已转到 {where}。"
+
+#: scripts/net/lobby_hosting.gd:165
+msgid "O anfitrião moveu {name} para {where}."
+msgstr "房主将 {name} 移到 {where}。"
+
+#: scripts/net/lobby_hosting.gd:166
+msgid "O anfitrião te moveu para {where}."
+msgstr "房主将你移到 {where}。"
+
+#: scripts/net/lobby_hosting.gd:171 scripts/net/lobby_hosting.gd:173 scripts/server/server_room_owner.gd:295
+msgid "Você foi para {where}."
+msgstr "你已转到 {where}。"
+
+#: scripts/net/lobby_hosting.gd:186 scripts/server/server_room_owner.gd:309
+msgid "{name} virou espectador."
+msgstr "{name} 转为观战。"
+
+#: scripts/net/lobby_hosting.gd:188
+msgid "O anfitrião moveu {name} para espectador."
+msgstr "房主将 {name} 移到观战席。"
+
+#: scripts/net/lobby_hosting.gd:189
+msgid "O anfitrião te moveu para espectador."
+msgstr "房主将你移到观战席。"
+
+#: scripts/net/lobby_hosting.gd:194 scripts/net/lobby_hosting.gd:196 scripts/server/server_room_owner.gd:309
+msgid "Você virou espectador."
+msgstr "你已转为观战。"
+
+#: scripts/net/lobby_hosting.gd:208 scripts/server/server_room_owner.gd:208
+msgid "Escolha primeiro a partida do torneio."
+msgstr "请先选择赛事比赛。"
+
+#: scripts/net/lobby_hosting.gd:214
+msgid "Ainda falta marcar pronto: {waiting}. Pronto fica na sala, ou a tecla {ready_key_text}."
+msgstr "还有人未标记就绪：{waiting}。就绪按钮在房间中，或使用 {ready_key_text} 键。"
+
+#: scripts/net/lobby_hosting.gd:219 scripts/server/server_room_owner.gd:219
+msgid "O {team} tem mais pessoas que vagas. Aumente os jogadores por time ou troque alguém de time."
+msgstr "{team} 的人数超过空位。请增加每队人数，或把某人换到另一队。"
+
+#: scripts/net/lobby_hosting.gd:296 scripts/net/lobby_hosting.gd:325 scripts/net/online_lobby.gd:979
+msgid "De volta à sala."
+msgstr "已回到房间。"
+
+#: scripts/net/lobby_hosting.gd:305 scripts/server/server_room_match.gd:188
+msgid "Partida cancelada pelo anfitrião."
+msgstr "比赛已被房主取消。"
+
+#: scripts/net/lobby_moderation.gd:28
+msgid "pelo dono da sala"
+msgstr "由房主"
+
+#: scripts/net/lobby_moderation.gd:28
+msgid "pelo anfitrião"
+msgstr "由房主"
+
+#: scripts/net/lobby_moderation.gd:30
+msgid "Você está travado {who}."
+msgstr "你被{who}锁定。"
+
+#: scripts/net/lobby_moderation.gd:32
+msgid "A sala está travada {who}."
+msgstr "房间被{who}锁定。"
+
+#: scripts/net/lobby_moderation.gd:49 scripts/server/admin_service.gd:1074
+msgid "no gol"
+msgstr "在球门"
+
+#: scripts/net/lobby_moderation.gd:49 scripts/server/admin_service.gd:1074
+msgid "na linha"
+msgstr "在场上"
+
+#: scripts/net/lobby_moderation.gd:59
+msgid "Travar a sala"
+msgstr "锁定房间"
+
+#: scripts/net/lobby_moderation.gd:61
+msgid "Travada, ninguém além de você troca de time ou de posição. Quem entra continua entrando"
+msgstr "锁定后，除你之外任何人都不能换队或换位置。新加入的人仍可进入"
+
+#: scripts/net/lobby_moderation.gd:66
+msgid "{peer}, {peer2}|Mover, travar ou expulsar"
+msgstr "{peer}，{peer2}|移动、锁定或踢出"
+
+#: scripts/net/lobby_moderation.gd:68 scripts/net/lobby_room.gd:215 scripts/net/lobby_social.gd:193
+msgid "Ninguém além de você na sala"
+msgstr "房间里只有你"
+
+#: scripts/net/lobby_moderation.gd:68 scripts/net/lobby_room.gd:215 scripts/net/lobby_social.gd:193
+msgid "Ninguém além de você na sala."
+msgstr "房间里只有你。"
+
+#: scripts/net/lobby_moderation.gd:74
+msgid "Pessoas da sala. Escolha uma pessoa para mover, travar ou expulsar"
+msgstr "房间成员。选择一人进行移动、锁定或踢出"
+
+#: scripts/net/lobby_moderation.gd:81 scripts/net/lobby_moderation.gd:96
+msgid "Expulsar {name} da sala"
+msgstr "将 {name} 踢出房间"
+
+#: scripts/net/lobby_moderation.gd:83 scripts/net/lobby_moderation.gd:98
+msgid "Gerenciar {nome}, {onde}"
+msgstr "管理 {nome}，{onde}"
+
+#: scripts/net/lobby_moderation.gd:85
+msgid "Destravar {nome}"
+msgstr "解锁 {nome}"
+
+#: scripts/net/lobby_moderation.gd:85
+msgid "Travar {nome}"
+msgstr "锁定 {nome}"
+
+#: scripts/net/lobby_moderation.gd:85
+msgid "|Travado, ele não troca de time nem de posição, nem marca pronto sozinho"
+msgstr "|锁定后，他不能换队、换位置，也不能自己标记就绪"
+
+#: scripts/net/lobby_moderation.gd:93
+msgid "Mover para {sp} do {t}{there}"
+msgstr "移到 {t} 的 {sp}{there}"
+
+#: scripts/net/lobby_moderation.gd:93
+msgid "o gol"
+msgstr "球门"
+
+#: scripts/net/lobby_moderation.gd:93
+msgid "a linha"
+msgstr "场上"
+
+#: scripts/net/lobby_moderation.gd:93
+msgid ", já está aí"
+msgstr "，已经在那里了"
+
+#: scripts/net/lobby_moderation.gd:95
+msgid "Mover para espectador{peer}"
+msgstr "移到观战席{peer}"
+
+#: scripts/net/lobby_moderation.gd:95
+msgid ", já é"
+msgstr "，已经是了"
+
+#: scripts/net/lobby_moderation.gd:103
+msgid "Expulsar {name} da sala? Ele pode entrar de novo"
+msgstr "将 {name} 踢出房间？他可以再次进入"
+
+#: scripts/net/lobby_moderation.gd:105 scripts/net/server_admin_menus.gd:381
+msgid "Sim, expulsar {name}"
+msgstr "是，踢出 {name}"
+
+#: scripts/net/lobby_moderation.gd:122 scripts/net/lobby_social.gd:251 scripts/net/lobby_social.gd:553
+msgid "Essa pessoa não está mais na sala."
+msgstr "此人已不在房间。"
+
+#: scripts/net/lobby_moderation.gd:126 scripts/server/server_room_owner.gd:180
+msgid "{name} já é espectador."
+msgstr "{name} 已是观战者。"
+
+#: scripts/net/lobby_moderation.gd:129 scripts/server/server_room_owner.gd:184
+msgid "{name} já está aí."
+msgstr "{name} 已经在那里了。"
+
+#: scripts/net/lobby_moderation.gd:144
+msgid "{nome} foi travado pelo anfitrião."
+msgstr "{nome} 被房主锁定。"
+
+#: scripts/net/lobby_moderation.gd:144 scripts/server/server_room_owner.gd:166
+msgid "{nome} foi destravado."
+msgstr "{nome} 已解锁。"
+
+#: scripts/net/lobby_moderation.gd:145
+msgid "Você foi travado pelo anfitrião: não troca de time nem de posição, nem marca pronto."
+msgstr "你被房主锁定：不能换队、不能换位置，也不能标记就绪。"
+
+#: scripts/net/lobby_moderation.gd:145 scripts/server/server_room_owner.gd:165
+msgid "Você foi destravado."
+msgstr "你已解锁。"
+
+#: scripts/net/lobby_moderation.gd:159
+msgid "O anfitrião travou a sala: ninguém troca de time até ele destravar."
+msgstr "房主锁定了房间：在他解锁前，任何人都不能换队。"
+
+#: scripts/net/lobby_moderation.gd:159
+msgid "O anfitrião destravou a sala: todos podem trocar de time."
+msgstr "房主解锁了房间：所有人可以换队。"
+
+#: scripts/net/lobby_moderation.gd:174
+msgid "O anfitrião expulsou você da sala."
+msgstr "房主将你移出了房间。"
+
+#: scripts/net/lobby_moderation.gd:177 scripts/server/server_room_owner.gd:199
+msgid "{name} foi expulso da sala."
+msgstr "{name} 已被移出房间。"
+
+#: scripts/net/lobby_ranking.gd:8 scripts/net/lobby_server.gd:402
+msgid "Ranqueada"
+msgstr "排位赛"
+
+#: scripts/net/lobby_ranking.gd:8
+msgid "Torneios"
+msgstr "锦标赛"
+
+#: scripts/net/lobby_ranking.gd:47
+msgid "Sem temporada agora. A próxima é a temporada {n}"
+msgstr "当前没有赛季。下一个是第 {n} 赛季"
+
+#: scripts/net/lobby_ranking.gd:49
+msgid "Pré-temporada da temporada {n}, só para treinar"
+msgstr "第 {n} 赛季季前赛，仅供练习"
+
+#: scripts/net/lobby_ranking.gd:51
+msgid "Temporada 0, de testes (beta)"
+msgstr "第 0 赛季，测试版"
+
+#: scripts/net/lobby_ranking.gd:52
+msgid "Temporada {n}"
+msgstr "第 {n} 赛季"
+
+#: scripts/net/lobby_ranking.gd:69
+msgid "Agora não há temporada. Abre quando a próxima começar; as anteriores estão em Temporadas passadas."
+msgstr "当前没有赛季。下个赛季开始后开放；往季在“往季”中。"
+
+#: scripts/net/lobby_ranking.gd:78
+msgid "Temporada de testes: quando a temporada 1 começar, os pontos e estas estatísticas começam do zero."
+msgstr "测试赛季：第 1 赛季开始后，积分和这些统计将从零开始。"
+
+#: scripts/net/lobby_ranking.gd:82
+msgid "linha"
+msgstr "场上"
+
+#: scripts/net/lobby_ranking.gd:90 scripts/screens/cup_menus.gd:369 scripts/screens/tournament_menus.gd:444
+msgid "{n} vitória"
+msgstr "{n} 胜"
+
+#: scripts/net/lobby_ranking.gd:91 scripts/screens/cup_menus.gd:369 scripts/screens/tournament_menus.gd:444
+msgid "{n} empate"
+msgstr "{n} 平"
+
+#: scripts/net/lobby_ranking.gd:91 scripts/screens/cup_menus.gd:370 scripts/screens/tournament_menus.gd:445
+msgid "{n} derrota"
+msgstr "{n} 负"
+
+#: scripts/net/lobby_ranking.gd:95
+msgid "conta apagada"
+msgstr "账号已删除"
+
+#: scripts/net/lobby_ranking.gd:100
+msgid "falta {n} partida para aparecer no ranking"
+msgstr "还需 {n} 场才能上榜"
+
+#: scripts/net/lobby_ranking.gd:110
+msgid "vitória"
+msgstr "胜"
+
+#: scripts/net/lobby_ranking.gd:110
+msgid "empate"
+msgstr "平"
+
+#: scripts/net/lobby_ranking.gd:110
+msgid "derrota"
+msgstr "负"
+
+#: scripts/net/lobby_ranking.gd:110
+msgid "derrota por abandono"
+msgstr "弃权判负"
+
+#: scripts/net/lobby_ranking.gd:112
+msgid "Partida ranqueada que você não ouviu, {onde}: {resultado}."
+msgstr "你未收听的一场排位赛，{onde}：{resultado}。"
+
+#: scripts/net/lobby_ranking.gd:113
+msgid "Ranqueada, {onde}: {resultado}."
+msgstr "排位赛，{onde}：{resultado}。"
+
+#: scripts/net/lobby_ranking.gd:115
+msgid "Você ganhou {pontos} e agora tem {total}."
+msgstr "你获得 {pontos} 分，现在共 {total} 分。"
+
+#: scripts/net/lobby_ranking.gd:117
+msgid "Você perdeu {pontos} e agora tem {total}."
+msgstr "你失去 {pontos} 分，现在共 {total} 分。"
+
+#: scripts/net/lobby_ranking.gd:119
+msgid "Os seus pontos não mudaram: {total}."
+msgstr "你的积分没有变化：{total}。"
+
+#: scripts/net/lobby_ranking.gd:122
+msgid "você saiu e não voltou a tempo"
+msgstr "你离开后未及时回来"
+
+#: scripts/net/lobby_ranking.gd:125
+msgid "o time adversário era mais forte"
+msgstr "对手球队更强"
+
+#: scripts/net/lobby_ranking.gd:127
+msgid "o time adversário era mais fraco"
+msgstr "对手球队更弱"
+
+#: scripts/net/lobby_ranking.gd:129
+msgid "os times tinham força parecida"
+msgstr "双方实力接近"
+
+#: scripts/net/lobby_ranking.gd:133
+msgid "só pessoas dos dois lados: vale 100 por cento"
+msgstr "双方都是真人：按 100% 计算"
+
+#: scripts/net/lobby_ranking.gd:135
+msgid "havia bots: vale {n} por cento"
+msgstr "有电脑球员：按 {n}% 计算"
+
+#: scripts/net/lobby_ranking.gd:137
+msgid "um time só de bots: vale {n} por cento"
+msgstr "对手全为电脑球员：按 {n}% 计算"
+
+#: scripts/net/lobby_ranking.gd:139
+msgid "você já enfrentou essas pessoas hoje: vale {n} por cento disso"
+msgstr "你今天已与这些人交手：按其中的 {n}% 计算"
+
+#: scripts/net/lobby_ranking.gd:141
+msgid "vencendo só bots, ninguém passa de {n} pontos"
+msgstr "只战胜电脑球员时，积分最高 {n} 分"
+
+#: scripts/net/lobby_ranking.gd:143
+msgid "você já fez as {n} partidas pontuadas de hoje contra um time só de bots, então esta não conta"
+msgstr "你今天与全电脑球队的计分场次已达 {n} 场，本场不计分"
+
+#: scripts/net/lobby_ranking.gd:144
+msgid "Por quê: {motivos}."
+msgstr "原因：{motivos}。"
+
+#: scripts/net/lobby_ranking.gd:146
+msgid "É a pré-temporada: vale só para treinar, e a tabela zera quando a temporada começar."
+msgstr "这是季前赛：仅供练习，赛季开始时榜单清零。"
+
+#: scripts/net/lobby_ranking.gd:148
+msgid "É a temporada 0, de testes (beta): não vale para as temporadas oficiais."
+msgstr "这是第 0 赛季，测试版：不计入正式赛季。"
+
+#: scripts/net/lobby_ranking.gd:174
+msgid "Meus pontos chegaram."
+msgstr "我的积分已到账。"
+
+#: scripts/net/lobby_ranking.gd:175
+msgid "Estatísticas carregadas."
+msgstr "统计已加载。"
+
+#: scripts/net/lobby_ranking.gd:183
+msgid "Ninguém classificado ainda."
+msgstr "还没有人上榜。"
+
+#: scripts/net/lobby_ranking.gd:183
+msgid "{n} pessoa na tabela"
+msgstr "榜上 {n} 人"
+
+#: scripts/net/lobby_ranking.gd:189 scripts/net/lobby_ranking.gd:261
+msgid "Ainda não jogou ranqueadas nesta temporada."
+msgstr "本赛季还没有打过排位赛。"
+
+#: scripts/net/lobby_ranking.gd:189
+msgid "Ranking carregado."
+msgstr "排位榜已加载。"
+
+#: scripts/net/lobby_ranking.gd:193 scripts/net/lobby_ranking.gd:416
+msgid "Nenhuma temporada encerrada ainda."
+msgstr "还没有已结束的赛季。"
+
+#: scripts/net/lobby_ranking.gd:193
+msgid "{n} temporada encerrada"
+msgstr "{n} 个已结束的赛季"
+
+#: scripts/net/lobby_ranking.gd:212
+msgid "Ranking e estatísticas"
+msgstr "排位与统计"
+
+#: scripts/net/lobby_ranking.gd:216
+msgid "Meus pontos|a sua posição e os seus pontos nesta temporada"
+msgstr "我的积分|本赛季你的名次和积分"
+
+#: scripts/net/lobby_ranking.gd:217
+msgid "Minhas estatísticas|a sua carreira: ranqueada, amistosos e torneios"
+msgstr "我的统计|你的生涯：排位、友谊赛和锦标赛"
+
+#: scripts/net/lobby_ranking.gd:218
+msgid "Tabela da temporada|a classificação de linha e de goleiro"
+msgstr "赛季榜单|场上和门将排名"
+
+#: scripts/net/lobby_ranking.gd:219
+msgid "Temporadas passadas|os campeões e as tabelas de antes"
+msgstr "往季|历届冠军和榜单"
+
+#: scripts/net/lobby_ranking.gd:220 scripts/net/lobby_ranking.gd:465
+msgid "Como funcionam os pontos"
+msgstr "积分规则"
+
+#: scripts/net/lobby_ranking.gd:231 scripts/server/server_ranking.gd:196
+msgid "Seus pontos e estatísticas são de quem tem conta. Crie uma ou entre numa, em Minha conta."
+msgstr "积分和统计仅限已登录账号。请在“我的账号”中创建或登录账号。"
+
+#: scripts/net/lobby_ranking.gd:239
+msgid "Meus pontos"
+msgstr "我的积分"
+
+#: scripts/net/lobby_ranking.gd:248
+msgid "Ranking de {nome}"
+msgstr "{nome} 的排位"
+
+#: scripts/net/lobby_ranking.gd:269
+msgid "{pos}º de {total}"
+msgstr "第 {pos} 名，共 {total} 人"
+
+#: scripts/net/lobby_ranking.gd:283
+msgid "Você ainda não jogou ranqueadas nesta temporada. Crie uma sala no modo Ranqueada, ou entre numa."
+msgstr "你本赛季还没有打过排位赛。请在排位赛模式创建或加入房间。"
+
+#: scripts/net/lobby_ranking.gd:284
+msgid "Partidas pontuadas hoje contra um time só de bots: {n} de {max}."
+msgstr "今天对全电脑球队的计分场次：{max} 场中已打 {n} 场。"
+
+#: scripts/net/lobby_ranking.gd:296
+msgid "Minhas estatísticas"
+msgstr "我的统计"
+
+#: scripts/net/lobby_ranking.gd:313
+msgid "{grupo}: nenhuma partida."
+msgstr "{grupo}：没有比赛。"
+
+#: scripts/net/lobby_ranking.gd:315
+msgid "{grupo}: {resumo}|Enter abre todos os números"
+msgstr "{grupo}：{resumo}|回车展开全部数据"
+
+#: scripts/net/lobby_ranking.gd:324
+msgid "Abandonos: {n}"
+msgstr "弃权：{n}"
+
+#: scripts/net/lobby_ranking.gd:325
+msgid "Partidas na linha: {linha}. No gol: {gol}"
+msgstr "场上比赛：{linha}。门将比赛：{gol}"
+
+#: scripts/net/lobby_ranking.gd:326
+msgid "Minutos em campo: {n}"
+msgstr "在场时间：{n} 分钟"
+
+#: scripts/net/lobby_ranking.gd:327
+msgid "Gols do seu time: {pro}. Gols sofridos pelo time: {contra}"
+msgstr "你的球队进球：{pro}。球队失球：{contra}"
+
+#: scripts/net/lobby_ranking.gd:330
+msgid "Chutes: {n}, no gol: {gol}"
+msgstr "射门：{n}，射正：{gol}"
+
+#: scripts/net/lobby_ranking.gd:331
+msgid "Passes: {n}, certos: {certos}"
+msgstr "传球：{n}，成功：{certos}"
+
+#: scripts/net/lobby_ranking.gd:334
+msgid "Faltas cometidas: {n}"
+msgstr "犯规：{n}"
+
+#: scripts/net/lobby_ranking.gd:336
+msgid "Defesas no gol: {n}"
+msgstr "门将扑救：{n}"
+
+#: scripts/net/lobby_ranking.gd:337
+msgid "Gols sofridos no gol: {n}"
+msgstr "门将失球：{n}"
+
+#: scripts/net/lobby_ranking.gd:338
+msgid "Jogos sem sofrer gol: {n}"
+msgstr "零封场次：{n}"
+
+#: scripts/net/lobby_ranking.gd:355
+msgid "Tabela da temporada de agora. Escolha a posição"
+msgstr "本赛季榜单。请选择位置"
+
+#: scripts/net/lobby_ranking.gd:356
+msgid "Tabela. {nome}. Escolha a posição"
+msgstr "榜单。{nome}。请选择位置"
+
+#: scripts/net/lobby_ranking.gd:384
+msgid "Ninguém classificado ainda. Para aparecer, são precisas {n} partidas."
+msgstr "还没有人上榜。需要打满 {n} 场才能上榜。"
+
+#: scripts/net/lobby_ranking.gd:387
+msgid "Você: {linha}"
+msgstr "你：{linha}"
+
+#: scripts/net/lobby_ranking.gd:393
+msgid "{pos}º, {nome}, {pontos}. {partidas}."
+msgstr "第 {pos} 名，{nome}，{pontos} 分。{partidas}。"
+
+#: scripts/net/lobby_ranking.gd:400
+msgid "Temporadas passadas"
+msgstr "往季"
+
+#: scripts/net/lobby_ranking.gd:409
+msgid "Agora: {nome}."
+msgstr "当前：{nome}。"
+
+#: scripts/net/lobby_ranking.gd:412
+msgid "{nome}|primeiros lugares e tabelas dos testes, sem valer título"
+msgstr "{nome}|测试期的榜首和榜单，不计冠军"
+
+#: scripts/net/lobby_ranking.gd:413
+msgid "{nome}|campeões e tabelas"
+msgstr "{nome}|冠军和榜单"
+
+#: scripts/net/lobby_ranking.gd:431
+msgid "Primeiro nos testes, {onde}: {nome}, com {pontos}. Não conta como título."
+msgstr "测试期第一，{onde}：{nome}，{pontos} 分。不计冠军。"
+
+#: scripts/net/lobby_ranking.gd:432
+msgid "Campeão, {onde}: {nome}, com {pontos}."
+msgstr "冠军，{onde}：{nome}，{pontos} 分。"
+
+#: scripts/net/lobby_ranking.gd:435
+msgid "Ninguém se classificou nesta temporada."
+msgstr "本赛季无人上榜。"
+
+#: scripts/net/lobby_ranking.gd:436
+msgid "Tabelas desta temporada"
+msgstr "本赛季榜单"
+
+#: scripts/net/lobby_ranking.gd:443
+msgid "Quais partidas contam"
+msgstr "哪些比赛计分"
+
+#: scripts/net/lobby_ranking.gd:443
+msgid "Contam as partidas das salas no modo Ranqueada. Há dois rankings, um de linha e um de goleiro, e as partidas de todos os tamanhos de time contam neles. Todos começam com {n} pontos."
+msgstr "排位赛模式房间中的比赛计分。榜单分场上和门将两个，所有队伍人数的比赛都计入。所有人从 {n} 分开始。"
+
+#: scripts/net/lobby_ranking.gd:444
+msgid "Vitória e derrota"
+msgstr "胜负"
+
+#: scripts/net/lobby_ranking.gd:444
+msgid "Vencer um time mais forte vale mais; perder para um mais fraco tira mais. Na ranqueada, o empate é decidido nos pênaltis."
+msgstr "战胜更强的球队得分更多；输给更弱的球队扣分更多。排位赛中，平局由点球决出。"
+
+#: scripts/net/lobby_ranking.gd:445
+msgid "Pessoas e bots"
+msgstr "真人与电脑"
+
+#: scripts/net/lobby_ranking.gd:445
+msgid "Só pessoas dos dois lados: a partida vale 100 por cento. Com alguns bots: de 40 a 90 por cento, conforme quantas pessoas há. Contra um time só de bots: 10 por cento."
+msgstr "双方都是真人：按 100% 计。有电脑球员：按 40% 到 90% 计，视真人数而定。对全电脑球队：10%。"
+
+#: scripts/net/lobby_ranking.gd:446
+msgid "Só contra bots"
+msgstr "只对电脑"
+
+#: scripts/net/lobby_ranking.gd:446
+msgid "Contra um time só de bots, contam no máximo {max} partidas por dia, e vencendo assim ninguém passa de {teto} pontos."
+msgstr "对全电脑球队，每天最多计 {max} 场，且靠此获胜积分最高 {teto} 分。"
+
+#: scripts/net/lobby_ranking.gd:447
+msgid "A mesma pessoa"
+msgstr "同一对手"
+
+#: scripts/net/lobby_ranking.gd:447
+msgid "Enfrentar a mesma pessoa várias vezes no mesmo dia vale cada vez menos."
+msgstr "同一天多次对阵同一人，每次计分递减。"
+
+#: scripts/net/lobby_ranking.gd:448
+msgid "Quem sai"
+msgstr "中途离开"
+
+#: scripts/net/lobby_ranking.gd:448
+msgid "Quem sai e não volta em 1 minuto perde, e um bot joga no lugar."
+msgstr "离开后 1 分钟内不回来判负，由电脑球员顶替。"
+
+#: scripts/net/lobby_ranking.gd:449
+msgid "A tabela"
+msgstr "榜单"
+
+#: scripts/net/lobby_ranking.gd:449
+msgid "Só aparece na tabela quem jogou pelo menos {n} partidas na temporada."
+msgstr "本赛季至少打满 {n} 场才会上榜。"
+
+#: scripts/net/lobby_ranking.gd:450
+msgid "As temporadas"
+msgstr "赛季"
+
+#: scripts/net/lobby_ranking.gd:450
+msgid "As temporadas começam e terminam quando a administração avisa. Na virada todos recomeçam; as tabelas e os campeões ficam guardados, e as suas estatísticas não zeram."
+msgstr "赛季由管理组通知开始和结束。换季时所有人重新开始；榜单和冠军会保留，你的统计不会清零。"
+
+#: scripts/net/lobby_ranking.gd:451
+msgid "Entre temporadas"
+msgstr "赛季之间"
+
+#: scripts/net/lobby_ranking.gd:451
+msgid "Entre uma temporada e outra a ranqueada fica fechada. Antes de uma temporada pode haver a pré-temporada: a ranqueada vale só para treinar, não entra nas estatísticas, e a tabela zera quando a temporada começa."
+msgstr "两个赛季之间排位赛关闭。赛季前可能有季前赛：排位赛仅供练习，不计入统计，赛季开始时榜单清零。"
+
+#: scripts/net/lobby_ranking.gd:454 scripts/net/lobby_ranking.gd:458 scripts/net/lobby_ranking.gd:460
+msgid "Agora"
+msgstr "当前"
+
+#: scripts/net/lobby_ranking.gd:454
+msgid "Agora é a temporada 0, de testes (beta). Depois dela vêm a pré-temporada e a temporada 1, quando os pontos e as estatísticas começam do zero. A tabela dos testes fica nas temporadas passadas, sem valer título."
+msgstr "当前是第 0 赛季，测试版。之后是季前赛和第 1 赛季，届时积分和统计从零开始。测试期榜单留在往季中，不计冠军。"
+
+#: scripts/net/lobby_ranking.gd:454
+msgid "Quando a temporada 1 começar, os pontos e as estatísticas dos testes começam do zero. A tabela dos testes fica nas temporadas passadas, sem valer título."
+msgstr "第 1 赛季开始时，测试期的积分和统计从零开始。测试期榜单留在往季中，不计冠军。"
+
+#: scripts/net/lobby_ranking.gd:456
+msgid "Temporada 0"
+msgstr "第 0 赛季"
+
+#: scripts/net/lobby_ranking.gd:456
+msgid "A temporada 0 foi de testes (beta): não vale título e não entra nas estatísticas."
+msgstr "第 0 赛季为测试版：不计冠军，也不计入统计。"
+
+#: scripts/net/lobby_ranking.gd:458
+msgid "Agora não há temporada: a ranqueada está fechada. A próxima é a temporada {n}."
+msgstr "当前没有赛季：排位赛已关闭。下一个是第 {n} 赛季。"
+
+#: scripts/net/lobby_ranking.gd:460
+msgid "Agora é a pré-temporada da temporada {n}: a ranqueada vale só para treinar, e a tabela zera quando ela começar."
+msgstr "当前是第 {n} 赛季的季前赛：排位赛仅供练习，赛季开始时榜单清零。"
+
+#: scripts/net/lobby_room.gd:60 scripts/net/server_admin_menus.gd:17
+msgid "moderador do servidor"
+msgstr "服务器版主"
+
+#: scripts/net/lobby_room.gd:62
+msgid "capitão"
+msgstr "队长"
+
+#: scripts/net/lobby_room.gd:64
+msgid "silenciado"
+msgstr "已禁言"
+
+#: scripts/net/lobby_room.gd:66
+msgid "travado pelo dono"
+msgstr "被房主锁定"
+
+#: scripts/net/lobby_room.gd:66
+msgid "travado pelo anfitrião"
+msgstr "被房主锁定"
+
+#: scripts/net/lobby_room.gd:77 scripts/net/lobby_room.gd:372
+msgid "{n} bot"
+msgstr "{n} 名电脑球员"
+
+#: scripts/net/lobby_room.gd:78 scripts/net/lobby_room.gd:92 scripts/net/lobby_server.gd:265
+msgid "ninguém"
+msgstr "无人"
+
+#: scripts/net/lobby_room.gd:83
+msgid "bot"
+msgstr "电脑球员"
+
+#: scripts/net/lobby_room.gd:87
+msgid "linha: {linha}. Gol: {gol}"
+msgstr "场上：{linha}。门将：{gol}"
+
+#: scripts/net/lobby_room.gd:98
+msgid "sem capitão, sorteado"
+msgstr "无队长，已抽签"
+
+#: scripts/net/lobby_room.gd:116
+msgid "A partida começa sozinha, depois de uma contagem curta, quando todos que ocupam vaga marcam pronto. Quem sai no meio e não volta em 1 minuto perde."
+msgstr "所有占位者标记就绪后，短暂倒计时结束比赛自动开始。中途离开且 1 分钟内不回来判负。"
+
+#: scripts/net/lobby_room.gd:117
+msgid "Ranqueada: {ready_count} de {slot_players} prontos|{config}. {people_text}, {spectator_count_text}"
+msgstr "排位赛：{slot_players} 人中 {ready_count} 人已就绪|{config}。{people_text}，{spectator_count_text}"
+
+#: scripts/net/lobby_room.gd:120
+msgid "Começar a partida: {ready_count} de {slot_players} prontos|{config}. {people_text}, {spectator_count_text}"
+msgstr "开始比赛：{slot_players} 人中 {ready_count} 人已就绪|{config}。{people_text}，{spectator_count_text}"
+
+#: scripts/net/lobby_room.gd:122
+msgid "Quem manda na sala ajusta a partida e começa."
+msgstr "房主调整比赛并开始。"
+
+#: scripts/net/lobby_room.gd:123
+msgid "Esperando {server_mode} começar|{config}. {people_text}"
+msgstr "等待{server_mode}开始|{config}。{people_text}"
+
+#: scripts/net/lobby_room.gd:123 scripts/net/lobby_room.gd:381
+msgid "o dono da sala"
+msgstr "房主"
+
+#: scripts/net/lobby_room.gd:123 scripts/net/lobby_room.gd:381
+msgid "quem criou a sala"
+msgstr "房间创建者"
+
+#: scripts/net/lobby_room.gd:127
+msgid "Sobre o torneio: {torneio}|Enter lê o formato, as fases, as regras e a partida de agora"
+msgstr "赛事信息：{torneio}|回车朗读赛制、阶段、规则和当前比赛"
+
+#: scripts/net/lobby_room.gd:129
+msgid "Times|{sala} Entre para ver as vagas, escolher a sua e ver o capitão"
+msgstr "球队|{sala} 进入后查看空位、选择位置并查看队长"
+
+#: scripts/net/lobby_room.gd:131
+msgid "Espectadores: {spectators_text}|Quem só assiste. Não joga e não precisa marcar pronto. Tecla 3 na sala"
+msgstr "观战者：{spectators_text}|只观战的人。不参赛，无需标记就绪。房间中按 3"
+
+#: scripts/net/lobby_room.gd:133
+msgid "Sua ficha|"
+msgstr "你的资料|"
+
+#: scripts/net/lobby_room.gd:137
+msgid "Última partida ranqueada|Enter fala quantos pontos você ganhou ou perdeu e por quê"
+msgstr "最近一场排位赛|回车播报你得了或丢了多少分，以及原因"
+
+#: scripts/net/lobby_room.gd:140
+msgid "Administração desta sala|tirar pessoas, expulsar, banir, avisar, chat ou fechar a sala, mesmo sem ser o dono"
+msgstr "本房间管理|移人、踢出、封禁、通知、聊天或关闭房间，即使不是房主也可操作"
+
+#: scripts/net/lobby_room.gd:141
+msgid "Moderação desta sala|tirar pessoas, banir por até um dia e silenciar no chat, mesmo sem ser o dono"
+msgstr "本房间版务|移人、封禁最多一天和在聊天中禁言，即使不是房主也可操作"
+
+#: scripts/net/lobby_room.gd:145
+msgid "Partida do torneio: {tmatch}|Escolha qual partida que falta o torneio joga agora. Os times se arrumam sozinhos"
+msgstr "赛事比赛：{tmatch}|选择赛事当前要进行的一场未赛。球队会自动安排"
+
+#: scripts/net/lobby_room.gd:149
+msgid "Configurar sala|regras da partida, chat e pessoas da sala"
+msgstr "房间设置|比赛规则、聊天和房间成员"
+
+#: scripts/net/lobby_room.gd:151
+msgid "Sair da sala|o comando passa para quem entrou primeiro; a sala continua aberta"
+msgstr "离开房间|房主权限转给最先进入的人；房间继续开放"
+
+#: scripts/net/lobby_room.gd:152
+msgid "Fechar a sala|todos voltam à lista de salas do servidor"
+msgstr "关闭房间|所有人返回服务器的房间列表"
+
+#: scripts/net/lobby_room.gd:154 scripts/net/online_lobby.gd:224
+msgid "Meu endereço"
+msgstr "我的地址"
+
+#: scripts/net/lobby_room.gd:155 scripts/screens/screen_results.gd:291
+msgid "Fechar a sala"
+msgstr "关闭房间"
+
+#: scripts/net/lobby_room.gd:157 scripts/screens/screen_results.gd:294
+msgid "Sair da sala"
+msgstr "离开房间"
+
+#: scripts/net/lobby_room.gd:159
+msgid "Pessoas da sala|mensagem privada, silenciar do seu lado ou denunciar"
+msgstr "房间成员|私信、在你这边禁言或举报"
+
+#: scripts/net/lobby_room.gd:179
+msgid "Configurar sala"
+msgstr "房间设置"
+
+#: scripts/net/lobby_room.gd:185 scripts/net/lobby_room.gd:188
+msgid "Todos podem convidar|marcada, qualquer pessoa da sala convida. Desmarcada, só o dono e a administração"
+msgstr "所有人都可邀请|勾选后房间内任何人都能邀请。取消勾选则只有房主和管理组"
+
+#: scripts/net/lobby_room.gd:191
+msgid "Senha da sala: {room_private}|ver ou mudar a senha, ou deixar a sala pública"
+msgstr "房间密码：{room_private}|查看或修改密码，或把房间设为公开"
+
+#: scripts/net/lobby_room.gd:191 scripts/net/server_admin_menus.gd:419
+msgid "privada"
+msgstr "私密"
+
+#: scripts/net/lobby_room.gd:191 scripts/net/server_admin_menus.gd:419
+msgid "pública"
+msgstr "公开"
+
+#: scripts/net/lobby_room.gd:192 scripts/net/server_admin_menus.gd:471
+msgid "Chat da sala: ligar e silenciar|ligar ou desligar o chat, e silenciar uma pessoa"
+msgstr "房间聊天：开启与禁言|开启或关闭聊天，以及禁言某人"
+
+#: scripts/net/lobby_room.gd:194
+msgid "Gerenciar pessoas|Mover, travar ou expulsar pessoas da sala. {room_locked}"
+msgstr "管理成员|移动、锁定或踢出房间成员。{room_locked}"
+
+#: scripts/net/lobby_room.gd:194
+msgid "A sala está travada."
+msgstr "房间已锁定。"
+
+#: scripts/net/lobby_room.gd:194
+msgid "A sala está destravada."
+msgstr "房间未锁定。"
+
+#: scripts/net/lobby_room.gd:201
+msgid "Chat da sala: ligar e silenciar"
+msgstr "房间聊天：开启与禁言"
+
+#: scripts/net/lobby_room.gd:208
+msgid "Chat ligado"
+msgstr "聊天已开启"
+
+#: scripts/net/lobby_room.gd:209
+msgid "Desligado, ninguém escreve no chat desta sala"
+msgstr "已关闭，本房间无人能在聊天中发言"
+
+#: scripts/net/lobby_room.gd:212
+msgid "Silenciar {nome}|marcada, essa pessoa não escreve no chat desta sala"
+msgstr "禁言 {nome}|勾选后，此人不能在本房间聊天中发言"
+
+#: scripts/net/lobby_room.gd:229 scripts/server/server_room_chat.gd:47
+msgid "O chat da sala foi ligado."
+msgstr "房间聊天已开启。"
+
+#: scripts/net/lobby_room.gd:229 scripts/server/server_room_chat.gd:47
+msgid "O chat da sala foi desligado."
+msgstr "房间聊天已关闭。"
+
+#: scripts/net/lobby_room.gd:248 scripts/net/lobby_social.gd:61 scripts/server/server_room_chat.gd:30
+msgid "Você foi silenciado no chat da sala."
+msgstr "你已被禁言（房间聊天）。"
+
+#: scripts/net/lobby_room.gd:248 scripts/server/server_room_chat.gd:79
+msgid "Você pode escrever no chat da sala de novo."
+msgstr "你可以再次在房间聊天中发言。"
+
+#: scripts/net/lobby_room.gd:249 scripts/server/server_room_chat.gd:80
+msgid "{nome} foi silenciado no chat."
+msgstr "{nome} 已被禁言。"
+
+#: scripts/net/lobby_room.gd:249 scripts/server/server_room_chat.gd:80
+msgid "{nome} pode escrever no chat de novo."
+msgstr "{nome} 可以再次发言。"
+
+#: scripts/net/lobby_room.gd:255
+msgid "sem espectadores"
+msgstr "没有观战者"
+
+#: scripts/net/lobby_room.gd:255
+msgid "{n} espectador"
+msgstr "{n} 名观战者"
+
+#: scripts/net/lobby_room.gd:260
+msgid "Espectador: não precisa marcar pronto|Quem só assiste não espera ninguém nem é esperado"
+msgstr "观战者：无需标记就绪|只观战的人不用等别人，也不被别人等"
+
+#: scripts/net/lobby_room.gd:262
+msgid "Pronto: {is_ready}, travado pelo anfitrião|Quem criou a sala travou você: não dá para marcar pronto, trocar de time nem de posição"
+msgstr "就绪：{is_ready}，已被房主锁定|创建房间的人锁定了你：无法标记就绪、换队或换位置"
+
+#: scripts/net/lobby_room.gd:262 scripts/net/lobby_room.gd:263 scripts/ui/menu_stack.gd:166
+msgid "não"
+msgstr "否"
+
+#: scripts/net/lobby_room.gd:263
+msgid "Pronto: {is_ready}|Enter ou {ready_key_text} marca e desmarca. O anfitrião só começa quando todos que ocupam vaga estão prontos"
+msgstr "就绪：{is_ready}|回车或 {ready_key_text} 可标记或取消。所有占位者就绪后房主才能开始"
+
+#: scripts/net/lobby_room.gd:269
+msgid "sem capitão, sorteado a cada bola parada"
+msgstr "无队长，每次定位球抽签"
+
+#: scripts/net/lobby_room.gd:273
+msgid "Capitão do {team}"
+msgstr "{team} 的队长"
+
+#: scripts/net/lobby_room.gd:275
+msgid "Quem escolhe o cobrador das bolas paradas do time. Esquerda e direita trocam. Sem capitão, o jogo sorteia entre as pessoas do time a cada bola parada"
+msgstr "负责选择球队定位球主罚者。左右键切换。没有队长时，每次定位球由游戏在队内抽签"
+
+#: scripts/net/lobby_room.gd:295 scripts/server/server_room_owner.gd:108
+msgid "{name} é o capitão do {team}."
+msgstr "{name} 是 {team} 的队长。"
+
+#: scripts/net/lobby_room.gd:296 scripts/server/server_room_owner.gd:109
+msgid "O {team} ficou sem capitão: o jogo sorteia."
+msgstr "{team} 没有队长了：由游戏抽签。"
+
+#: scripts/net/lobby_room.gd:300 scripts/server/server_room_owner.gd:113
+msgid "Você é o capitão do {team}."
+msgstr "你是 {team} 的队长。"
+
+#: scripts/net/lobby_room.gd:334
+msgid "{n} pessoa na sala"
+msgstr "房间内 {n} 人"
+
+#: scripts/net/lobby_room.gd:339
+msgid "Espectadores: {nomes}."
+msgstr "观战者：{nomes}。"
+
+#: scripts/net/lobby_room.gd:346 scripts/screens/cup_menus.gd:113 scripts/screens/cup_menus.gd:182
+msgid "Times"
+msgstr "球队"
+
+#: scripts/net/lobby_room.gd:369
+msgid "{person}|Na linha do {team}"
+msgstr "{person}|在 {team} 的场上"
+
+#: scripts/net/lobby_room.gd:372
+msgid "{bots} na linha"
+msgstr "{bots} 名在场上"
+
+#: scripts/net/lobby_room.gd:372
+msgid "Os bots completam a linha."
+msgstr "电脑球员补满场上。"
+
+#: scripts/net/lobby_room.gd:380
+msgid "Capitão do {t}: {t2}."
+msgstr "{t} 的队长：{t2}。"
+
+#: scripts/net/lobby_room.gd:381
+msgid "Capitão do {t}: {t2}|Quem escolhe o cobrador das bolas paradas do time. Só {server_mode} muda"
+msgstr "{t} 的队长：{t2}|负责选择球队定位球主罚者。仅 {server_mode} 可更改"
+
+#: scripts/net/lobby_room.gd:388
+msgid "Você está na linha do {team}|Tecla 1 vai para a linha do seu time"
+msgstr "你在 {team} 的场上|按 1 到己方场上"
+
+#: scripts/net/lobby_room.gd:390 scripts/net/lobby_server.gd:268
+msgid "{n} vaga"
+msgstr "{n} 个空位"
+
+#: scripts/net/lobby_room.gd:390
+msgid "cheia"
+msgstr "已满"
+
+#: scripts/net/lobby_room.gd:391
+msgid "Entrar na linha do {team}: {vagas}|Tecla 1, no seu time"
+msgstr "进入 {team} 的场上：{vagas}|按 1，在己方球队"
+
+#: scripts/net/lobby_room.gd:397
+msgid "Você está no gol do {team}|Tecla 2 vai para o gol do seu time"
+msgstr "你在 {team} 的球门|按 2 到己方球门"
+
+#: scripts/net/lobby_room.gd:399
+msgid "Entrar no gol do {team}: {name}|Tecla 2, no seu time"
+msgstr "进入 {team} 的球门：{name}|按 2，在己方球队"
+
+#: scripts/net/lobby_room.gd:399
+msgid "vago, um bot joga"
+msgstr "空位，由电脑球员顶替"
+
+#: scripts/net/lobby_room.gd:405
+msgid "Você é espectador|Tecla 3 ou Enter volta para onde estava"
+msgstr "你是观战者|按 3 或回车回到原来的位置"
+
+#: scripts/net/lobby_room.gd:405
+msgid "Virar espectador|Tecla 3. Quem assiste não joga e não precisa marcar pronto"
+msgstr "转为观战|按 3。观战者不参赛，也无需标记就绪"
+
+#: scripts/net/lobby_room.gd:408
+msgid "{name} assiste a partida."
+msgstr "{name} 观战中。"
+
+#: scripts/net/lobby_room.gd:410
+msgid "Espectadores. Quem assiste não joga e não precisa marcar pronto"
+msgstr "观战者。观战者不参赛，也无需标记就绪"
+
+#: scripts/net/lobby_room.gd:432
+msgid "O resto é fixo na ranqueada"
+msgstr "其余在排位赛中固定"
+
+#: scripts/net/lobby_room.gd:433
+msgid "Na ranqueada: dois tempos de 4 minutos, empate vai para os pênaltis, bots no difícil. O campo vem do tamanho dos times."
+msgstr "排位赛：两半场各 4 分钟，平局进入点球，电脑为困难。球场大小随球队人数。"
+
+#: scripts/net/lobby_room.gd:439
+msgid "Tamanho, tempo e pênaltis vêm do torneio"
+msgstr "人数、时间和点球由赛事决定"
+
+#: scripts/net/lobby_room.gd:440 scripts/net/lobby_room.gd:520 scripts/net/lobby_server.gd:495
+msgid "No torneio, isto vem das regras do torneio e não muda na sala."
+msgstr "赛事中此项来自赛事规则，房间内不能更改。"
+
+#: scripts/net/lobby_room.gd:454
+msgid "Disputa de pênaltis|quando a partida termina empatada, vai para a disputa de pênaltis"
+msgstr "点球大战|比赛打平时进入点球大战"
+
+#: scripts/net/lobby_room.gd:457
+msgid "Escolha do cobrador|ligada, o capitão do time escolhe quem cobra as bolas paradas; sem capitão, o jogo sorteia entre as pessoas do time. Desligada, cobra quem sofreu a falta"
+msgstr "主罚者选择|开启后由队长选择定位球主罚者；无队长时由游戏在队内抽签。关闭则由被犯规者主罚"
+
+#: scripts/net/lobby_room.gd:459
+msgid "Bots com nomes|desmarcado, eles são Aliado 1, Adversário 2"
+msgstr "电脑球员使用名字|取消勾选时，他们叫队友 1、对手 2"
+
+#: scripts/net/lobby_room.gd:463
+msgid "Atualizações por segundo|para testar o atraso e o uso de rede: mais estados deixam bola e jogadores mais suaves e gastam mais internet; menos estados gastam menos e podem soar mais aos pulos. Só vale para quem criou a sala"
+msgstr "每秒更新次数|用于测试延迟和网络占用：更新越多，球和球员越平滑，也更耗流量；更新越少越省流量，但可能显得跳动。仅房主可设"
+
+#: scripts/net/lobby_room.gd:464
+msgid "60 por segundo, o máximo"
+msgstr "每秒 60 次，最高"
+
+#: scripts/net/lobby_room.gd:464
+msgid "30 por segundo, o padrão"
+msgstr "每秒 30 次，默认"
+
+#: scripts/net/lobby_room.gd:464
+msgid "20 por segundo, o mínimo"
+msgstr "每秒 20 次，最低"
+
+#: scripts/net/lobby_room.gd:475
+msgid "Sala de {host_name}."
+msgstr "{host_name} 的房间。"
+
+#: scripts/net/lobby_room.gd:475
+msgid "Sua sala."
+msgstr "你的房间。"
+
+#: scripts/net/lobby_room.gd:477
+msgid "Sala {sala}, de {dono}."
+msgstr "房间 {sala}，房主 {dono}。"
+
+#: scripts/net/lobby_room.gd:479
+msgid "Sala {sala}, torneio {torneio}, de {dono}."
+msgstr "房间 {sala}，赛事 {torneio}，房主 {dono}。"
+
+#: scripts/net/lobby_room.gd:481
+msgid "Sala do torneio {cup_title}, de {host_name}."
+msgstr "赛事 {cup_title} 的房间，房主 {host_name}。"
+
+#: scripts/net/lobby_room.gd:498
+msgid "Você já é espectador."
+msgstr "你已是观战者。"
+
+#: scripts/net/lobby_room.gd:501
+msgid "Você já está aí. {team}: {team2}."
+msgstr "你已经在那里了。{team}：{team2}。"
+
+#: scripts/net/lobby_room.gd:519
+msgid "No torneio, a partida é sempre por tempo, nos minutos das regras do torneio, e isto não muda na sala."
+msgstr "赛事中比赛始终按时间结束，时长为赛事规则中的分钟数，房间内不能更改。"
+
+#: scripts/net/lobby_server.gd:31
+msgid "Servidor principal. Como quer entrar"
+msgstr "主服务器。选择进入方式"
+
+#: scripts/net/lobby_server.gd:39
+msgid "Entrar como {nome}|com a conta lembrada neste computador"
+msgstr "以 {nome} 进入|使用本机记住的账号"
+
+#: scripts/net/lobby_server.gd:40
+msgid "Entrar com conta|apelido e senha de uma conta que você já criou"
+msgstr "登录账号进入|使用已创建账号的昵称和密码"
+
+#: scripts/net/lobby_server.gd:43
+msgid "Entrar como convidado|sem conta: o servidor sorteia o seu nome"
+msgstr "以访客进入|无需账号：服务器会随机分配名字"
+
+#: scripts/net/lobby_server.gd:128
+msgid "Salas|ver as salas abertas, criar a sua ou entrar em uma"
+msgstr "房间|查看开放房间、创建自己的房间或加入一个"
+
+#: scripts/net/lobby_server.gd:129
+msgid "Pessoas|quem está online e os seus amigos"
+msgstr "玩家|在线用户和你的好友"
+
+#: scripts/net/lobby_server.gd:130
+msgid "Ranking e estatísticas|os seus pontos, as tabelas, as temporadas passadas e a sua carreira"
+msgstr "排位与统计|你的积分、榜单、往季和生涯"
+
+#: scripts/net/lobby_server.gd:131
+msgid "Feedback|mandar um problema ou uma ideia e ver as respostas"
+msgstr "反馈|提交问题或想法并查看回复"
+
+#: scripts/net/lobby_server.gd:132
+msgid "Equipe|só para quem cuida do servidor"
+msgstr "管理组|仅服务器管理员可见"
+
+#: scripts/net/lobby_server.gd:134
+msgid "Minha conta: {account_state_text}|criar conta, entrar, sair ou trocar a senha. A conta é opcional: sem ela você joga como convidado"
+msgstr "我的账号：{account_state_text}|创建账号、登录、退出或修改密码。账号可选：没有账号也能以访客身份游戏"
+
+#: scripts/net/lobby_server.gd:135
+msgid "Sobre o servidor|versão, quantas pessoas e salas há agora"
+msgstr "服务器信息|版本、当前人数和房间数"
+
+#: scripts/net/lobby_server.gd:136
+msgid "Sair do servidor|desconecta e volta ao menu Jogar online"
+msgstr "离开服务器|断开连接并返回“联机游戏”菜单"
+
+#: scripts/net/lobby_server.gd:143
+msgid "Pessoas"
+msgstr "玩家"
+
+#: scripts/net/lobby_server.gd:144
+msgid "Jogadores online|quem está no servidor agora e onde cada um está. Tecla F6 em qualquer tela do servidor"
+msgstr "在线玩家|当前在服务器上的人及各自位置。服务器任意界面按 F6"
+
+#: scripts/net/lobby_server.gd:145
+msgid "Amigos|a sua lista, quem está online e os pedidos de amizade. Só para quem tem conta. Tecla F5 em qualquer tela do servidor"
+msgstr "好友|你的好友列表、在线情况和好友申请。仅限已登录账号。服务器任意界面按 F5"
+
+#: scripts/net/lobby_server.gd:153
+msgid "Meus feedbacks|o que você mandou, a situação de cada um e as respostas"
+msgstr "我的反馈|你提交的内容、各自状态和回复"
+
+#: scripts/net/lobby_server.gd:155
+msgid "Feedback"
+msgstr "反馈"
+
+#: scripts/net/lobby_server.gd:163
+msgid "Feedbacks recebidos|só para quem administra o servidor: os feedbacks que as pessoas mandaram, abrindo nos novos, com filtros e triagem"
+msgstr "收到的反馈|仅服务器管理员：用户提交的反馈，默认打开新反馈，支持筛选和分诊"
+
+#: scripts/net/lobby_server.gd:164
+msgid "Feedbacks recebidos|os feedbacks que as pessoas mandaram; como moderador, você sugere a triagem"
+msgstr "收到的反馈|用户提交的反馈；作为版主，你可以提出分诊建议"
+
+#: scripts/net/lobby_server.gd:165
+msgid "Administração|pessoas, salas, banidos, avisos e cargos. Só para quem administra o servidor"
+msgstr "管理|人员、房间、封禁、通知和身份。仅服务器管理员"
+
+#: scripts/net/lobby_server.gd:166
+msgid "Moderação|denúncias, pessoas online, salas, chat e as suas sugestões"
+msgstr "版务|举报、在线人员、房间、聊天和你的建议"
+
+#: scripts/net/lobby_server.gd:167
+msgid "Equipe"
+msgstr "管理组"
+
+#: scripts/net/lobby_server.gd:184
+msgid "Enviar feedback|um problema, uma ideia, um elogio ou uma dúvida; quem cuida do servidor lê. Precisa de conta"
+msgstr "发送反馈|问题、想法、称赞或疑问；服务器管理员会读。需要账号"
+
+#: scripts/net/lobby_server.gd:203
+msgid "Você joga como convidado, com o nome {my_name}."
+msgstr "你以访客身份游戏，名字为 {my_name}。"
+
+#: scripts/net/lobby_server.gd:204
+msgid "Servidor principal. {who}"
+msgstr "主服务器。{who}"
+
+#: scripts/net/lobby_server.gd:206
+msgid " Aviso do servidor: {server_notice}"
+msgstr " 服务器通知：{server_notice}"
+
+#: scripts/net/lobby_server.gd:211
+msgid "conta {conta}"
+msgstr "账号 {conta}"
+
+#: scripts/net/lobby_server.gd:211 scripts/net/server_admin_menus.gd:377
+msgid "convidado"
+msgstr "访客"
+
+#: scripts/net/lobby_server.gd:235
+msgid "Não achei o endereço do servidor."
+msgstr "找不到服务器地址。"
+
+#: scripts/net/lobby_server.gd:249
+msgid "Conectando ao Servidor principal..."
+msgstr "正在连接主服务器……"
+
+#: scripts/net/lobby_server.gd:262
+msgid "Sala {info}, privada, pede senha. Os detalhes só aparecem para quem entra"
+msgstr "房间 {info}，私密，需要密码。详情仅在进入后显示"
+
+#: scripts/net/lobby_server.gd:262 scripts/net/lobby_server.gd:265
+msgid "sem nome"
+msgstr "无名"
+
+#: scripts/net/lobby_server.gd:266
+msgid "Sala {sala}, de {dono}, {regras}"
+msgstr "房间 {sala}，房主 {dono}，{regras}"
+
+#: scripts/net/lobby_server.gd:266
+msgid "Sala {sala}, torneio {torneio}, de {dono}, {regras}"
+msgstr "房间 {sala}，赛事 {torneio}，房主 {dono}，{regras}"
+
+#: scripts/net/lobby_server.gd:268
+msgid "sem vagas, só assistindo"
+msgstr "没有空位，仅可观战"
+
+#: scripts/net/lobby_server.gd:269
+msgid ", partida em andamento"
+msgstr "，比赛进行中"
+
+#: scripts/net/lobby_server.gd:269
+msgid ", esperando começar"
+msgstr "，等待开始"
+
+#: scripts/net/lobby_server.gd:270
+msgid ", pública"
+msgstr "，公开"
+
+#: scripts/net/lobby_server.gd:279
+msgid "{room}|Enter entra na sala"
+msgstr "{room}|回车进入房间"
+
+#: scripts/net/lobby_server.gd:281
+msgid "Nenhuma sala aberta agora|crie a sua em Criar sala"
+msgstr "现在没有开放房间|在“创建房间”中创建"
+
+#: scripts/net/lobby_server.gd:281
+msgid "Nenhuma sala aberta agora. Crie a sua."
+msgstr "现在没有开放房间。请创建。"
+
+#: scripts/net/lobby_server.gd:282
+msgid "Criar sala|você será o dono: escolhe o nome, se é pública ou privada com senha, e as regras"
+msgstr "创建房间|你将成为房主：选择名称、公开或带密码的私密房间，以及规则"
+
+#: scripts/net/lobby_server.gd:290
+msgid "Salas do servidor. {n}. A lista se atualiza sozinha"
+msgstr "服务器房间。{n} 个。列表会自动刷新"
+
+#: scripts/net/lobby_server.gd:290
+msgid "Nenhuma sala aberta"
+msgstr "没有开放房间"
+
+#: scripts/net/lobby_server.gd:290
+msgid "{n} sala aberta"
+msgstr "{n} 个开放房间"
+
+#: scripts/net/lobby_server.gd:329
+msgid "Aviso do dia: {aviso}"
+msgstr "当日通知：{aviso}"
+
+#: scripts/net/lobby_server.gd:341
+msgid "Sala {info} é privada. Digite a senha, de quatro a oito números. Ela não aparece nem é falada"
+msgstr "房间 {info} 是私密的。请输入四到八位数字密码。密码不会显示，也不会朗读"
+
+#: scripts/net/lobby_server.gd:342 scripts/net/lobby_server.gd:450
+msgid "Senha da sala"
+msgstr "房间密码"
+
+#: scripts/net/lobby_server.gd:343
+msgid "Entrar na sala"
+msgstr "进入房间"
+
+#: scripts/net/lobby_server.gd:344
+msgid "Entrar como administrador, sem senha"
+msgstr "以管理员身份进入，无需密码"
+
+#: scripts/net/lobby_server.gd:363
+msgid "Criar sala no servidor. Você será o dono"
+msgstr "在服务器创建房间。你将成为房主"
+
+#: scripts/net/lobby_server.gd:374
+msgid "Todos os tamanhos contam no mesmo ranking. O resto é fixo: dois tempos de 4 minutos, empate vai para os pênaltis e bots no difícil"
+msgstr "所有人数都计入同一榜单。其余固定：两半场各 4 分钟，平局进入点球，电脑为困难"
+
+#: scripts/net/lobby_server.gd:375 scripts/net/lobby_server.gd:395
+msgid "Criar sala"
+msgstr "创建房间"
+
+#: scripts/net/lobby_server.gd:379
+msgid "Nome da sala"
+msgstr "房间名称"
+
+#: scripts/net/lobby_server.gd:380
+msgid "Se ficar vazio, a sala se chama Sala de e o seu nome"
+msgstr "留空时，房间名为房主名字加“的房间”"
+
+#: scripts/net/lobby_server.gd:381
+msgid "Tipo da sala"
+msgstr "房间类型"
+
+#: scripts/net/lobby_server.gd:381
+msgid "Sala pública"
+msgstr "公开房间"
+
+#: scripts/net/lobby_server.gd:381
+msgid "Sala privada com senha"
+msgstr "带密码的私密房间"
+
+#: scripts/net/lobby_server.gd:385
+msgid "Sala pública: qualquer pessoa entra. Sala privada: aparece na lista, mas só entra quem souber a senha, e os detalhes ficam escondidos até entrar"
+msgstr "公开房间：任何人都能进入。私密房间：会出现在列表中，但只有知道密码的人能进入，进入前看不到详情"
+
+#: scripts/net/lobby_server.gd:388
+msgid "Senha da sala, de quatro a oito números"
+msgstr "房间密码，四到八位数字"
+
+#: scripts/net/lobby_server.gd:389
+msgid "Passe a senha a quem você quer na sala. Você pode ver e mudar a senha depois, dentro da sala"
+msgstr "把密码告诉你想邀请的人。进入房间后可以查看和修改密码"
+
+#: scripts/net/lobby_server.gd:393
+msgid "Torneio da sala: {cup_choice_text}|Montar um novo ou continuar um salvo"
+msgstr "房间赛事：{cup_choice_text}|新建或继续已保存的赛事"
+
+#: scripts/net/lobby_server.gd:394
+msgid "Regras da sala|duração, bots e o que mais vale com as suas escolhas"
+msgstr "房间规则|时长、电脑球员以及你当前选择下的其他规则"
+
+#: scripts/net/lobby_server.gd:401
+msgid "Modo de jogo"
+msgstr "游戏模式"
+
+#: scripts/net/lobby_server.gd:402
+msgid "Partida simples"
+msgstr "单场比赛"
+
+#: scripts/net/lobby_server.gd:402
+msgid "Torneio"
+msgstr "赛事"
+
+#: scripts/net/lobby_server.gd:407
+msgid "Partida simples: uma partida de cada vez. Torneio: times e jogadores cadastrados, com fases, tabela e prêmios, conduzido pelo servidor; monte ou escolha o torneio no item seguinte. Ranqueada: vale pontos no ranking, só para quem tem conta"
+msgstr "单场比赛：一场一场打。赛事：已登记的球队和球员，含阶段、积分榜和奖项，由服务器主持；在下一项中新建或选择赛事。排位赛：计入排位积分，仅限已登录账号"
+
+#: scripts/net/lobby_server.gd:413 scripts/server/room_manager.gd:619
+msgid "Agora não há temporada: a ranqueada está fechada."
+msgstr "当前没有赛季：排位赛已关闭。"
+
+#: scripts/net/lobby_server.gd:416 scripts/server/room_manager.gd:616
+msgid "A sala ranqueada é só para quem tem conta. Crie uma ou entre numa, em Minha conta."
+msgstr "排位房间仅限已登录账号。请在“我的账号”中创建或登录账号。"
+
+#: scripts/net/lobby_server.gd:426
+msgid "Para uma sala privada, a senha tem de ter de quatro a oito números. Ou escolha Sala pública."
+msgstr "私密房间的密码必须为四到八位数字，或选择公开房间。"
+
+#: scripts/net/lobby_server.gd:431
+msgid "Sala de {my_name}"
+msgstr "{my_name} 的房间"
+
+#: scripts/net/lobby_server.gd:439
+msgid "Monte ou escolha primeiro o torneio, no item Torneio da sala."
+msgstr "请先在“房间赛事”项中新建或选择赛事。"
+
+#: scripts/net/lobby_server.gd:452
+msgid "Ver a senha|{room_private}"
+msgstr "查看密码|{room_private}"
+
+#: scripts/net/lobby_server.gd:452
+msgid "A sala é privada. Enter fala a senha"
+msgstr "房间是私密的。回车朗读密码"
+
+#: scripts/net/lobby_server.gd:452
+msgid "A sala é pública, sem senha"
+msgstr "房间是公开的，没有密码"
+
+#: scripts/net/lobby_server.gd:453
+msgid "Senha nova, de quatro a oito números"
+msgstr "新密码，四到八位数字"
+
+#: scripts/net/lobby_server.gd:454
+msgid "Digite a senha nova e escolha Trocar a senha. Quem já está na sala continua nela"
+msgstr "输入新密码并选择“修改密码”。已在房间中的人会留在房间"
+
+#: scripts/net/lobby_server.gd:455
+msgid "Trocar a senha|torna a sala privada com a senha digitada"
+msgstr "修改密码|用输入的密码把房间设为私密"
+
+#: scripts/net/lobby_server.gd:456
+msgid "Deixar a sala pública|tira a senha: qualquer pessoa entra"
+msgstr "将房间设为公开|去掉密码：任何人都能进入"
+
+#: scripts/net/lobby_server.gd:463
+msgid "A sala é pública, sem senha."
+msgstr "房间是公开的，没有密码。"
+
+#: scripts/net/lobby_server.gd:465
+msgid "A sala é privada, mas a senha foi escolhida por outra pessoa e o servidor não a guarda. Troque por uma senha nova para saber qual é."
+msgstr "房间是私密的，但密码由他人设置，服务器不保存。请改成新密码以便获知。"
+
+#: scripts/net/lobby_server.gd:467
+msgid "A senha da sala é {split}."
+msgstr "房间密码是 {split}。"
+
+#: scripts/net/lobby_server.gd:472 scripts/server/server_room_owner.gd:45
+msgid "A senha tem de ter de quatro a oito números."
+msgstr "密码必须为四到八位数字。"
+
+#: scripts/net/lobby_server.gd:479
+msgid "Só o dono da sala muda a senha."
+msgstr "只有房主能修改密码。"
+
+#: scripts/net/lobby_server.gd:514
+msgid "Sair do servidor?"
+msgstr "离开服务器？"
+
+#: scripts/net/lobby_server.gd:572
+msgid "Jogadores online. Carregando a lista"
+msgstr "在线玩家。正在加载列表"
+
+#: scripts/net/lobby_server.gd:579
+msgid "Carregando a lista...|espere um instante"
+msgstr "正在加载列表……|请稍候"
+
+#: scripts/net/lobby_server.gd:581
+msgid ", com conta"
+msgstr "，已登录账号"
+
+#: scripts/net/lobby_server.gd:581
+msgid ", convidado"
+msgstr "，访客"
+
+#: scripts/net/lobby_server.gd:582 scripts/net/server_admin_menus.gd:436
+msgid ", administrador"
+msgstr "，管理员"
+
+#: scripts/net/lobby_server.gd:582 scripts/net/server_admin_menus.gd:436
+msgid ", moderador do servidor"
+msgstr "，服务器版主"
+
+#: scripts/net/lobby_server.gd:590 scripts/net/lobby_social.gd:493 scripts/net/server_admin_menus.gd:324
+msgid "Atualizar a lista"
+msgstr "刷新列表"
+
+#: scripts/net/lobby_server.gd:597
+msgid "Sobre o servidor"
+msgstr "服务器信息"
+
+#: scripts/net/lobby_server.gd:598
+msgid "Versão do servidor: {server_about}"
+msgstr "服务器版本：{server_about}"
+
+#: scripts/net/lobby_server.gd:598 scripts/net/lobby_server.gd:599 scripts/net/lobby_server.gd:601
+msgid "carregando"
+msgstr "正在加载"
+
+#: scripts/net/lobby_server.gd:599
+msgid "Pessoas online: {server_about}"
+msgstr "在线人数：{server_about}"
+
+#: scripts/net/lobby_server.gd:600
+msgid "Salas abertas: {server_about} de {server_about2}"
+msgstr "开放房间：{server_about} / {server_about2}"
+
+#: scripts/net/lobby_server.gd:601
+msgid "Contas criadas: {server_about}"
+msgstr "已创建账号：{server_about}"
+
+#: scripts/net/lobby_server.gd:602
+msgid "Aviso do servidor: {server_notice}"
+msgstr "服务器通知：{server_notice}"
+
+#: scripts/net/lobby_server.gd:603 scripts/ui/help_menu.gd:99
+msgid "Registro: o servidor guarda por 30 dias quem conectou, com endereço e horário, logins errados, contas, salas, administração e denúncias. Nunca senhas, códigos, e-mails nem o chat. Numa denúncia, guarda a mensagem denunciada."
+msgstr "日志：服务器保存 30 天内的连接记录，含地址和时间、登录失败、账号、房间、管理操作和举报。绝不保存密码、验证码、邮箱和聊天内容。收到举报时，会保存被举报的消息。"
+
+#: scripts/net/lobby_server.gd:624
+msgid "Novo aviso do dia: {aviso}"
+msgstr "新的当日通知：{aviso}"
+
+#: scripts/net/lobby_server.gd:643
+msgid "{server_players} online"
+msgstr "{server_players} 人在线"
+
+#: scripts/net/lobby_server.gd:709
+msgid "O servidor recusou."
+msgstr "服务器拒绝了。"
+
+#: scripts/net/lobby_social.gd:59 scripts/net/lobby_social.gd:261 scripts/server/server_room_chat.gd:28
+msgid "O chat da sala está desligado."
+msgstr "房间聊天已关闭。"
+
+#: scripts/net/lobby_social.gd:67 scripts/net/lobby_social.gd:267 scripts/server/server_social.gd:143
+msgid "Espere {n} segundo para mandar outra mensagem."
+msgstr "请等 {n} 秒后再发送消息。"
+
+#: scripts/net/lobby_social.gd:91 scripts/net/lobby_social.gd:212
+msgid "Denunciar {nome}"
+msgstr "举报 {nome}"
+
+#: scripts/net/lobby_social.gd:91
+msgid "Denunciar a mensagem. {mensagem}"
+msgstr "举报此消息。{mensagem}"
+
+#: scripts/net/lobby_social.gd:94
+msgid "Motivo, se quiser"
+msgstr "原因（可选）"
+
+#: scripts/net/lobby_social.gd:96
+msgid "Até duzentas letras. Vão a denúncia, o motivo e as últimas mensagens dessa pessoa que você recebeu"
+msgstr "最多二百字。举报内容、原因以及你收到的此人最近消息会一并提交"
+
+#: scripts/net/lobby_social.gd:97
+msgid "Até duzentas letras. Quem criou a sala ouve a denúncia na hora"
+msgstr "最多二百字。房主会立即听到举报"
+
+#: scripts/net/lobby_social.gd:98
+msgid "Enviar a denúncia"
+msgstr "发送举报"
+
+#: scripts/net/lobby_social.gd:123
+msgid "Leia primeiro uma mensagem de uma pessoa, na categoria Chat, Privadas ou Tudo, com vírgula e ponto."
+msgstr "请先在“聊天”“私信”或“全部”分类中读一条某人的消息，用逗号和句号操作。"
+
+#: scripts/net/lobby_social.gd:138 scripts/net/lobby_social.gd:140
+msgid "Responder no chat"
+msgstr "在聊天中回复"
+
+#: scripts/net/lobby_social.gd:142
+msgid "Responder em privado a {nome}"
+msgstr "私信回复 {nome}"
+
+#: scripts/net/lobby_social.gd:143
+msgid "Copiar a mensagem"
+msgstr "复制消息"
+
+#: scripts/net/lobby_social.gd:150
+msgid "Denunciar a mensagem"
+msgstr "举报此消息"
+
+#: scripts/net/lobby_social.gd:153
+msgid "Mensagem. {mensagem}"
+msgstr "消息。{mensagem}"
+
+#: scripts/net/lobby_social.gd:158
+msgid "Silenciar do meu lado: {nome}|marcada, você não recebe as mensagens dessa pessoa. Ela não é avisada"
+msgstr "在我这边禁言：{nome}|勾选后，你不再收到此人的消息。对方不会收到提示"
+
+#: scripts/net/lobby_social.gd:195
+msgid "Pessoas da sala"
+msgstr "房间成员"
+
+#: scripts/net/lobby_social.gd:202 scripts/net/lobby_social.gd:501
+msgid "Mensagem privada|só essa pessoa recebe"
+msgstr "私信|只有对方能看到"
+
+#: scripts/net/lobby_social.gd:210
+msgid "Denunciar {nome}|a administração do servidor recebe"
+msgstr "举报 {nome}|服务器管理组会收到"
+
+#: scripts/net/lobby_social.gd:218
+msgid "Ranking de {nome}|os pontos e a posição desta temporada"
+msgstr "{nome} 的排位|本赛季积分和名次"
+
+#: scripts/net/lobby_social.gd:224
+msgid "Pedir amizade a {nome}"
+msgstr "向 {nome} 发送好友申请"
+
+#: scripts/net/lobby_social.gd:253 scripts/server/server_social.gd:128
+msgid "Não dá para mandar mensagem para você mesmo."
+msgstr "不能给自己发消息。"
+
+#: scripts/net/lobby_social.gd:257 scripts/server/server_social.gd:134
+msgid "O chat de {name} está desligado."
+msgstr "{name} 的聊天已关闭。"
+
+#: scripts/net/lobby_social.gd:259 scripts/server/server_social.gd:136
+msgid "Você foi silenciado: não dá para mandar mensagens privadas."
+msgstr "你已被禁言：无法发送私信。"
+
+#: scripts/net/lobby_social.gd:306
+msgid "Copiado."
+msgstr "已复制。"
+
+#: scripts/net/lobby_social.gd:312
+msgid "Na sala, {n} pessoa"
+msgstr "房间内 {n} 人"
+
+#: scripts/net/lobby_social.gd:334
+msgid "No servidor, {n} pessoa"
+msgstr "服务器上 {n} 人"
+
+#: scripts/net/lobby_social.gd:350
+msgid "Convidar para a sala: {nome}|a pessoa entra sem digitar a senha. O convite vale 5 minutos"
+msgstr "邀请进入房间：{nome}|对方无需输入密码。邀请 5 分钟内有效"
+
+#: scripts/net/lobby_social.gd:355 scripts/server/server_social.gd:204
+msgid "Entre ou crie uma sala primeiro."
+msgstr "请先加入或创建一个房间。"
+
+#: scripts/net/lobby_social.gd:357 scripts/server/server_social.gd:207
+msgid "Só o dono da sala ou um administrador convida."
+msgstr "只有房主或管理员能邀请。"
+
+#: scripts/net/lobby_social.gd:381
+msgid "{n} convite recebido|Enter para aceitar ou recusar"
+msgstr "收到 {n} 个邀请|回车接受或拒绝"
+
+#: scripts/net/lobby_social.gd:397
+msgid "{de}, sala {sala}"
+msgstr "{de}，房间 {sala}"
+
+#: scripts/net/lobby_social.gd:399
+msgid "Convites recebidos"
+msgstr "收到的邀请"
+
+#: scripts/net/lobby_social.gd:405 scripts/server/server_social.gd:273
+msgid "Esse convite venceu ou já foi usado."
+msgstr "该邀请已过期或已被使用。"
+
+#: scripts/net/lobby_social.gd:409 scripts/net/lobby_social.gd:414
+msgid "Aceitar o convite"
+msgstr "接受邀请"
+
+#: scripts/net/lobby_social.gd:409
+msgid "Sair desta sala e entrar na sala {sala}?"
+msgstr "离开此房间并进入房间 {sala}？"
+
+#: scripts/net/lobby_social.gd:411
+msgid "Sim, entrar"
+msgstr "是，进入"
+
+#: scripts/net/lobby_social.gd:415
+msgid "{de} convidou você para a sala {sala}"
+msgstr "{de} 邀请你进入房间 {sala}"
+
+#: scripts/net/lobby_social.gd:417
+msgid "Recusar o convite"
+msgstr "拒绝邀请"
+
+#: scripts/net/lobby_social.gd:418 scripts/net/lobby_social.gd:484 scripts/net/server_admin_menus.gd:635
+msgid "Decidir depois"
+msgstr "稍后决定"
+
+#: scripts/net/lobby_social.gd:440
+msgid "{de} convidou você para a sala {sala}. Para responder, abra Convites recebidos no menu."
+msgstr "{de} 邀请你进入房间 {sala}。要回复，请在菜单中打开“收到的邀请”。"
+
+#: scripts/net/lobby_social.gd:460
+msgid "Você tem {n} convite esperando resposta."
+msgstr "你有 {n} 个邀请等待回复。"
+
+#: scripts/net/lobby_social.gd:468
+msgid "Amigos. A lista é só para quem tem conta. Crie a sua em Minha conta, e depois peça amizade pela lista de jogadores online"
+msgstr "好友。列表仅限已登录账号。请在“我的账号”中创建账号，然后通过在线玩家列表添加好友"
+
+#: scripts/net/lobby_social.gd:470
+msgid "Amigos"
+msgstr "好友"
+
+#: scripts/net/lobby_social.gd:481 scripts/net/lobby_social.gd:481
+msgid "Pedido de amizade de {nome}"
+msgstr "{nome} 的好友申请"
+
+#: scripts/net/lobby_social.gd:482
+msgid "Aceitar"
+msgstr "接受"
+
+#: scripts/net/lobby_social.gd:483
+msgid "Recusar|essa pessoa não consegue pedir de novo"
+msgstr "拒绝|对方无法再次申请"
+
+#: scripts/net/lobby_social.gd:489
+msgid "{nome}, online, {onde}"
+msgstr "{nome}，在线，{onde}"
+
+#: scripts/net/lobby_social.gd:489
+msgid "{nome}, fora do servidor"
+msgstr "{nome}，不在服务器"
+
+#: scripts/net/lobby_social.gd:492
+msgid "Nenhum amigo ainda|peça amizade pela lista de jogadores online, tecla F6"
+msgstr "还没有好友|通过在线玩家列表申请，按 F6"
+
+#: scripts/net/lobby_social.gd:492
+msgid "Peça amizade pela lista de jogadores online, tecla F6."
+msgstr "请通过在线玩家列表申请好友，按 F6。"
+
+#: scripts/net/lobby_social.gd:505
+msgid "Tirar dos amigos"
+msgstr "从好友中移除"
+
+#: scripts/net/lobby_social.gd:505
+msgid "Tirar {nome} dos amigos?"
+msgstr "将 {nome} 从好友中移除？"
+
+#: scripts/net/lobby_social.gd:507 scripts/net/server_admin_menus.gd:367 scripts/net/server_admin_menus.gd:450
+msgid "Sim, tirar {name}"
+msgstr "是，移除 {name}"
+
+#: scripts/net/lobby_social.gd:536
+msgid "Seu amigo {nome} entrou no servidor."
+msgstr "你的好友 {nome} 进入了服务器。"
+
+#: scripts/net/lobby_social.gd:551 scripts/server/server_social.gd:50
+msgid "Essa mensagem não pode mais ser denunciada: elas ficam disponíveis por 15 minutos."
+msgstr "该消息已无法举报：消息仅保留 15 分钟。"
+
+#: scripts/net/lobby_social.gd:555 scripts/server/server_social.gd:67
+msgid "Você não pode se denunciar."
+msgstr "不能举报自己。"
+
+#: scripts/net/lobby_social.gd:561 scripts/server/server_social.gd:80
+msgid "Espere {n} segundo para denunciar de novo."
+msgstr "请等 {n} 秒后再举报。"
+
+#: scripts/net/lobby_social.gd:566
+msgid "{de} denunciou {contra}."
+msgstr "{de} 举报了 {contra}。"
+
+#: scripts/net/lobby_social.gd:569 scripts/net/server_admin_menus.gd:675
+msgid "Motivo: {motivo}"
+msgstr "原因：{motivo}"
+
+#: scripts/net/lobby_social.gd:571
+msgid "Mensagem: {mensagem}"
+msgstr "消息：{mensagem}"
+
+#: scripts/net/lobby_social.gd:576
+msgid "Denúncia enviada a quem criou a sala."
+msgstr "举报已发送给房主。"
+
+#: scripts/net/message_buffers.gd:19
+msgid "Tudo"
+msgstr "全部"
+
+#: scripts/net/message_buffers.gd:19
+msgid "Servidor"
+msgstr "服务器"
+
+#: scripts/net/message_buffers.gd:19
+msgid "Sala"
+msgstr "房间"
+
+#: scripts/net/message_buffers.gd:19
+msgid "Chat"
+msgstr "聊天"
+
+#: scripts/net/message_buffers.gd:19
+msgid "Privadas"
+msgstr "私信"
+
+#: scripts/net/message_buffers.gd:145
+msgid "nenhuma mensagem"
+msgstr "没有消息"
+
+#: scripts/net/message_buffers.gd:145
+msgid "{n} mensagem"
+msgstr "{n} 条消息"
+
+#: scripts/net/message_buffers.gd:149
+msgid "chat desativado"
+msgstr "聊天已关闭"
+
+#: scripts/net/message_buffers.gd:151
+msgid "categoria silenciada"
+msgstr "分类已禁言"
+
+#: scripts/net/message_buffers.gd:223
+msgid "Silenciar a categoria {nome}"
+msgstr "禁言分类 {nome}"
+
+#: scripts/net/message_buffers.gd:224
+msgid "Marcada, esta categoria não tem som nem fala. As mensagens continuam guardadas para ler com vírgula e ponto"
+msgstr "勾选后，此分类不发声也不朗读。消息仍会保留，可用逗号和句号读取"
+
+#: scripts/net/message_buffers.gd:228
+msgid "Som e leitura"
+msgstr "声音与朗读"
+
+#: scripts/net/message_buffers.gd:228
+msgid "Só som"
+msgstr "仅声音"
+
+#: scripts/net/message_buffers.gd:228
+msgid "Só leitura"
+msgstr "仅朗读"
+
+#: scripts/net/message_buffers.gd:228
+msgid "Nada"
+msgstr "无"
+
+#: scripts/net/message_buffers.gd:230
+msgid "Avisos do servidor, quem entra e sai dele, salas criadas, aviso do dia e avisos da administração"
+msgstr "服务器通知、人员进出、房间创建、当日通知和管理通知"
+
+#: scripts/net/message_buffers.gd:231
+msgid "Quem entra e sai da sala, pronto, times, regras e dono"
+msgstr "房间人员进出、就绪、球队、规则和房主"
+
+#: scripts/net/message_buffers.gd:232
+msgid "As mensagens escritas pelas pessoas, no servidor e na sala"
+msgstr "人们在服务器和房间中发送的文字消息"
+
+#: scripts/net/message_buffers.gd:233
+msgid "As mensagens que uma pessoa manda só para você"
+msgstr "某人只发给你的消息"
+
+#: scripts/net/message_buffers.gd:238
+msgid "Mensagens: {nome}"
+msgstr "消息：{nome}"
+
+#: scripts/net/message_buffers.gd:240
+msgid "Com Nada, a mensagem não avisa, mas fica guardada"
+msgstr "设为“无”时，消息不提示，但仍会保留"
+
+#: scripts/net/message_buffers.gd:242
+msgid "Desativar o chat"
+msgstr "关闭聊天"
+
+#: scripts/net/message_buffers.gd:243
+msgid "Marcada, você não recebe o chat nem as mensagens privadas e não escreve nenhum dos dois. Quem tentar mandar uma privada ouve que o seu chat está desligado. Os avisos do servidor e do jogo continuam"
+msgstr "勾选后，你不接收聊天和私信，也不能发送这两类消息。尝试给你发私信的人会听到你的聊天已关闭。服务器和游戏通知仍会播报"
+
+#: scripts/net/message_buffers.gd:244
+msgid "Sons de entrada e saída|desligado, quem entra e sai não tem som próprio"
+msgstr "进出音效|关闭后，人员进出没有专属音效"
+
+#: scripts/net/message_buffers.gd:246
+msgid "Avisos do servidor durante a partida|desligado, na partida eles só ficam guardados. Os avisos da administração sempre tocam"
+msgstr "比赛中的服务器通知|关闭后，比赛中只保留不播报。管理通知始终播报"
+
+#: scripts/net/message_buffers.gd:248
+msgid "Avisar quando um amigo entra|desligado, o aviso só fica guardado na categoria Servidor"
+msgstr "好友进入时提示|关闭后，提示只保留在“服务器”分类中"
+
+#: scripts/net/message_buffers.gd:250
+msgid "Pessoas que silenciei|as pessoas cujas mensagens você não recebe: aqui se volta a ouvir"
+msgstr "我已禁言的人|你不接收其消息的人：可在此恢复"
+
+#: scripts/net/message_buffers.gd:252
+msgid "Online e chat"
+msgstr "联机与聊天"
+
+#: scripts/net/muted_players.gd:53
+msgid "Pessoas que silenciei"
+msgstr "我已禁言的人"
+
+#: scripts/net/muted_players.gd:61
+msgid "{nome}|Enter volta a receber as mensagens dessa pessoa"
+msgstr "{nome}|回车恢复接收此人的消息"
+
+#: scripts/net/muted_players.gd:64
+msgid "Você volta a receber as mensagens de {nome}."
+msgstr "你已恢复接收 {nome} 的消息。"
+
+#: scripts/net/muted_players.gd:66
+msgid "Ninguém silenciado"
+msgstr "没有禁言任何人"
+
+#: scripts/net/muted_players.gd:66
+msgid "Você não silenciou ninguém."
+msgstr "你没有禁言任何人。"
+
+#: scripts/net/net_link.gd:27
+msgid "A versão do jogo é diferente da da sala. Atualize o Lance para entrar."
+msgstr "游戏版本与房间不同。请更新兰西后再进入。"
+
+#: scripts/net/net_link.gd:58
+msgid "Não deu para criar a sala na porta {port}. Talvez outro programa esteja usando."
+msgstr "无法在端口 {port} 创建房间。可能被其他程序占用。"
+
+#: scripts/net/net_link.gd:63
+msgid "Não deu para ligar a criptografia do servidor."
+msgstr "无法启用服务器加密。"
+
+#: scripts/net/net_link.gd:83
+msgid "Endereço inválido: {address}."
+msgstr "地址无效：{address}。"
+
+#: scripts/net/net_link.gd:88
+msgid "Não deu para ligar a criptografia da conexão."
+msgstr "无法启用连接加密。"
+
+#: scripts/net/net_link.gd:228
+msgid "pacotes inválidos demais"
+msgstr "无效数据包过多"
+
+#: scripts/net/net_link.gd:259
+msgid "Ninguém respondeu nesse endereço. Confira o endereço e se a sala está aberta."
+msgstr "该地址无人响应。请检查地址以及房间是否开放。"
+
+#: scripts/net/net_link.gd:285
+msgid "inundação de mensagens"
+msgstr "消息洪泛"
+
+#: scripts/net/net_link.gd:288
+msgid "não se apresentou a tempo"
+msgstr "未及时完成握手"
+
+#: scripts/net/net_tls.gd:19
+msgid "Não consegui confirmar que este é o servidor oficial do Lance, então não conectei, para sua senha não ir a um servidor falso. Atualize o jogo; se continuar, avise quem cuida do servidor."
+msgstr "无法确认这是兰西官方服务器，因此没有连接，以免你的密码发送到假服务器。请更新游戏；若仍如此，请联系服务器管理员。"
+
+#: scripts/net/online_lobby.gd:144 scripts/server/server_accounts.gd:8
+msgid "O cadastro está indisponível: este servidor não está configurado para mandar e-mail."
+msgstr "账号服务不可用：此服务器未配置邮件发送。"
+
+#: scripts/net/online_lobby.gd:193 scripts/net/online_lobby.gd:996 scripts/screens/screen_online.gd:172
+msgid "{nome}, que assistia, saiu."
+msgstr "观战中的 {nome} 离开了。"
+
+#: scripts/net/online_lobby.gd:193 scripts/net/online_lobby.gd:996 scripts/screens/screen_online.gd:174
+msgid "{nome} caiu, um bot assume."
+msgstr "{nome} 掉线，由电脑球员接管。"
+
+#: scripts/net/online_lobby.gd:194 scripts/net/online_lobby.gd:998 scripts/screens/screen_online.gd:177
+msgid "{nome} voltou."
+msgstr "{nome} 回来了。"
+
+#: scripts/net/online_lobby.gd:200
+msgid "No servidor, {mensagem}"
+msgstr "服务器上，{mensagem}"
+
+#: scripts/net/online_lobby.gd:209
+msgid "Servidor principal|o servidor oficial, sempre ligado: salas, jogadores online, chat, contas e feedback. Não precisa digitar endereço"
+msgstr "主服务器|官方服务器，始终在线：房间、在线玩家、聊天、账号和反馈。无需输入地址"
+
+#: scripts/net/online_lobby.gd:210
+msgid "Jogar local|rede local, VPN ou Radmin: crie uma sala ou entre na de um amigo pelo endereço dele"
+msgstr "本地游戏|局域网、VPN 或 Radmin：创建房间，或用对方地址加入好友的房间"
+
+#: scripts/net/online_lobby.gd:217
+msgid "Jogar local"
+msgstr "本地游戏"
+
+#: scripts/net/online_lobby.gd:218
+msgid "Seu nome"
+msgstr "你的名字"
+
+#: scripts/net/online_lobby.gd:220
+msgid "O nome que aparece nas salas do jogo local"
+msgstr "在本地游戏房间中显示的名字"
+
+#: scripts/net/online_lobby.gd:221
+msgid "Criar sala|funciona em rede local ou Radmin VPN: os outros entram com o seu endereço"
+msgstr "创建房间|适用于局域网或 Radmin VPN：其他人用你的地址加入"
+
+#: scripts/net/online_lobby.gd:222
+msgid "Torneio: criar ou continuar|sala de torneio salvo no seu computador, com times e jogadores cadastrados"
+msgstr "赛事：新建或继续|保存在本机的赛事房间，含已登记的球队和球员"
+
+#: scripts/net/online_lobby.gd:223
+msgid "Entrar numa sala|em rede local ou Radmin VPN, ou como espectador de uma sala em andamento"
+msgstr "加入房间|通过局域网或 Radmin VPN，或作为观战者加入进行中的房间"
+
+#: scripts/net/online_lobby.gd:241
+msgid "Procurando salas na rede. As salas aparecem no fim desta lista."
+msgstr "正在搜索网络中的房间。房间会出现在列表末尾。"
+
+#: scripts/net/online_lobby.gd:242
+msgid "Não deu para procurar salas agora; digite o endereço."
+msgstr "现在无法搜索房间；请输入地址。"
+
+#: scripts/net/online_lobby.gd:243
+msgid "Entrar numa sala. "
+msgstr "加入房间。 "
+
+#: scripts/net/online_lobby.gd:244
+msgid "Endereço de quem criou a sala"
+msgstr "房主的地址"
+
+#: scripts/net/online_lobby.gd:247
+msgid "Digite os quatro números separados por ponto, ou o nome do servidor. Para uma porta diferente da padrão, acrescente dois pontos e o número da porta, por exemplo, 203 ponto 0 ponto 113 ponto 5 dois pontos 27016. Quem criou a sala escuta o endereço em Meu endereço"
+msgstr "请输入用点分隔的四个数字，或服务器名称。若端口不是默认值，请加冒号和端口号，例如 203 点 0 点 113 点 5 冒号 27016。房主可在“我的地址”中听到地址"
+
+#: scripts/net/online_lobby.gd:248
+msgid "Conectar a esse endereço"
+msgstr "连接到该地址"
+
+#: scripts/net/online_lobby.gd:257
+msgid "Nenhuma rede encontrada neste computador."
+msgstr "本机未发现网络。"
+
+#: scripts/net/online_lobby.gd:260
+msgid "Seu endereço no Radmin VPN é {radmin}."
+msgstr "你在 Radmin VPN 中的地址是 {radmin}。"
+
+#: scripts/net/online_lobby.gd:261
+msgid "Seu endereço na rede é {spell}."
+msgstr "你在网络中的地址是 {spell}。"
+
+#: scripts/net/online_lobby.gd:261
+msgid ", ou "
+msgstr "，或 "
+
+#: scripts/net/online_lobby.gd:266
+msgid " ponto "
+msgstr "点 "
+
+#: scripts/net/online_lobby.gd:266
+msgid " dois pontos "
+msgstr "冒号 "
+
+#: scripts/net/online_lobby.gd:266
+msgid " hífen "
+msgstr "连字符 "
+
+#: scripts/net/online_lobby.gd:296
+msgid "Digite seu nome primeiro, no campo Seu nome."
+msgstr "请先在“你的名字”栏输入名字。"
+
+#: scripts/net/online_lobby.gd:317
+msgid "Sala criada. {addresses_text} Esperando os outros jogadores."
+msgstr "房间已创建。{addresses_text} 正在等待其他玩家。"
+
+#: scripts/net/online_lobby.gd:340 scripts/net/online_lobby.gd:344
+msgid "Digite o endereço primeiro."
+msgstr "请先输入地址。"
+
+#: scripts/net/online_lobby.gd:349
+msgid "Conectando a {address}..."
+msgstr "正在连接 {address}……"
+
+#: scripts/net/online_lobby.gd:362
+msgid ", versão diferente da sua"
+msgstr "，版本与你不同"
+
+#: scripts/net/online_lobby.gd:369
+msgid "Sala de {info} encontrada."
+msgstr "找到 {info} 的房间。"
+
+#: scripts/net/online_lobby.gd:396
+msgid "O servidor não respondeu. Confira a sua internet. Se ela estiver boa, o servidor pode estar desligado: tente de novo mais tarde."
+msgstr "服务器没有响应。请检查网络。若网络正常，服务器可能已关闭：请稍后重试。"
+
+#: scripts/net/online_lobby.gd:405 scripts/net/online_lobby.gd:417
+msgid "A conexão com o servidor caiu."
+msgstr "与服务器的连接中断。"
+
+#: scripts/net/online_lobby.gd:417
+msgid "O servidor não respondeu."
+msgstr "服务器没有响应。"
+
+#: scripts/net/online_lobby.gd:419
+msgid "A conexão com a sala caiu."
+msgstr "与房间的连接中断。"
+
+#: scripts/net/online_lobby.gd:419
+msgid "Não deu para entrar na sala."
+msgstr "无法进入房间。"
+
+#: scripts/net/online_lobby.gd:432
+msgid "Você não está online."
+msgstr "你不在线。"
+
+#: scripts/net/online_lobby.gd:435
+msgid "Ping ainda não medido."
+msgstr "尚未测出延迟。"
+
+#: scripts/net/online_lobby.gd:438
+msgid "Ping do convidado mais lento: {tempo}."
+msgstr "访客中最慢的延迟：{tempo}。"
+
+#: scripts/net/online_lobby.gd:439
+msgid "Ping: {tempo}."
+msgstr "延迟：{tempo}。"
+
+#: scripts/net/online_lobby.gd:451
+msgid "A conexão caiu. Entre na conta de novo para voltar à partida."
+msgstr "连接中断。请重新登录账号以返回比赛。"
+
+#: scripts/net/online_lobby.gd:460
+msgid "A conexão caiu. Tentando voltar para a partida; um bot joga no seu lugar enquanto isso."
+msgstr "连接中断。正在尝试返回比赛；期间由电脑球员替你上场。"
+
+#: scripts/net/online_lobby.gd:461
+msgid "Desistir e voltar ao menu"
+msgstr "放弃并返回菜单"
+
+#: scripts/net/online_lobby.gd:486
+msgid "Não deu para voltar para a partida."
+msgstr "无法返回比赛。"
+
+#: scripts/net/online_lobby.gd:565
+msgid "Entrar na sala de {host}, {cfg}, {address_text}"
+msgstr "进入 {host} 的房间，{cfg}，{address_text}"
+
+#: scripts/net/online_lobby.gd:566
+msgid "sem partida escolhida"
+msgstr "未选择比赛"
+
+#: scripts/net/online_lobby.gd:568
+msgid "Entrar na sala do torneio {cup}, de {host}, {game}, {rest}, {address_text}"
+msgstr "进入赛事 {cup} 的房间，房主 {host}，{game}，{rest}，{address_text}"
+
+#: scripts/net/online_lobby.gd:578
+msgid "Agora: {partida}, {casa} contra {fora}."
+msgstr "当前：{partida}，{casa} 对 {fora}。"
+
+#: scripts/net/online_lobby.gd:581
+msgid " No jogo de ida, {cup} {agg}, {cup2} {agg2}."
+msgstr " 首回合，{cup} {agg}，{cup2} {agg2}。"
+
+#: scripts/net/online_lobby.gd:583
+msgid " Ainda não há partida escolhida."
+msgstr " 还没有选择比赛。"
+
+#: scripts/net/online_lobby.gd:590
+msgid "Ranqueada, {n} contra {n}, dois tempos de {m} minutos, bots no difícil"
+msgstr "排位赛，{n} 对 {n}，两半场各 {m} 分钟，电脑为困难"
+
+#: scripts/net/online_lobby.gd:591 scripts/server/server_room_owner.gd:96
+msgid "fácil"
+msgstr "简单"
+
+#: scripts/net/online_lobby.gd:591 scripts/net/online_lobby.gd:591 scripts/server/server_room_owner.gd:96
+msgid "normal"
+msgstr "普通"
+
+#: scripts/net/online_lobby.gd:591 scripts/server/server_room_owner.gd:96
+msgid "difícil"
+msgstr "困难"
+
+#: scripts/net/online_lobby.gd:592
+msgid "{n} contra {n}, {to_lower}, bots no {level}"
+msgstr "{n} 对 {n}，{to_lower}，电脑为 {level}"
+
+#: scripts/net/online_lobby.gd:598
+msgid "Torneio {titulo}, {partida}, {regras}"
+msgstr "赛事 {titulo}，{partida}，{regras}"
+
+#: scripts/net/online_lobby.gd:599
+msgid "Torneio {titulo}, sem partida escolhida, {text}"
+msgstr "赛事 {titulo}，未选择比赛，{text}"
+
+#: scripts/net/online_lobby.gd:671
+msgid "Só para quem administra o servidor."
+msgstr "仅服务器管理员可用。"
+
+#: scripts/net/online_lobby.gd:776
+msgid "Quem criou a sala tem a versão {version} do Lance, e você a {msg}. Os dois precisam da mesma."
+msgstr "房主的兰西版本是 {version}，你的是 {msg}。双方必须一致。"
+
+#: scripts/net/online_lobby.gd:777
+msgid "{name} tentou entrar com outra versão do Lance, a {msg}."
+msgstr "{name} 尝试使用其他兰西版本进入，版本为 {msg}。"
+
+#: scripts/net/online_lobby.gd:797 scripts/net/online_lobby.gd:884
+msgid "{name} entrou na sala como espectador."
+msgstr "{name} 以观战者身份进入房间。"
+
+#: scripts/net/online_lobby.gd:797
+msgid "{name} entrou na sala, no {team}."
+msgstr "{name} 以 {team} 身份进入房间。"
+
+#: scripts/net/online_lobby.gd:906 scripts/server/server_room.gd:523
+msgid "{name} saiu da sala."
+msgstr "{name} 离开了房间。"
+
+#: scripts/net/online_lobby.gd:949
+msgid "Você entrou. "
+msgstr "你已进入。 "
+
+#: scripts/net/online_lobby.gd:951
+msgid "Sala criada. Você é o dono: as regras, os capitães e começar a partida são com você. "
+msgstr "房间已创建。你是房主：规则、队长和开始比赛都由你决定。 "
+
+#: scripts/net/online_lobby.gd:952
+msgid "Seu time: {team_of_me}."
+msgstr "你的球队：{team_of_me}。"
+
+#: scripts/net/online_lobby.gd:952
+msgid "Você assiste, sem vaga."
+msgstr "你进入观战，没有位置。"
+
+#: scripts/net/online_lobby.gd:993
+msgid "{nome} entrou no servidor."
+msgstr "{nome} 进入了服务器。"
+
+#: scripts/net/online_lobby.gd:993
+msgid "{nome} saiu do servidor."
+msgstr "{nome} 离开了服务器。"
+
+#: scripts/net/online_lobby.gd:995 scripts/net/online_lobby.gd:998 scripts/screens/screen_online.gd:172
+msgid "Alguém"
+msgstr "某人"
+
+#: scripts/net/online_lobby.gd:1002
+msgid "O servidor recusou a entrada."
+msgstr "服务器拒绝了进入。"
+
+#: scripts/net/online_lobby.gd:1004
+msgid "A sala recusou a entrada."
+msgstr "房间拒绝了进入。"
+
+#: scripts/net/online_seats.gd:46
+msgid "Jogador {n}, {time}"
+msgstr "{n} 号球员，{time}"
+
+#: scripts/net/security_text.gd:50
+msgid "{quem} conectou"
+msgstr "{quem} 连接"
+
+#: scripts/net/security_text.gd:52
+msgid "{quem} saiu"
+msgstr "{quem} 离开"
+
+#: scripts/net/security_text.gd:54
+msgid "{quem} entrou na conta"
+msgstr "{quem} 登录账号"
+
+#: scripts/net/security_text.gd:56
+msgid "{quem} criou uma conta"
+msgstr "{quem} 创建账号"
+
+#: scripts/net/security_text.gd:58
+msgid "{quem} apagou a conta"
+msgstr "{quem} 删除账号"
+
+#: scripts/net/security_text.gd:60
+msgid "{quem} teve a senha trocada: {como}"
+msgstr "{quem} 的密码被修改：{como}"
+
+#: scripts/net/security_text.gd:62
+msgid "Entrada falhou: {motivo}"
+msgstr "进入失败：{motivo}"
+
+#: scripts/net/security_text.gd:64
+msgid "Limite estourado por {quem}: {motivo}"
+msgstr "超出限制：{quem}，{motivo}"
+
+#: scripts/net/security_text.gd:66
+msgid "Entrada recusada: {motivo}"
+msgstr "拒绝进入：{motivo}"
+
+#: scripts/net/security_text.gd:68
+msgid "Chegaram dados inválidos"
+msgstr "收到无效数据"
+
+#: scripts/net/security_text.gd:70
+msgid "{quem}, na administração: {acao}"
+msgstr "{quem}，管理操作：{acao}"
+
+#: scripts/net/security_text.gd:72
+msgid "Ação negada a {quem}: {acao}"
+msgstr "操作被拒绝：{quem}，{acao}"
+
+#: scripts/net/security_text.gd:74
+msgid "{quem} denunciou {contra}, denúncia {num}"
+msgstr "{quem} 举报了 {contra}，举报 {num}"
+
+#: scripts/net/security_text.gd:76
+msgid "{quem} convidou {para}"
+msgstr "{quem} 邀请了 {para}"
+
+#: scripts/net/security_text.gd:78
+msgid "{quem} aceitou um convite"
+msgstr "{quem} 接受了邀请"
+
+#: scripts/net/security_text.gd:81
+msgid "{quem} criou a sala {nome}"
+msgstr "{quem} 创建了房间 {nome}"
+
+#: scripts/net/security_text.gd:82 scripts/server/admin_service.gd:1059
+msgid ", privada"
+msgstr "，私密"
+
+#: scripts/net/security_text.gd:84
+msgid "{quem} entrou numa sala"
+msgstr "{quem} 进入房间"
+
+#: scripts/net/security_text.gd:86
+msgid "{quem} saiu de uma sala"
+msgstr "{quem} 离开房间"
+
+#: scripts/net/security_text.gd:88
+msgid "Sala fechada: {nome}"
+msgstr "房间已关闭：{nome}"
+
+#: scripts/net/security_text.gd:90
+msgid "Servidor ligado, versão {versao}"
+msgstr "服务器已启动，版本 {versao}"
+
+#: scripts/net/security_text.gd:92
+msgid "Erro no servidor: {texto}"
+msgstr "服务器错误：{texto}"
+
+#: scripts/net/security_text.gd:94
+msgid "Linhas demais: {quantas} de {de} não foram anotadas"
+msgstr "行数过多：{de} 行中有 {quantas} 行未记录"
+
+#: scripts/net/security_text.gd:96
+msgid "O registro de hoje encheu"
+msgstr "今日日志已满"
+
+#: scripts/net/security_text.gd:98
+msgid "Ruído de conexão, sem importância: {quantas} vezes no dia {dia}"
+msgstr "连接噪声，无关紧要：{dia} 共 {quantas} 次"
+
+#: scripts/net/security_text.gd:111 scripts/server/admin_service.gd:1083
+msgid "endereço"
+msgstr "地址"
+
+#: scripts/net/security_text.gd:113
+msgid "ligação"
+msgstr "连接"
+
+#: scripts/net/security_text.gd:115
+msgid "sala número"
+msgstr "房间号"
+
+#: scripts/net/security_text.gd:117
+msgid "em"
+msgstr "于"
+
+#: scripts/net/server_admin_menus.gd:9 scripts/server/admin_service.gd:723
+msgid "a conta"
+msgstr "账号"
+
+#: scripts/net/server_admin_menus.gd:9 scripts/server/admin_service.gd:723
+msgid "o endereço"
+msgstr "地址"
+
+#: scripts/net/server_admin_menus.gd:9 scripts/server/admin_service.gd:723
+msgid "a conta e o endereço"
+msgstr "账号和地址"
+
+#: scripts/net/server_admin_menus.gd:12 scripts/server/admin_service.gd:722
+msgid "por 1 hora"
+msgstr "1 小时"
+
+#: scripts/net/server_admin_menus.gd:12 scripts/server/admin_service.gd:722
+msgid "por 1 dia"
+msgstr "1 天"
+
+#: scripts/net/server_admin_menus.gd:12 scripts/server/admin_service.gd:722 scripts/server/admin_store.gd:187
+msgid "para sempre"
+msgstr "永久"
+
+#: scripts/net/server_admin_menus.gd:17
+msgid "sem cargo"
+msgstr "无身份"
+
+#: scripts/net/server_admin_menus.gd:17 scripts/net/server_admin_menus.gd:17
+msgid "dono do servidor"
+msgstr "服务器所有者"
+
+#: scripts/net/server_admin_menus.gd:20
+msgid "Sem cargo"
+msgstr "无身份"
+
+#: scripts/net/server_admin_menus.gd:20
+msgid "Joga como todo mundo, sem poderes no servidor."
+msgstr "和其他人一样游戏，在服务器上没有任何权限。"
+
+#: scripts/net/server_admin_menus.gd:21
+msgid "Moderador do servidor"
+msgstr "服务器版主"
+
+#: scripts/net/server_admin_menus.gd:21
+msgid "Vê denúncias, silencia no chat, tira de salas e bane por até um dia. Sugere a resolução de denúncias e de feedbacks; quem decide é um administrador."
+msgstr "可查看举报、在聊天中禁言、移出房间和封禁最多一天。可提出举报和反馈的处理建议；最终由管理员决定。"
+
+#: scripts/net/server_admin_menus.gd:22
+msgid "Administrador"
+msgstr "管理员"
+
+#: scripts/net/server_admin_menus.gd:22
+msgid "Faz tudo o que o moderador faz e mais: expulsa do servidor, bane para sempre, fecha salas, manda avisos, redefine senhas, decide as sugestões e dá o cargo de moderador."
+msgstr "拥有版主的全部权限，还可：踢出服务器、永久封禁、关闭房间、发送通知、重置密码、决定建议以及授予版主身份。"
+
+#: scripts/net/server_admin_menus.gd:26
+msgid "Encerrar a temporada"
+msgstr "结束赛季"
+
+#: scripts/net/server_admin_menus.gd:26
+msgid "Abrir a pré-temporada"
+msgstr "开启季前赛"
+
+#: scripts/net/server_admin_menus.gd:27
+msgid "Começar a temporada"
+msgstr "开始赛季"
+
+#: scripts/net/server_admin_menus.gd:27
+msgid "Fechar a pré-temporada"
+msgstr "关闭季前赛"
+
+#: scripts/net/server_admin_menus.gd:28
+msgid "Mudar o aviso do dia"
+msgstr "修改当日通知"
+
+#: scripts/net/server_admin_menus.gd:28
+msgid "Avisar todo o servidor"
+msgstr "通知整个服务器"
+
+#: scripts/net/server_admin_menus.gd:29
+msgid "segunda-feira"
+msgstr "星期一"
+
+#: scripts/net/server_admin_menus.gd:29
+msgid "terça-feira"
+msgstr "星期二"
+
+#: scripts/net/server_admin_menus.gd:29
+msgid "quarta-feira"
+msgstr "星期三"
+
+#: scripts/net/server_admin_menus.gd:29
+msgid "quinta-feira"
+msgstr "星期四"
+
+#: scripts/net/server_admin_menus.gd:29
+msgid "sexta-feira"
+msgstr "星期五"
+
+#: scripts/net/server_admin_menus.gd:29
+msgid "sábado"
+msgstr "星期六"
+
+#: scripts/net/server_admin_menus.gd:30
+msgid "março"
+msgstr "三月"
+
+#: scripts/net/server_admin_menus.gd:31
+msgid "esperando decisão"
+msgstr "等待决定"
+
+#: scripts/net/server_admin_menus.gd:31
+msgid "aprovada por {nome}"
+msgstr "由 {nome} 批准"
+
+#: scripts/net/server_admin_menus.gd:31
+msgid "recusada por {nome}"
+msgstr "由 {nome} 驳回"
+
+#: scripts/net/server_admin_menus.gd:31
+msgid "encerrada: {nome} resolveu direto"
+msgstr "已结束：{nome} 直接处理"
+
+#: scripts/net/server_admin_menus.gd:92
+msgid "Registro de segurança|quem conectou, com endereço, logins errados, contas, salas e administração, do mais novo ao mais antigo. Só o dono lê"
+msgstr "安全日志|谁连接过、地址、登录失败、账号、房间和管理操作，从新到旧。仅所有者可读"
+
+#: scripts/net/server_admin_menus.gd:93
+msgid "Registro de segurança"
+msgstr "安全日志"
+
+#: scripts/net/server_admin_menus.gd:94
+msgid "Administração do servidor. Você é {server_owner}"
+msgstr "服务器管理。你是 {server_owner}"
+
+#: scripts/net/server_admin_menus.gd:96
+msgid "Salas do servidor|todas as salas, também as privadas: entrar sem senha, ver quem está, tirar pessoas, avisar ou fechar"
+msgstr "服务器房间|所有房间，包括私密房间：免密码进入、查看成员、移人、通知或关闭"
+
+#: scripts/net/server_admin_menus.gd:97
+msgid "Conta pelo apelido|mexer numa conta que pode nem estar online"
+msgstr "按昵称查账号|操作可能并不在线的账号"
+
+#: scripts/net/server_admin_menus.gd:99
+msgid "Sugestões dos moderadores"
+msgstr "版主建议"
+
+#: scripts/net/server_admin_menus.gd:100
+msgid "Sugestões dos moderadores|o que os moderadores sugeriram e espera a sua decisão: aprovar ou recusar"
+msgstr "版主建议|版主提出的、等待你决定的建议：批准或驳回"
+
+#: scripts/net/server_admin_menus.gd:101
+msgid "Banidos|quem está barrado, por quanto tempo, e tirar o banimento"
+msgstr "封禁名单|被封禁者、时长，以及解除封禁"
+
+#: scripts/net/server_admin_menus.gd:101
+msgid "Banidos"
+msgstr "封禁名单"
+
+#: scripts/net/server_admin_menus.gd:102
+msgid "Cargos|quem é dono, administrador ou moderador do servidor, e dar ou tirar cargos"
+msgstr "身份|谁是所有者、管理员或版主，以及授予或撤销身份"
+
+#: scripts/net/server_admin_menus.gd:103
+msgid "Avisar todo o servidor|um aviso falado na hora para todas as pessoas ligadas"
+msgstr "通知整个服务器|向所有在线人员即时语音播报"
+
+#: scripts/net/server_admin_menus.gd:104
+msgid "Aviso do dia|o aviso falado a quem entra no servidor"
+msgstr "当日通知|进入服务器时播报的通知"
+
+#: scripts/net/server_admin_menus.gd:105
+msgid "Configurar chat do servidor|ligar ou desligar o chat e silenciar ou liberar uma pessoa"
+msgstr "配置服务器聊天|开启或关闭聊天，以及禁言或解禁某人"
+
+#: scripts/net/server_admin_menus.gd:106
+msgid "Registro de ações|o que a administração fez, do mais novo ao mais antigo"
+msgstr "操作日志|管理组的操作记录，从新到旧"
+
+#: scripts/net/server_admin_menus.gd:106
+msgid "Registro de ações"
+msgstr "操作日志"
+
+#: scripts/net/server_admin_menus.gd:132
+msgid "Pré-temporada da temporada {n}|começar a temporada ou fechar a pré-temporada"
+msgstr "第 {n} 赛季季前赛|开始赛季或关闭季前赛"
+
+#: scripts/net/server_admin_menus.gd:134
+msgid "Sem temporada: a próxima é a {n}|abrir a pré-temporada ou começar a temporada"
+msgstr "无赛季：下一个是第 {n} 赛季|开启季前赛或开始赛季"
+
+#: scripts/net/server_admin_menus.gd:135
+msgid "Encerrar a temporada {n}|guarda a tabela e os campeões e fecha a ranqueada até a próxima"
+msgstr "结束第 {n} 赛季|保存榜单和冠军，并关闭排位赛直到下赛季"
+
+#: scripts/net/server_admin_menus.gd:140
+msgid "Começar a temporada {n}|todos recomeçam do zero"
+msgstr "开始第 {n} 赛季|所有人从零开始"
+
+#: scripts/net/server_admin_menus.gd:141
+msgid "Começar a temporada {n}? Todos recomeçam com {pts} pontos."
+msgstr "开始第 {n} 赛季？所有人以 {pts} 分重新开始。"
+
+#: scripts/net/server_admin_menus.gd:141
+msgid "Sim, começar"
+msgstr "是，开始"
+
+#: scripts/net/server_admin_menus.gd:143
+msgid "Pré-temporada da temporada {n}"
+msgstr "第 {n} 赛季季前赛"
+
+#: scripts/net/server_admin_menus.gd:145
+msgid "Fechar a pré-temporada|a ranqueada fica fechada até você abrir de novo"
+msgstr "关闭季前赛|排位赛将关闭，直到你再次开启"
+
+#: scripts/net/server_admin_menus.gd:146
+msgid "Fechar a pré-temporada? A tabela dela some e a ranqueada fica fechada."
+msgstr "关闭季前赛？其榜单会消失，排位赛将关闭。"
+
+#: scripts/net/server_admin_menus.gd:146
+msgid "Sim, fechar"
+msgstr "是，关闭"
+
+#: scripts/net/server_admin_menus.gd:150
+msgid "Sem temporada"
+msgstr "无赛季"
+
+#: scripts/net/server_admin_menus.gd:151
+msgid "Abrir a pré-temporada|a ranqueada vale só para treinar"
+msgstr "开启季前赛|排位赛仅供练习"
+
+#: scripts/net/server_admin_menus.gd:152
+msgid "Abrir a pré-temporada da temporada {n}?"
+msgstr "开启第 {n} 赛季的季前赛？"
+
+#: scripts/net/server_admin_menus.gd:152
+msgid "Sim, abrir"
+msgstr "是，开启"
+
+#: scripts/net/server_admin_menus.gd:156
+msgid "Encerrar a temporada {n}? A tabela fica guardada nas temporadas passadas e a ranqueada fecha até a próxima."
+msgstr "结束第 {n} 赛季？榜单会保存在往季中，排位赛关闭到下赛季。"
+
+#: scripts/net/server_admin_menus.gd:157
+msgid "Sim, encerrar"
+msgstr "是，结束"
+
+#: scripts/net/server_admin_menus.gd:172
+msgid "Agendamentos|marcar temporadas e avisos para um dia e uma hora"
+msgstr "日程|把赛季和通知安排到某天某时"
+
+#: scripts/net/server_admin_menus.gd:172
+msgid "Agendamentos"
+msgstr "日程"
+
+#: scripts/net/server_admin_menus.gd:176
+msgid "Novo agendamento"
+msgstr "新日程"
+
+#: scripts/net/server_admin_menus.gd:183
+msgid "Cancelar este agendamento? {que}"
+msgstr "取消此日程？{que}"
+
+#: scripts/net/server_admin_menus.gd:184
+msgid "Sim, cancelar"
+msgstr "是，取消"
+
+#: scripts/net/server_admin_menus.gd:191
+msgid "{dia}, às {hora}"
+msgstr "{dia}，{hora}"
+
+#: scripts/net/server_admin_menus.gd:195
+msgid "{semana}, {dia} de {mes}"
+msgstr "{semana}，{mes} {dia} 日"
+
+#: scripts/net/server_admin_menus.gd:210
+msgid "hoje, {dia}"
+msgstr "今天，{dia}"
+
+#: scripts/net/server_admin_menus.gd:210
+msgid "amanhã, {dia}"
+msgstr "明天，{dia}"
+
+#: scripts/net/server_admin_menus.gd:216
+msgid "Novo agendamento. Escolha o que, o dia e a hora"
+msgstr "新日程。选择内容、日期和时间"
+
+#: scripts/net/server_admin_menus.gd:217
+msgid "O que fazer"
+msgstr "要做什么"
+
+#: scripts/net/server_admin_menus.gd:219
+msgid "Dia"
+msgstr "日"
+
+#: scripts/net/server_admin_menus.gd:220
+msgid "Hora"
+msgstr "时"
+
+#: scripts/net/server_admin_menus.gd:221
+msgid "Minuto"
+msgstr "分"
+
+#: scripts/net/server_admin_menus.gd:222
+msgid "Texto do aviso"
+msgstr "通知内容"
+
+#: scripts/net/server_admin_menus.gd:223
+msgid "Só para os avisos. No aviso do dia, em branco tira o aviso"
+msgstr "仅用于通知。当日通知留空则撤下通知"
+
+#: scripts/net/server_admin_menus.gd:224
+msgid "Agendar"
+msgstr "安排"
+
+#: scripts/net/server_admin_menus.gd:227 scripts/server/admin_service.gd:905
+msgid "Escolha um dia e uma hora que ainda não passaram."
+msgstr "请选择尚未过去的日期和时间。"
+
+#: scripts/net/server_admin_menus.gd:231 scripts/net/server_admin_menus.gd:756 scripts/server/admin_service.gd:794
+msgid "Escreva o aviso."
+msgstr "请输入通知内容。"
+
+#: scripts/net/server_admin_menus.gd:243
+msgid "Moderação do servidor. Você é moderador do servidor"
+msgstr "服务器版务。你是服务器版主"
+
+#: scripts/net/server_admin_menus.gd:246
+msgid "Salas do servidor|todas as salas: ver quem está e tirar pessoas"
+msgstr "服务器房间|所有房间：查看成员并移人"
+
+#: scripts/net/server_admin_menus.gd:247
+msgid "Conta pelo apelido|banir por até um dia uma conta que pode nem estar online"
+msgstr "按昵称查账号|封禁最多一天，账号可能并不在线"
+
+#: scripts/net/server_admin_menus.gd:248
+msgid "Silenciar no chat do servidor|silenciar ou liberar uma pessoa"
+msgstr "服务器聊天禁言|禁言或解禁某人"
+
+#: scripts/net/server_admin_menus.gd:249
+msgid "Minhas sugestões|o que você sugeriu e o que a administração decidiu"
+msgstr "我的建议|你提出的建议及管理组的决定"
+
+#: scripts/net/server_admin_menus.gd:249
+msgid "Minhas sugestões"
+msgstr "我的建议"
+
+#: scripts/net/server_admin_menus.gd:255
+msgid "Pessoas online|quem está no servidor agora, e o que fazer com cada pessoa"
+msgstr "在线人员|当前在服务器上的人，以及可对每人执行的操作"
+
+#: scripts/net/server_admin_menus.gd:255
+msgid "Pessoas online"
+msgstr "在线人员"
+
+#: scripts/net/server_admin_menus.gd:259
+msgid "Salas do servidor"
+msgstr "服务器房间"
+
+#: scripts/net/server_admin_menus.gd:263 scripts/ui/help_menu.gd:134
+msgid "Denúncias"
+msgstr "举报"
+
+#: scripts/net/server_admin_menus.gd:264
+msgid "Denúncias|o que as pessoas denunciaram: ouvir e agir"
+msgstr "举报|用户举报的内容：收听并处理"
+
+#: scripts/net/server_admin_menus.gd:269
+msgid "Configurar chat do servidor"
+msgstr "配置服务器聊天"
+
+#: scripts/net/server_admin_menus.gd:277
+msgid "Desligado, ninguém escreve no chat do servidor"
+msgstr "已关闭，无人能在服务器聊天中发言"
+
+#: scripts/net/server_admin_menus.gd:284
+msgid "{nome}, da administração|não dá para silenciar"
+msgstr "{nome}，管理组成员|无法禁言"
+
+#: scripts/net/server_admin_menus.gd:284
+msgid "Pelo jogo ninguém silencia quem tem poder igual ou maior que o seu."
+msgstr "游戏中，任何人都不能禁言权限等于或高于自己的人。"
+
+#: scripts/net/server_admin_menus.gd:286
+msgid "Silenciar {nome}|marcada, essa pessoa não escreve no chat do servidor"
+msgstr "禁言 {nome}|勾选后，此人不能在服务器聊天中发言"
+
+#: scripts/net/server_admin_menus.gd:298
+msgid "{titulo}. Carregando"
+msgstr "{titulo}。正在加载"
+
+#: scripts/net/server_admin_menus.gd:323
+msgid "Nada na lista"
+msgstr "列表为空"
+
+#: scripts/net/server_admin_menus.gd:327
+msgid "{n} item"
+msgstr "{n} 项"
+
+#: scripts/net/server_admin_menus.gd:346 scripts/net/server_admin_menus.gd:377
+msgid "com conta"
+msgstr "已登录账号"
+
+#: scripts/net/server_admin_menus.gd:367
+msgid "Tirar da sala|a pessoa volta à lista de salas e pode entrar de novo"
+msgstr "移出房间|对方回到房间列表，可以再次进入"
+
+#: scripts/net/server_admin_menus.gd:367 scripts/net/server_admin_menus.gd:450 scripts/net/server_admin_menus.gd:716
+msgid "Tirar {name} da sala?"
+msgstr "将 {name} 移出房间？"
+
+#: scripts/net/server_admin_menus.gd:374
+msgid "Cargo: {cargo}|ver o que cada cargo pode e mudar"
+msgstr "身份：{cargo}|查看各身份权限并修改"
+
+#: scripts/net/server_admin_menus.gd:381
+msgid "Expulsar do servidor|desliga a pessoa; ela pode voltar"
+msgstr "踢出服务器|断开对方连接；对方可以再回来"
+
+#: scripts/net/server_admin_menus.gd:381
+msgid "Expulsar {name} do servidor?"
+msgstr "将 {name} 踢出服务器？"
+
+#: scripts/net/server_admin_menus.gd:386
+msgid "Banir|barra a conta, o endereço ou os dois, por uma hora, um dia ou para sempre"
+msgstr "封禁|封禁账号、地址或两者，时长一小时、一天或永久"
+
+#: scripts/net/server_admin_menus.gd:387
+msgid "Banir por até um dia|barra a conta, o endereço ou os dois, por uma hora ou um dia"
+msgstr "封禁最多一天|封禁账号、地址或两者，时长一小时或一天"
+
+#: scripts/net/server_admin_menus.gd:392 scripts/net/server_admin_menus.gd:742
+msgid "Redefinir a senha|o servidor cria uma senha temporária que só você ouve"
+msgstr "重置密码|服务器生成临时密码，只朗读给你听"
+
+#: scripts/net/server_admin_menus.gd:393
+msgid "Redefinir a senha de {name}? A senha de agora deixa de valer e a pessoa é desligada"
+msgstr "重置 {name} 的密码？当前密码立即失效，对方会被断开"
+
+#: scripts/net/server_admin_menus.gd:393 scripts/net/server_admin_menus.gd:743
+msgid "Sim, redefinir a senha"
+msgstr "是，重置密码"
+
+#: scripts/net/server_admin_menus.gd:404
+msgid "{what} de {name}, {time}"
+msgstr "{what}：{name}，{time}"
+
+#: scripts/net/server_admin_menus.gd:405
+msgid "Banir {what}, {time}"
+msgstr "封禁{what}，{time}"
+
+#: scripts/net/server_admin_menus.gd:405
+msgid "Banir {text}?"
+msgstr "封禁 {text}？"
+
+#: scripts/net/server_admin_menus.gd:405
+msgid "Sim, banir"
+msgstr "是，封禁"
+
+#: scripts/net/server_admin_menus.gd:408
+msgid "Banir {name}. Escolha o que barrar e por quanto tempo"
+msgstr "封禁 {name}。请选择封禁范围和时长"
+
+#: scripts/net/server_admin_menus.gd:417
+msgid ", torneio {torneio}"
+msgstr "，赛事 {torneio}"
+
+#: scripts/net/server_admin_menus.gd:418
+msgid "Sala {sala}, de {dono}, {tipo}{torneio}, {estado}, {pessoas}"
+msgstr "房间 {sala}，房主 {dono}，{tipo}{torneio}，{estado}，{pessoas}"
+
+#: scripts/net/server_admin_menus.gd:420
+msgid "em partida"
+msgstr "比赛中"
+
+#: scripts/net/server_admin_menus.gd:420
+msgid "esperando"
+msgstr "等待中"
+
+#: scripts/net/server_admin_menus.gd:420
+msgid "{n} pessoa"
+msgstr "{n} 人"
+
+#: scripts/net/server_admin_menus.gd:430
+msgid "Entrar na sala|sem senha, mesmo privada; com a partida em andamento, só numa sala de torneio"
+msgstr "进入房间|无需密码，私密房间也可；比赛进行中时，仅赛事房间可进"
+
+#: scripts/net/server_admin_menus.gd:433
+msgid "Regras: {regras}"
+msgstr "规则：{regras}"
+
+#: scripts/net/server_admin_menus.gd:437
+msgid ", dono da sala"
+msgstr "，房主"
+
+#: scripts/net/server_admin_menus.gd:440 scripts/net/server_admin_menus.gd:472
+msgid "Avisar esta sala|um aviso falado só para quem está nela"
+msgstr "通知此房间|只向房间内的人语音播报"
+
+#: scripts/net/server_admin_menus.gd:441
+msgid "Fechar a sala|todos voltam à lista de salas"
+msgstr "关闭房间|所有人返回房间列表"
+
+#: scripts/net/server_admin_menus.gd:441
+msgid "Fechar a sala {name}?"
+msgstr "关闭房间 {name}？"
+
+#: scripts/net/server_admin_menus.gd:441 scripts/net/server_admin_menus.gd:473
+msgid "Sim, fechar a sala"
+msgstr "是，关闭房间"
+
+#: scripts/net/server_admin_menus.gd:444 scripts/server/room_manager.gd:245
+msgid "Sala {sala}"
+msgstr "房间 {sala}"
+
+#: scripts/net/server_admin_menus.gd:450
+msgid "Tirar da sala|a pessoa volta à lista de salas"
+msgstr "移出房间|对方回到房间列表"
+
+#: scripts/net/server_admin_menus.gd:462
+msgid "Administração desta sala"
+msgstr "本房间管理"
+
+#: scripts/net/server_admin_menus.gd:462
+msgid "Moderação desta sala"
+msgstr "本房间版务"
+
+#: scripts/net/server_admin_menus.gd:473
+msgid "Fechar a sala como administrador|todos voltam à lista de salas"
+msgstr "以管理员身份关闭房间|所有人返回房间列表"
+
+#: scripts/net/server_admin_menus.gd:473
+msgid "Fechar esta sala?"
+msgstr "关闭此房间？"
+
+#: scripts/net/server_admin_menus.gd:476
+msgid "Silenciar no chat da sala|silenciar ou liberar uma pessoa"
+msgstr "房间聊天禁言|禁言或解禁某人"
+
+#: scripts/net/server_admin_menus.gd:486
+msgid "{name}, {ban}, {ban2}, banido por {ban3}"
+msgstr "{name}，{ban}，{ban2}，由 {ban3} 封禁"
+
+#: scripts/net/server_admin_menus.gd:488
+msgid ". Só um dono do servidor tira este banimento."
+msgstr "。只有服务器所有者能解除此封禁。"
+
+#: scripts/net/server_admin_menus.gd:490
+msgid "Tirar o banimento de {name}?"
+msgstr "解除 {name} 的封禁？"
+
+#: scripts/net/server_admin_menus.gd:490
+msgid "Sim, tirar o banimento"
+msgstr "是，解除封禁"
+
+#: scripts/net/server_admin_menus.gd:501
+msgid "Cargos"
+msgstr "身份"
+
+#: scripts/net/server_admin_menus.gd:512
+msgid ", conta ainda não criada"
+msgstr "，账号尚未创建"
+
+#: scripts/net/server_admin_menus.gd:516
+msgid "Enter para ver e mudar o cargo"
+msgstr "回车查看并修改身份"
+
+#: scripts/net/server_admin_menus.gd:518
+msgid "O cargo de dono só muda no arquivo de configuração do servidor."
+msgstr "所有者身份只能在服务器配置文件中修改。"
+
+#: scripts/net/server_admin_menus.gd:518
+msgid "Você não pode mudar este cargo."
+msgstr "你不能修改此身份。"
+
+#: scripts/net/server_admin_menus.gd:522
+msgid "Dar um cargo a uma conta|escreva o apelido de uma conta que já existe"
+msgstr "授予账号身份|输入已存在账号的昵称"
+
+#: scripts/net/server_admin_menus.gd:523
+msgid "O que cada cargo pode|moderador do servidor e administrador"
+msgstr "各身份权限|服务器版主和管理员"
+
+#: scripts/net/server_admin_menus.gd:535
+msgid "Moderador do servidor não é o dono de uma sala: o dono cuida só da sala dele."
+msgstr "服务器版主不是房主：房主只管理自己的房间。"
+
+#: scripts/net/server_admin_menus.gd:537
+msgid "O que cada cargo pode"
+msgstr "各身份权限"
+
+#: scripts/net/server_admin_menus.gd:542
+msgid "Dar um cargo. Escreva o apelido da conta"
+msgstr "授予身份。请输入账号昵称"
+
+#: scripts/net/server_admin_menus.gd:543 scripts/net/server_admin_menus.gd:730
+msgid "Apelido da conta"
+msgstr "账号昵称"
+
+#: scripts/net/server_admin_menus.gd:544
+msgid "O apelido de uma conta que já existe"
+msgstr "已存在账号的昵称"
+
+#: scripts/net/server_admin_menus.gd:545
+msgid "Ver o cargo"
+msgstr "查看身份"
+
+#: scripts/net/server_admin_menus.gd:548 scripts/server/admin_service.gd:302
+msgid "Digite o apelido da conta."
+msgstr "请输入账号昵称。"
+
+#: scripts/net/server_admin_menus.gd:557
+msgid "Cargo de {nome}. Carregando"
+msgstr "{nome} 的身份。正在加载"
+
+#: scripts/net/server_admin_menus.gd:581
+msgid "{cargo}, marcado, é o cargo atual"
+msgstr "{cargo}，已标记，为当前身份"
+
+#: scripts/net/server_admin_menus.gd:582
+msgid "{nome} já tem esse cargo."
+msgstr "{nome} 已有该身份。"
+
+#: scripts/net/server_admin_menus.gd:583
+msgid "● atual"
+msgstr "● 当前"
+
+#: scripts/net/server_admin_menus.gd:585
+msgid "Tirar o cargo de {nome}? {frase}"
+msgstr "撤销 {nome} 的身份？{frase}"
+
+#: scripts/net/server_admin_menus.gd:586
+msgid "Dar o cargo {cargo} a {nome}? {frase}"
+msgstr "将身份 {cargo} 授予 {nome}？{frase}"
+
+#: scripts/net/server_admin_menus.gd:587
+msgid "Sim, confirmar"
+msgstr "是，确认"
+
+#: scripts/net/server_admin_menus.gd:592
+msgid "Você não pode escolher este cargo para {nome}."
+msgstr "你不能为 {nome} 选择此身份。"
+
+#: scripts/net/server_admin_menus.gd:593
+msgid "{cargo}, indisponível"
+msgstr "{cargo}，不可用"
+
+#: scripts/net/server_admin_menus.gd:595
+msgid "indisponível"
+msgstr "不可用"
+
+#: scripts/net/server_admin_menus.gd:598
+msgid "Cargo de {nome}. Agora: {cargo}"
+msgstr "{nome} 的身份。当前：{cargo}"
+
+#: scripts/net/server_admin_menus.gd:612
+msgid "Comentário, se quiser"
+msgstr "备注（可选）"
+
+#: scripts/net/server_admin_menus.gd:613
+msgid "Até duzentas letras. Os administradores leem junto com a sugestão"
+msgstr "最多二百字。管理员会连同建议一起阅读"
+
+#: scripts/net/server_admin_menus.gd:614
+msgid "Enviar a sugestão|um administrador aprova ou recusa"
+msgstr "发送建议|由管理员批准或驳回"
+
+#: scripts/net/server_admin_menus.gd:626
+msgid "Sugestão {num} de {nome}, {texto}"
+msgstr "{nome} 的建议 {num}，{texto}"
+
+#: scripts/net/server_admin_menus.gd:628
+msgid ". Comentário: {comentario}"
+msgstr "。备注：{comentario}"
+
+#: scripts/net/server_admin_menus.gd:634
+msgid "Enter para aprovar ou recusar"
+msgstr "回车批准或驳回"
+
+#: scripts/net/server_admin_menus.gd:636
+msgid "Aprovar|faz o que foi sugerido"
+msgstr "批准|执行所建议的操作"
+
+#: scripts/net/server_admin_menus.gd:636
+msgid "Aprovar a sugestão {num}?"
+msgstr "批准建议 {num}？"
+
+#: scripts/net/server_admin_menus.gd:636
+msgid "Sim, aprovar"
+msgstr "是，批准"
+
+#: scripts/net/server_admin_menus.gd:638
+msgid "Recusar|nada muda"
+msgstr "驳回|不做任何更改"
+
+#: scripts/net/server_admin_menus.gd:638
+msgid "Recusar a sugestão {num}?"
+msgstr "驳回建议 {num}？"
+
+#: scripts/net/server_admin_menus.gd:638
+msgid "Sim, recusar"
+msgstr "是，驳回"
+
+#: scripts/net/server_admin_menus.gd:657
+msgid "Denúncia {num}"
+msgstr "举报 {num}"
+
+#: scripts/net/server_admin_menus.gd:658
+msgid "{de} contra {contra}"
+msgstr "{de} 举报 {contra}"
+
+#: scripts/net/server_admin_menus.gd:660
+msgid "em mensagem privada"
+msgstr "在私信中"
+
+#: scripts/net/server_admin_menus.gd:662
+msgid "no chat do servidor"
+msgstr "在服务器聊天中"
+
+#: scripts/net/server_admin_menus.gd:664
+msgid "na sala {sala}"
+msgstr "在房间 {sala} 中"
+
+#: scripts/net/server_admin_menus.gd:666
+msgid "contra a pessoa"
+msgstr "针对此人"
+
+#: scripts/net/server_admin_menus.gd:668
+msgid "resolvida por {nome}"
+msgstr "由 {nome} 解决"
+
+#: scripts/net/server_admin_menus.gd:675
+msgid "Sem motivo escrito"
+msgstr "未填写原因"
+
+#: scripts/net/server_admin_menus.gd:681
+msgid "Mensagem denunciada, {hora}: {mensagem}"
+msgstr "被举报消息，{hora}：{mensagem}"
+
+#: scripts/net/server_admin_menus.gd:681
+msgid "Mensagem de {hora}: {mensagem}"
+msgstr "{hora} 的消息：{mensagem}"
+
+#: scripts/net/server_admin_menus.gd:683
+msgid "Nenhuma mensagem guardada"
+msgstr "没有保存的消息"
+
+#: scripts/net/server_admin_menus.gd:708
+msgid "Reabrir a denúncia"
+msgstr "重新打开举报"
+
+#: scripts/net/server_admin_menus.gd:708
+msgid "Marcar como resolvida"
+msgstr "标记为已解决"
+
+#: scripts/net/server_admin_menus.gd:712
+msgid "Sugerir reabrir a denúncia"
+msgstr "建议重新打开举报"
+
+#: scripts/net/server_admin_menus.gd:712
+msgid "Sugerir marcar como resolvida"
+msgstr "建议标记为已解决"
+
+#: scripts/net/server_admin_menus.gd:713
+msgid "|um administrador decide"
+msgstr "|由管理员决定"
+
+#: scripts/net/server_admin_menus.gd:714
+msgid "Silenciar {nome}|no chat do servidor e na sala em que estiver"
+msgstr "禁言 {nome}|在服务器聊天和其所在房间中"
+
+#: scripts/net/server_admin_menus.gd:715
+msgid "Silenciar {nome}?"
+msgstr "禁言 {nome}？"
+
+#: scripts/net/server_admin_menus.gd:715
+msgid "Sim, silenciar"
+msgstr "是，禁言"
+
+#: scripts/net/server_admin_menus.gd:716
+msgid "Tirar da sala|se a pessoa estiver numa sala agora"
+msgstr "移出房间|如果对方当前在某个房间中"
+
+#: scripts/net/server_admin_menus.gd:731
+msgid "O apelido de uma conta que já existe. Escreva e depois escolha o que fazer"
+msgstr "已存在账号的昵称。输入后选择要执行的操作"
+
+#: scripts/net/server_admin_menus.gd:732
+msgid "Conta pelo apelido"
+msgstr "按昵称查账号"
+
+#: scripts/net/server_admin_menus.gd:737
+msgid "Digite primeiro o apelido da conta"
+msgstr "请先输入账号昵称"
+
+#: scripts/net/server_admin_menus.gd:739
+msgid "Banir a conta"
+msgstr "封禁账号"
+
+#: scripts/net/server_admin_menus.gd:741
+msgid "Cargo|ver o cargo dessa conta e mudar"
+msgstr "身份|查看并修改该账号的身份"
+
+#: scripts/net/server_admin_menus.gd:743
+msgid "Redefinir a senha de {nick}? A senha de agora deixa de valer"
+msgstr "重置 {nick} 的密码？当前密码将失效"
+
+#: scripts/net/server_admin_menus.gd:751
+msgid "Avisar {room_name}. Escreva e depois escolha Mandar"
+msgstr "通知 {room_name}。输入内容后选择“发送”"
+
+#: scripts/net/server_admin_menus.gd:751
+msgid "todo o servidor"
+msgstr "整个服务器"
+
+#: scripts/net/server_admin_menus.gd:751
+msgid "a sala {sala}"
+msgstr "房间 {sala}"
+
+#: scripts/net/server_admin_menus.gd:752
+msgid "Aviso"
+msgstr "通知"
+
+#: scripts/net/server_admin_menus.gd:753
+msgid "Até trezentas letras. É falado na hora, com o seu nome"
+msgstr "最多三百字。会立即语音播报，并带上你的名字"
+
+#: scripts/net/server_admin_menus.gd:754
+msgid "Mandar o aviso"
+msgstr "发送通知"
+
+#: scripts/net/server_admin_menus.gd:765
+msgid "Aviso do dia. {server_notice}"
+msgstr "当日通知。{server_notice}"
+
+#: scripts/net/server_admin_menus.gd:765
+msgid "Agora: {aviso}"
+msgstr "当前：{aviso}"
+
+#: scripts/net/server_admin_menus.gd:765
+msgid "Não há aviso agora"
+msgstr "当前没有通知"
+
+#: scripts/net/server_admin_menus.gd:766
+msgid "Texto do aviso do dia"
+msgstr "当日通知内容"
+
+#: scripts/net/server_admin_menus.gd:767
+msgid "Até trezentas letras. Quem entra no servidor ouve no título do menu"
+msgstr "最多三百字。进入服务器的人会在菜单标题处听到"
+
+#: scripts/net/server_admin_menus.gd:768
+msgid "Guardar o aviso do dia"
+msgstr "保存当日通知"
+
+#: scripts/net/server_admin_menus.gd:770
+msgid "Escreva o aviso. Para apagar, escolha Tirar o aviso do dia."
+msgstr "请输入通知。要删除，请选择“撤下当日通知”。"
+
+#: scripts/net/server_admin_menus.gd:773
+msgid "Tirar o aviso do dia"
+msgstr "撤下当日通知"
+
+#: scripts/net/server_admin_menus.gd:782
+msgid "Senha temporária de {nick}: {spelled}. Passe só a essa pessoa e peça que ela troque a senha em Minha conta"
+msgstr "{nick} 的临时密码：{spelled}。只告诉此人，并请其在“我的账号”中修改密码"
+
+#: scripts/net/server_admin_menus.gd:783
+msgid "Ouvir a senha de novo"
+msgstr "重听密码"
+
+#: scripts/net/server_admin_menus.gd:784
+msgid "Copiar a senha"
+msgstr "复制密码"
+
+#: scripts/net/server_admin_menus.gd:786
+msgid "Senha copiada."
+msgstr "密码已复制。"
+
 #: scripts/screens/career_menus.gd:48
 msgid "Continuar: {carreira}"
 msgstr "继续：{carreira}"
