@@ -888,6 +888,162 @@ msgstr "你的俱乐部升级了！"
 msgid "Seu clube caiu para a {div_name}."
 msgstr "你的俱乐部降入{div_name}。"
 
+#: scripts/core/championship.gd:33 scripts/core/championship.gd:258 scripts/core/championship.gd:292
+msgid "Copa"
+msgstr "杯赛"
+
+#: scripts/core/championship.gd:33
+msgid "8 times: 2 grupos de 4, os dois primeiros de cada vão à semifinal, e a final"
+msgstr "8 队：两个小组各 4 队，每组前两名进入半决赛，然后是决赛"
+
+#: scripts/core/championship.gd:34
+msgid "Liga, pontos corridos"
+msgstr "联赛，循环积分"
+
+#: scripts/core/championship.gd:34
+msgid "8 times, todos contra todos; ganha quem somar mais pontos"
+msgstr "8 队，单循环对阵，积分最高者夺冠"
+
+#: scripts/core/championship.gd:35 scripts/core/championship.gd:280 scripts/core/tournament_markdown.gd:71
+msgid "Mata-mata"
+msgstr "淘汰赛"
+
+#: scripts/core/championship.gd:35
+msgid "eliminação direta; perdeu, está fora"
+msgstr "直接淘汰；输了就出局"
+
+#: scripts/core/championship.gd:36 scripts/core/championship.gd:284
+msgid "Torneio relâmpago"
+msgstr "快闪赛"
+
+#: scripts/core/championship.gd:36
+msgid "4 times, semifinal e final, para jogar de uma vez"
+msgstr "4 队，半决赛加决赛，一次打完"
+
+#: scripts/core/championship.gd:37
+msgid "Temporada"
+msgstr "赛季"
+
+#: scripts/core/championship.gd:37
+msgid "uma liga de 8 times e, no meio, uma copa mata-mata com os mesmos times"
+msgstr "8 队联赛，中途穿插同一批球队参加的淘汰杯赛"
+
+#: scripts/core/championship.gd:266 scripts/core/championship.gd:291
+msgid "Liga"
+msgstr "联赛"
+
+#: scripts/core/championship.gd:516 scripts/core/championship.gd:953
+msgid "{casa} contra {fora}"
+msgstr "{casa} 对 {fora}"
+
+#: scripts/core/championship.gd:523 scripts/core/tournament.gd:391
+msgid "Na ida, {a} {x}, {b} {y}."
+msgstr "首回合，{a} {x}，{b} {y}。"
+
+#: scripts/core/championship.gd:525 scripts/core/tournament.gd:394
+msgid "Empate no placar somado vai aos pênaltis."
+msgstr "两回合总比分打平，进入点球大战。"
+
+#: scripts/core/championship.gd:525 scripts/core/tournament.gd:394
+msgid "Empate vai aos pênaltis."
+msgstr "平局进入点球大战。"
+
+#: scripts/core/championship.gd:855
+msgid "final"
+msgstr "决赛"
+
+#: scripts/core/championship.gd:856
+msgid "semifinal"
+msgstr "半决赛"
+
+#: scripts/core/championship.gd:857
+msgid "quartas de final"
+msgstr "四分之一决赛"
+
+#: scripts/core/championship.gd:858
+msgid "oitavas de final"
+msgstr "八分之一决赛"
+
+#: scripts/core/championship.gd:859 scripts/core/tournament_markdown.gd:34 scripts/screens/tournament_menus.gd:265
+msgid "mata-mata"
+msgstr "淘汰赛"
+
+#: scripts/core/championship.gd:876 scripts/screens/career_menus.gd:597
+msgid "fase de grupos"
+msgstr "小组赛"
+
+#: scripts/core/championship.gd:876 scripts/core/tournament.gd:352 scripts/core/tournament_markdown.gd:31
+msgid "pontos corridos"
+msgstr "循环积分赛"
+
+#: scripts/core/championship.gd:885
+msgid "amistoso"
+msgstr "友谊赛"
+
+#: scripts/core/championship.gd:889
+msgid "grupo {grupo}, rodada {n}"
+msgstr "第 {grupo} 组，第 {n} 轮"
+
+#: scripts/core/championship.gd:890
+msgid "rodada {n}"
+msgstr "第 {n} 轮"
+
+#: scripts/core/championship.gd:893 scripts/core/championship.gd:908
+msgid "jogo de ida"
+msgstr "首回合"
+
+#: scripts/core/championship.gd:893 scripts/core/championship.gd:908
+msgid "jogo de volta"
+msgstr "次回合"
+
+#: scripts/core/championship.gd:910
+msgid "Rodada {n}"
+msgstr "第 {n} 轮"
+
+#: scripts/core/championship.gd:914
+msgid "fase de grupos, rodada {n}"
+msgstr "小组赛第 {n} 轮"
+
+#: scripts/core/championship.gd:935
+msgid "time forte"
+msgstr "强队"
+
+#: scripts/core/championship.gd:937
+msgid "time fraco"
+msgstr "弱队"
+
+#: scripts/core/championship.gd:938
+msgid "time médio"
+msgstr "中游球队"
+
+#: scripts/core/championship.gd:944
+msgid "{time}, {nivel}, joga no estilo {estilo}"
+msgstr "{time}，{nivel}，风格为 {estilo}"
+
+#: scripts/core/championship.gd:954
+msgid "{casa} {x} a {y} {fora}"
+msgstr "{casa} {x} 比 {y} {fora}"
+
+#: scripts/core/championship.gd:957
+msgid "{time} nos pênaltis, {a} a {b}"
+msgstr "{time} 点球 {a} 比 {b} 获胜"
+
+#: scripts/core/championship.gd:965
+msgid "Ainda não foi jogada."
+msgstr "尚未开赛。"
+
+#: scripts/core/championship.gd:967
+msgid "Sem gols."
+msgstr "没有进球。"
+
+#: scripts/core/championship.gd:983
+msgid "Gols."
+msgstr "进球。"
+
+#: scripts/core/championship.gd:985
+msgid "{n} gol contra."
+msgstr "{n} 个乌龙球。"
+
 #: scripts/core/controls.gd:14
 msgid "Andar para cima (para o ataque)"
 msgstr "向上移动（朝进攻方向）"
@@ -1499,6 +1655,518 @@ msgstr "不抱球，但把球都击离球门"
 #: scripts/core/skills.gd:266
 msgid "nenhum ponto"
 msgstr "没有点数"
+
+#: scripts/core/tournament.gd:14
+msgid "vitórias"
+msgstr "胜场"
+
+#: scripts/core/tournament.gd:14
+msgid "saldo de gols"
+msgstr "净胜球"
+
+#: scripts/core/tournament.gd:14
+msgid "gols marcados"
+msgstr "进球数"
+
+#: scripts/core/tournament.gd:14
+msgid "confronto direto"
+msgstr "相互战绩"
+
+#: scripts/core/tournament.gd:61
+msgid "Cadastre pelo menos 2 times."
+msgstr "至少登记 2 支球队。"
+
+#: scripts/core/tournament.gd:63
+msgid "No máximo {n} times."
+msgstr "最多 {n} 支球队。"
+
+#: scripts/core/tournament.gd:65
+msgid "Escolha pelo menos uma fase."
+msgstr "至少选择一个阶段。"
+
+#: scripts/core/tournament.gd:71
+msgid "Grupos e pontos corridos só podem ser a primeira fase."
+msgstr "小组赛和循环积分赛只能作为第一阶段。"
+
+#: scripts/core/tournament.gd:74
+msgid "Cada grupo precisa de 2 times ou mais. Não dá com {grupos} grupos e {times} times."
+msgstr "每组至少 2 支球队。{grupos} 个小组、{times} 支球队无法分组。"
+
+#: scripts/core/tournament.gd:78
+msgid "De cada grupo passam de 1 a {n} times."
+msgstr "每组出线 1 到 {n} 支球队。"
+
+#: scripts/core/tournament.gd:81
+msgid "Passariam {n} times ao mata-mata, que precisa de 2, 4, 8, 16 ou 32. Mude quantos passam ou os grupos."
+msgstr "将有 {n} 支球队进入淘汰赛，而淘汰赛需要 2、4、8、16 或 32 支。请改出线名额或小组数。"
+
+#: scripts/core/tournament.gd:84
+msgid "O mata-mata precisa de 2, 4, 8, 16 ou 32 times, não {n}. Use grupos antes ou mude os times."
+msgstr "淘汰赛需要 2、4、8、16 或 32 支球队，不能是 {n} 支。请先加小组赛，或调整球队数量。"
+
+#: scripts/core/tournament.gd:86
+msgid "O mata-mata vai até a final: tem de ser a última fase."
+msgstr "淘汰赛一直打到决赛，必须是最后一个阶段。"
+
+#: scripts/core/tournament.gd:107
+msgid "O torneio precisa de um nome com letras ou números."
+msgstr "赛事名称必须包含字母或数字。"
+
+#: scripts/core/tournament.gd:113
+msgid "Os times precisam ter nomes diferentes."
+msgstr "球队名称不能重复。"
+
+#: scripts/core/tournament.gd:232 scripts/core/tournament.gd:251 scripts/core/tournament.gd:276
+msgid "Escreva o nome."
+msgstr "请输入名称。"
+
+#: scripts/core/tournament.gd:235 scripts/core/tournament.gd:254
+msgid "{nome} já está no time {time}."
+msgstr "{nome} 已在 {time} 队中。"
+
+#: scripts/core/tournament.gd:267
+msgid "Jogador {velho} agora se chama {novo}."
+msgstr "球员 {velho} 已改名为 {novo}。"
+
+#: scripts/core/tournament.gd:279 scripts/screens/tournament_menus.gd:194
+msgid "Já existe um time com esse nome."
+msgstr "已有同名球队。"
+
+#: scripts/core/tournament.gd:280
+msgid "Time {velho} agora se chama {novo}."
+msgstr "{velho} 队已改名为 {novo}。"
+
+#: scripts/core/tournament.gd:309
+msgid "Essa partida já foi jogada."
+msgstr "这场比赛已经打完。"
+
+#: scripts/core/tournament.gd:313
+msgid "A volta só abre depois da ida: {partida}."
+msgstr "首回合结束后才能进行次回合：{partida}。"
+
+#: scripts/core/tournament.gd:344
+msgid "{titulo}: {n} times"
+msgstr "{titulo}：{n} 支球队"
+
+#: scripts/core/tournament.gd:349
+msgid "mata-mata, ida e volta"
+msgstr "淘汰赛，两回合"
+
+#: scripts/core/tournament.gd:349
+msgid "mata-mata, jogo único"
+msgstr "淘汰赛，单场决胜"
+
+#: scripts/core/tournament.gd:352
+msgid "fase de grupos, {n} grupos"
+msgstr "小组赛，{n} 个小组"
+
+#: scripts/core/tournament.gd:353
+msgid "todos contra todos em ida e volta"
+msgstr "双循环对阵"
+
+#: scripts/core/tournament.gd:353
+msgid "todos contra todos em um turno"
+msgstr "单循环对阵"
+
+#: scripts/core/tournament.gd:356
+msgid "passam {n} de cada"
+msgstr "每组出线 {n} 支"
+
+#: scripts/core/tournament.gd:356
+msgid "passam {n}"
+msgstr "出线 {n} 支"
+
+#: scripts/core/tournament.gd:359
+msgid "fases: {fases}"
+msgstr "阶段：{fases}"
+
+#: scripts/core/tournament.gd:360
+msgid "partidas de {n} contra {n}, tempos de {minutos} minutos"
+msgstr "{n} 对 {n}，每半场 {minutos} 分钟"
+
+#: scripts/core/tournament.gd:365
+msgid "{feitas} de {total} partidas já jogadas"
+msgstr "已赛 {feitas} / {total} 场"
+
+#: scripts/core/tournament.gd:405
+msgid "Essa partida já tem resultado. Anule ou corrija antes."
+msgstr "这场比赛已有结果。请先取消或修改。"
+
+#: scripts/core/tournament.gd:415
+msgid "Empate num jogo que precisa de vencedor, sem pênaltis. Registre o placar e os pênaltis à mão."
+msgstr "本场必须分出胜负，但没有点球记录，比分是平局。请手动填写比分和点球。"
+
+#: scripts/core/tournament.gd:454
+msgid "O placar não pode ser negativo."
+msgstr "比分不能为负数。"
+
+#: scripts/core/tournament.gd:463
+msgid "Os pênaltis não podem terminar empatados."
+msgstr "点球大战不能以平局结束。"
+
+#: scripts/core/tournament.gd:465
+msgid "Esse jogo precisa de vencedor: informe os pênaltis."
+msgstr "本场必须分出胜负：请填写点球比分。"
+
+#: scripts/core/tournament.gd:465
+msgid "Empate no placar somado: informe os pênaltis."
+msgstr "两回合总比分打平：请填写点球比分。"
+
+#: scripts/core/tournament.gd:467
+msgid "Sem empate no placar somado, não há pênaltis."
+msgstr "总比分未打平，不需要点球。"
+
+#: scripts/core/tournament.gd:467
+msgid "Sem empate no placar, não há pênaltis."
+msgstr "比分未打平，不需要点球。"
+
+#: scripts/core/tournament.gd:485
+msgid "Resultado à mão: {partida}."
+msgstr "手动录入结果：{partida}。"
+
+#: scripts/core/tournament.gd:503
+msgid "Vitória por ausência: {partida}."
+msgstr "因对手缺席判胜：{partida}。"
+
+#: scripts/core/tournament.gd:541
+msgid "Anulada junto com a ida: {partida}."
+msgstr "随首回合一并取消：{partida}。"
+
+#: scripts/core/tournament.gd:543
+msgid "Anulada: {partida}."
+msgstr "已取消：{partida}。"
+
+#: scripts/core/tournament.gd:563
+msgid "Volta refeita, o placar somado mudou: {partida}."
+msgstr "次回合重赛，总比分已变化：{partida}。"
+
+#: scripts/core/tournament.gd:566
+msgid "Pênaltis da volta tirados, o placar somado mudou: {partida}."
+msgstr "次回合点球被撤销，总比分已变化：{partida}。"
+
+#: scripts/core/tournament.gd:746 scripts/screens/cup_menus.gd:307
+msgid "campeão"
+msgstr "冠军"
+
+#: scripts/core/tournament.gd:748
+msgid "vice-campeão"
+msgstr "亚军"
+
+#: scripts/core/tournament.gd:749
+msgid "Campeão"
+msgstr "冠军"
+
+#: scripts/core/tournament.gd:766
+msgid "Chuteira de ouro"
+msgstr "金靴奖"
+
+#: scripts/core/tournament.gd:775
+msgid "Maior assistente"
+msgstr "助攻王"
+
+#: scripts/core/tournament.gd:777
+msgid "Maior driblador"
+msgstr "过人王"
+
+#: scripts/core/tournament.gd:777
+msgid "Mais passes"
+msgstr "传球最多"
+
+#: scripts/core/tournament.gd:785 scripts/match/match_summary.gd:172
+msgid "{n} drible"
+msgstr "{n} 次过人"
+
+#: scripts/core/tournament.gd:785
+msgid "{n} passe"
+msgstr "{n} 次传球"
+
+#: scripts/core/tournament.gd:795
+msgid "Melhor jogador"
+msgstr "最佳球员"
+
+#: scripts/core/tournament.gd:796
+msgid "nota média {nota} em {jogos}"
+msgstr "{jogos} 场平均评分 {nota}"
+
+#: scripts/core/tournament.gd:807
+msgid "Luva de ouro"
+msgstr "金手套奖"
+
+#: scripts/core/tournament.gd:808
+msgid "{media} gols sofridos por jogo, {defesas}"
+msgstr "场均失球 {media}，{defesas}"
+
+#: scripts/core/tournament.gd:822
+msgid "Melhor time"
+msgstr "最佳球队"
+
+#: scripts/core/tournament.gd:823
+msgid "{pontos} em {jogos}, saldo {saldo}"
+msgstr "{jogos} 场 {pontos} 分，净胜球 {saldo}"
+
+#: scripts/core/tournament.gd:829
+msgid "Melhor ataque"
+msgstr "最佳进攻"
+
+#: scripts/core/tournament.gd:830
+msgid "{gols} em {jogos}"
+msgstr "{jogos} 场打进 {gols}"
+
+#: scripts/core/tournament.gd:836
+msgid "Melhor defesa"
+msgstr "最佳防守"
+
+#: scripts/core/tournament.gd:837
+msgid "{gols} sofridos em {jogos}"
+msgstr "{jogos} 场失 {gols} 球"
+
+#: scripts/core/tournament.gd:844
+msgid "{lugar}º, {quem}, {como}"
+msgstr "第 {lugar} 名，{quem}，{como}"
+
+#: scripts/core/tournament.gd:848
+msgid "Campeão: {time}."
+msgstr "冠军：{time}。"
+
+#: scripts/core/tournament.gd:850
+msgid "Vice-campeão: {time}."
+msgstr "亚军：{time}。"
+
+#: scripts/core/tournament_markdown.gd:26 scripts/net/lobby_server.gd:602
+msgid "nenhum"
+msgstr "无"
+
+#: scripts/core/tournament_markdown.gd:31 scripts/screens/tournament_menus.gd:262 scripts/screens/tournament_menus.gd:311
+msgid "{g} grupos"
+msgstr "{g} 个小组"
+
+#: scripts/core/tournament_markdown.gd:32 scripts/screens/tournament_menus.gd:263
+msgid " em turno e returno"
+msgstr "，双循环"
+
+#: scripts/core/tournament_markdown.gd:32 scripts/screens/tournament_menus.gd:263
+msgid ", passa {n}"
+msgstr "，出线 {n} 支"
+
+#: scripts/core/tournament_markdown.gd:34
+msgid "mata-mata com ida e volta"
+msgstr "两回合淘汰赛"
+
+#: scripts/core/tournament_markdown.gd:41
+msgid "Terminado"
+msgstr "已结束"
+
+#: scripts/core/tournament_markdown.gd:41
+msgid "Em andamento: {n} partida por jogar"
+msgstr "进行中：还有 {n} 场未赛"
+
+#: scripts/core/tournament_markdown.gd:43
+msgid ", e fases ainda por montar"
+msgstr "，另有阶段尚未排定"
+
+#: scripts/core/tournament_markdown.gd:44
+msgid "- **Formato:** {stage_defs}\\n- **Times:** {roster}, {team_size} por time, {trim_suffix} minutos por tempo\\n- **Situação:** {status}\\n"
+msgstr "- **赛制：** {stage_defs}\\n- **球队：** {roster}，每队 {team_size} 人，每半场 {trim_suffix} 分钟\\n- **状态：** {status}\\n"
+
+#: scripts/core/tournament_markdown.gd:47
+msgid "- **Campeão:** {pod}{pod2}\\n"
+msgstr "- **冠军：** {pod}{pod2}\\n"
+
+#: scripts/core/tournament_markdown.gd:47
+msgid " (vice: {time})"
+msgstr "（亚军：{time}）"
+
+#: scripts/core/tournament_markdown.gd:54 scripts/screens/cup_menus.gd:347 scripts/screens/tournament_menus.gd:376
+msgid "Grupo {grupo}"
+msgstr "{grupo} 组"
+
+#: scripts/core/tournament_markdown.gd:54 scripts/screens/cup_menus.gd:347 scripts/screens/tournament_menus.gd:376
+msgid "Classificação"
+msgstr "积分榜"
+
+#: scripts/core/tournament_markdown.gd:57
+msgid "_Ainda sem partidas._\\n\\n"
+msgstr "_还没有比赛。_\\n\\n"
+
+#: scripts/core/tournament_markdown.gd:66
+msgid "Pos"
+msgstr "名次"
+
+#: scripts/core/tournament_markdown.gd:66 scripts/net/lobby_room.gd:351
+msgid "Time"
+msgstr "球队"
+
+#: scripts/core/tournament_markdown.gd:66
+msgid "Pts"
+msgstr "积分"
+
+#: scripts/core/tournament_markdown.gd:66
+msgid "J"
+msgstr "场次"
+
+#: scripts/core/tournament_markdown.gd:66
+msgid "V"
+msgstr "胜"
+
+#: scripts/core/tournament_markdown.gd:66
+msgid "E"
+msgstr "平"
+
+#: scripts/core/tournament_markdown.gd:66
+msgid "D"
+msgstr "负"
+
+#: scripts/core/tournament_markdown.gd:66
+msgid "GP"
+msgstr "进球"
+
+#: scripts/core/tournament_markdown.gd:66
+msgid "GC"
+msgstr "失球"
+
+#: scripts/core/tournament_markdown.gd:66
+msgid "SG"
+msgstr "净胜"
+
+#: scripts/core/tournament_markdown.gd:68
+msgid "\\n✔ = classificado ({passam} por grupo)\\n"
+msgstr "\\n✔ = 出线（每组 {passam} 支）\\n"
+
+#: scripts/core/tournament_markdown.gd:78
+msgid "### {name}\\n\\n_Espera a fase anterior: os times ainda não estão definidos._\\n\\n"
+msgstr "### {name}\\n\\n_等待上一阶段结束：球队尚未确定。_\\n\\n"
+
+#: scripts/core/tournament_markdown.gd:92
+msgid "{i} (falta jogar)"
+msgstr "{i}（尚未开赛）"
+
+#: scripts/core/tournament_markdown.gd:105 scripts/core/tournament_markdown.gd:105
+msgid ", pênaltis {pens} a {pens2}"
+msgstr "，点球 {pens} 比 {pens2}"
+
+#: scripts/core/tournament_markdown.gd:108
+msgid "a definir"
+msgstr "待定"
+
+#: scripts/core/tournament_markdown.gd:109
+msgid "Confronto"
+msgstr "对阵"
+
+#: scripts/core/tournament_markdown.gd:109 scripts/core/tournament_markdown.gd:163
+msgid "Jogos"
+msgstr "比赛"
+
+#: scripts/core/tournament_markdown.gd:109
+msgid "Placar somado"
+msgstr "总比分"
+
+#: scripts/core/tournament_markdown.gd:109
+msgid "Avançou"
+msgstr "晋级"
+
+#: scripts/core/tournament_markdown.gd:115
+msgid "## Partidas jogadas\\n\\n"
+msgstr "## 已赛\\n\\n"
+
+#: scripts/core/tournament_markdown.gd:117
+msgid "_Nenhuma ainda._\\n\\n"
+msgstr "_还没有。_\\n\\n"
+
+#: scripts/core/tournament_markdown.gd:122
+msgid "à mão"
+msgstr "手动"
+
+#: scripts/core/tournament_markdown.gd:123 scripts/core/tournament_markdown.gd:131
+msgid "Fase"
+msgstr "阶段"
+
+#: scripts/core/tournament_markdown.gd:123
+msgid "Resultado"
+msgstr "比分"
+
+#: scripts/core/tournament_markdown.gd:123
+msgid "Obs."
+msgstr "备注"
+
+#: scripts/core/tournament_markdown.gd:124
+msgid "## Partidas que faltam\\n\\n"
+msgstr "## 未赛\\n\\n"
+
+#: scripts/core/tournament_markdown.gd:126
+msgid "_Nenhuma._"
+msgstr "_没有。_"
+
+#: scripts/core/tournament_markdown.gd:126
+msgid " Há fases ainda por montar."
+msgstr " 还有阶段尚未排定。"
+
+#: scripts/core/tournament_markdown.gd:130 scripts/net/lobby_room.gd:262 scripts/net/lobby_room.gd:263
+msgid "sim"
+msgstr "是"
+
+#: scripts/core/tournament_markdown.gd:130
+msgid "depois da ida"
+msgstr "首回合之后"
+
+#: scripts/core/tournament_markdown.gd:131
+msgid "Jogo"
+msgstr "比赛"
+
+#: scripts/core/tournament_markdown.gd:131
+msgid "Pode jogar agora"
+msgstr "现在可赛"
+
+#: scripts/core/tournament_markdown.gd:133
+msgid "\\nHá fases ainda por montar.\\n"
+msgstr "\\n还有阶段尚未排定。\\n"
+
+#: scripts/core/tournament_markdown.gd:136
+msgid "## Prêmios\\n\\n"
+msgstr "## 奖项\\n\\n"
+
+#: scripts/core/tournament_markdown.gd:139
+msgid "_Aparecem depois das primeiras partidas._\\n\\n"
+msgstr "_首轮比赛后显示。_\\n\\n"
+
+#: scripts/core/tournament_markdown.gd:148 scripts/ui/sound_glossary.gd:33
+msgid "Jogadores"
+msgstr "球员"
+
+#: scripts/core/tournament_markdown.gd:150
+msgid "_Sem números de jogadores ainda._\\n"
+msgstr "_还没有球员数据。_\\n"
+
+#: scripts/core/tournament_markdown.gd:163
+msgid "Jogador"
+msgstr "球员"
+
+#: scripts/core/tournament_markdown.gd:163
+msgid "Gols"
+msgstr "进球"
+
+#: scripts/core/tournament_markdown.gd:163
+msgid "Assist."
+msgstr "助攻"
+
+#: scripts/core/tournament_markdown.gd:163 scripts/match/match_stats.gd:420
+msgid "Passes certos"
+msgstr "传球成功"
+
+#: scripts/core/tournament_markdown.gd:163
+msgid "Dribles"
+msgstr "过人"
+
+#: scripts/core/tournament_markdown.gd:163 scripts/match/match_stats.gd:421
+msgid "Desarmes"
+msgstr "抢断"
+
+#: scripts/core/tournament_markdown.gd:163
+msgid "Defesas"
+msgstr "扑救"
+
+#: scripts/core/tournament_markdown.gd:163
+msgid "Nota média"
+msgstr "平均评分"
 
 #: scripts/main.gd:60
 msgid "{n} por cento."
@@ -2999,6 +3667,834 @@ msgstr "冠军：{titles}。"
 #: scripts/screens/career_menus.gd:1113
 msgid "Começar uma carreira nova"
 msgstr "开始新生涯"
+
+#: scripts/screens/cup_menus.gd:38
+msgid "Cima e baixo leem, esquerda e direita trocam de tabela, Enter dá detalhes."
+msgstr "上下键朗读，左右键切换表格，回车查看详情。"
+
+#: scripts/screens/cup_menus.gd:48
+msgid "Continuar: {situacao}"
+msgstr "继续：{situacao}"
+
+#: scripts/screens/cup_menus.gd:49
+msgid "Novo campeonato|o atual é apagado quando o novo começar"
+msgstr "新赛事|新赛事开始后，当前赛事会被删除"
+
+#: scripts/screens/cup_menus.gd:63 scripts/screens/cup_menus.gd:185
+msgid "Novo campeonato"
+msgstr "新赛事"
+
+#: scripts/screens/cup_menus.gd:64
+msgid "Formato"
+msgstr "赛制"
+
+#: scripts/screens/cup_menus.gd:67
+msgid "Opções do formato: {opcoes}"
+msgstr "赛制选项：{opcoes}"
+
+#: scripts/screens/cup_menus.gd:75
+msgid "Dificuldade|o nível dos adversários e dos bots"
+msgstr "难度|对手和电脑球员的水平"
+
+#: scripts/screens/cup_menus.gd:87
+msgid "Começar: {formato}, com {time}"
+msgstr "开始：{formato}，使用 {time}"
+
+#: scripts/screens/cup_menus.gd:100
+msgid "turno e returno"
+msgstr "双循环"
+
+#: scripts/screens/cup_menus.gd:100
+msgid "turno único"
+msgstr "单循环"
+
+#: scripts/screens/cup_menus.gd:102
+msgid "{n} times, ida e volta"
+msgstr "{n} 支球队，两回合"
+
+#: scripts/screens/cup_menus.gd:102
+msgid "{n} times, jogo único"
+msgstr "{n} 支球队，单场"
+
+#: scripts/screens/cup_menus.gd:103
+msgid "nenhuma neste formato"
+msgstr "此赛制下没有"
+
+#: scripts/screens/cup_menus.gd:110 scripts/screens/tournament_menus.gd:315
+msgid "Turnos"
+msgstr "循环"
+
+#: scripts/screens/cup_menus.gd:110
+msgid "Turno único: 7 rodadas"
+msgstr "单循环：7 轮"
+
+#: scripts/screens/cup_menus.gd:110
+msgid "Turno e returno: 14 rodadas"
+msgstr "双循环：14 轮"
+
+#: scripts/screens/cup_menus.gd:113
+msgid "8 times: quartas, semifinal e final"
+msgstr "8 队：四分之一决赛、半决赛、决赛"
+
+#: scripts/screens/cup_menus.gd:113
+msgid "16 times: começa nas oitavas"
+msgstr "16 队：从八分之一决赛开始"
+
+#: scripts/screens/cup_menus.gd:115
+msgid "Ida e volta|dois jogos em cada fase, menos na final"
+msgstr "两回合|每阶段两场，决赛除外"
+
+#: scripts/screens/cup_menus.gd:118
+msgid "Este formato não tem opções"
+msgstr "此赛制没有选项"
+
+#: scripts/screens/cup_menus.gd:118
+msgid "Este formato não tem opções."
+msgstr "此赛制没有选项。"
+
+#: scripts/screens/cup_menus.gd:120
+msgid "Opções do formato {formato}"
+msgstr "{formato} 赛制选项"
+
+#: scripts/screens/cup_menus.gd:143
+msgid "{formato} sorteado! {n} times."
+msgstr "已抽出 {formato}！{n} 支球队。"
+
+#: scripts/screens/cup_menus.gd:180
+msgid "{competicao}: artilheiros"
+msgstr "{competicao}：射手榜"
+
+#: scripts/screens/cup_menus.gd:188
+msgid "Jogar: {rodada}, contra {time}"
+msgstr "开始：{rodada}，对阵 {time}"
+
+#: scripts/screens/cup_menus.gd:191
+msgid "Ver a próxima rodada: {rodada}"
+msgstr "查看下一轮：{rodada}"
+
+#: scripts/screens/cup_menus.gd:195
+msgid "Próxima partida."
+msgstr "下一场比赛。"
+
+#: scripts/screens/cup_menus.gd:202
+msgid "{rodada}: resultados prontos."
+msgstr "{rodada}：结果已出。"
+
+#: scripts/screens/cup_menus.gd:220
+msgid "Empate com {time}, {a} a {b}."
+msgstr "与 {time} 战平，{a} 比 {b}。"
+
+#: scripts/screens/cup_menus.gd:222
+msgid "Você venceu {time}, {a} a {b}."
+msgstr "你以 {a} 比 {b} 战胜 {time}。"
+
+#: scripts/screens/cup_menus.gd:224
+msgid "Você perdeu para {time}, {a} a {b}."
+msgstr "你以 {a} 比 {b} 负于 {time}。"
+
+#: scripts/screens/cup_menus.gd:228
+msgid "Venceu nos pênaltis, {a} a {b}."
+msgstr "点球 {a} 比 {b} 获胜。"
+
+#: scripts/screens/cup_menus.gd:228
+msgid "Perdeu nos pênaltis, {a} a {b}."
+msgstr "点球 {a} 比 {b} 落败。"
+
+#: scripts/screens/cup_menus.gd:233
+msgid "Empate no placar somado: nos pênaltis sorteados, seu time passou, {a} a {b}."
+msgstr "总比分打平：抽签点球中你的球队晋级，{a} 比 {b}。"
+
+#: scripts/screens/cup_menus.gd:234
+msgid "Empate no placar somado: nos pênaltis sorteados, seu time caiu, {a} a {b}."
+msgstr "总比分打平：抽签点球中你的球队出局，{a} 比 {b}。"
+
+#: scripts/screens/cup_menus.gd:238
+msgid "Seu time foi eliminado: {competicao}."
+msgstr "你的球队已被淘汰：{competicao}。"
+
+#: scripts/screens/cup_menus.gd:238
+msgid "Seu time foi eliminado."
+msgstr "你的球队已被淘汰。"
+
+#: scripts/screens/cup_menus.gd:251
+msgid "{competicao}: seu time é campeão!"
+msgstr "{competicao}：你的球队夺冠了！"
+
+#: scripts/screens/cup_menus.gd:251
+msgid "Seu time é campeão!"
+msgstr "你的球队夺冠了！"
+
+#: scripts/screens/cup_menus.gd:253
+msgid "{competicao}: {time} é campeão."
+msgstr "{competicao}：{time} 夺冠。"
+
+#: scripts/screens/cup_menus.gd:253
+msgid "{time} é campeão."
+msgstr "{time} 夺冠。"
+
+#: scripts/screens/cup_menus.gd:267
+msgid "{formato} com {time}, encerrado"
+msgstr "{formato} 使用 {time}，已结束"
+
+#: scripts/screens/cup_menus.gd:269
+msgid "{formato} com {time}, {rodada}"
+msgstr "{formato} 使用 {time}，{rodada}"
+
+#: scripts/screens/cup_menus.gd:277
+msgid "Seu time, {time}"
+msgstr "你的球队，{time}"
+
+#: scripts/screens/cup_menus.gd:279
+msgid "{competicao}, campeão: {time}!"
+msgstr "{competicao}，冠军：{time}！"
+
+#: scripts/screens/cup_menus.gd:279
+msgid "Campeão: {time}!"
+msgstr "冠军：{time}！"
+
+#: scripts/screens/cup_menus.gd:287
+msgid "Adversário: {time}"
+msgstr "对手：{time}"
+
+#: scripts/screens/cup_menus.gd:289
+msgid "Seu time não joga nesta rodada. Próxima: {rodada}."
+msgstr "你的球队本轮轮空。下一轮：{rodada}。"
+
+#: scripts/screens/cup_menus.gd:320
+msgid "no grupo {grupo}"
+msgstr "在 {grupo} 组"
+
+#: scripts/screens/cup_menus.gd:320
+msgid "na tabela"
+msgstr "在积分榜"
+
+#: scripts/screens/cup_menus.gd:321
+msgid "{lugar}º {onde}, {pontos} em {jogos}"
+msgstr "第 {lugar} 名 {onde}，{jogos} 场 {pontos} 分"
+
+#: scripts/screens/cup_menus.gd:324
+msgid "eliminado"
+msgstr "已淘汰"
+
+#: scripts/screens/cup_menus.gd:328
+msgid "eliminado: {fase}"
+msgstr "已淘汰：{fase}"
+
+#: scripts/screens/cup_menus.gd:329
+msgid "fora"
+msgstr "出局"
+
+#: scripts/screens/cup_menus.gd:354
+msgid "{competicao}, mata-mata"
+msgstr "{competicao}，淘汰赛"
+
+#: scripts/screens/cup_menus.gd:365 scripts/screens/cup_menus.gd:465
+msgid "{time}, seu time"
+msgstr "{time}，你的球队"
+
+#: scripts/screens/cup_menus.gd:366
+msgid "{lugar}º, {time}, {pontos}, saldo {saldo}"
+msgstr "第 {lugar} 名，{time}，{pontos} 分，净胜球 {saldo}"
+
+#: scripts/screens/cup_menus.gd:367 scripts/screens/tournament_menus.gd:442
+msgid "{time}: {jogos}, {vitorias}, {empates}, {derrotas}, {marcados} marcados e {sofridos} sofridos."
+msgstr "{time}：{jogos} 场，{vitorias} 胜 {empates} 平 {derrotas} 负，进 {marcados} 失 {sofridos}。"
+
+#: scripts/screens/cup_menus.gd:408
+msgid "{ida}; volta: {volta}"
+msgstr "{ida}；次回合：{volta}"
+
+#: scripts/screens/cup_menus.gd:410 scripts/screens/tournament_menus.gd:488
+msgid "Passou {time}"
+msgstr "晋级：{time}"
+
+#: scripts/screens/cup_menus.gd:418
+msgid "os dois primeiros de cada grupo, cruzados"
+msgstr "每组前两名交叉对阵"
+
+#: scripts/screens/cup_menus.gd:420
+msgid "os campeões continentais e os convidados de outros continentes"
+msgstr "各洲冠军和来自其他洲的受邀球队"
+
+#: scripts/screens/cup_menus.gd:421
+msgid "os vencedores da fase anterior: {fase}"
+msgstr "上一阶段的胜者：{fase}"
+
+#: scripts/screens/cup_menus.gd:431
+msgid "Resultados da rodada"
+msgstr "本轮结果"
+
+#: scripts/screens/cup_menus.gd:432
+msgid "Resultados: {rodada}"
+msgstr "结果：{rodada}"
+
+#: scripts/screens/cup_menus.gd:449
+msgid "Ninguém marcou ainda."
+msgstr "还没有人进球。"
+
+#: scripts/screens/cup_menus.gd:453
+msgid "{lugar}º, {nome}, {gols}, {time}"
+msgstr "第 {lugar} 名，{nome}，{gols}，{time}"
+
+#: scripts/screens/cup_menus.gd:470
+msgid "a sua ficha"
+msgstr "你的资料"
+
+#: scripts/screens/cup_menus.gd:472
+msgid "{time}, {apelido}. {nivel}. Estilo {estilo}. Elenco: {elenco}. Goleiro: {goleiro}."
+msgstr "{time}，{apelido}。{nivel}。风格 {estilo}。阵容：{elenco}。门将：{goleiro}。"
+
+#: scripts/screens/tournament_menus.gd:10
+msgid "Cima e baixo leem as linhas, esquerda e direita trocam de página, Enter dá os detalhes."
+msgstr "上下键逐行朗读，左右键翻页，回车查看详情。"
+
+#: scripts/screens/tournament_menus.gd:98
+msgid "{jogadas} de {total} partidas"
+msgstr "{jogadas} / {total} 场"
+
+#: scripts/screens/tournament_menus.gd:99
+msgid "Continuar: {titulo}, {situacao}"
+msgstr "继续：{titulo}，{situacao}"
+
+#: scripts/screens/tournament_menus.gd:100
+msgid "Criar um torneio novo|nome, times, jogadores e formato"
+msgstr "新建赛事|名称、球队、球员和赛制"
+
+#: scripts/screens/tournament_menus.gd:102
+msgid "Torneio online. Os torneios ficam salvos neste computador"
+msgstr "在线赛事。赛事保存在本机"
+
+#: scripts/screens/tournament_menus.gd:108
+msgid "Não consegui abrir esse torneio. O arquivo está estragado ou é de outra versão."
+msgstr "无法打开该赛事。文件已损坏或来自其他版本。"
+
+#: scripts/screens/tournament_menus.gd:123
+msgid "Torneio novo"
+msgstr "新赛事"
+
+#: scripts/screens/tournament_menus.gd:124
+msgid "Nome do torneio"
+msgstr "赛事名称"
+
+#: scripts/screens/tournament_menus.gd:125
+msgid "Times e jogadores: {teams_text}|Cadastre cada time e os nomes de quem joga nele. Na sala, só entra no time quem usa o mesmo nome"
+msgstr "球队和球员：{teams_text}|登记每支球队和上场球员的名字。在房间里，只有使用相同名字的人才能加入该队"
+
+#: scripts/screens/tournament_menus.gd:126
+msgid "Fases: {defs}|O jogo sugere pelo número de times; você pode mudar tudo"
+msgstr "阶段：{defs}|游戏会按球队数量推荐；全部可以改"
+
+#: scripts/screens/tournament_menus.gd:127
+msgid "Partida e desempate: {size} contra {size2}, tempos de {minutes} minutos|Tamanho do time, tempo, ordem do desempate e vitória por ausência"
+msgstr "比赛与决胜：{size} 对 {size2}，每半场 {minutes} 分钟|球队人数、时间、决胜标准顺序和缺席判胜"
+
+#: scripts/screens/tournament_menus.gd:128
+msgid "Sortear grupos e chaves|desmarcado, a ordem em que você cadastrou os times vale para dividir os grupos"
+msgstr "抽签分组和淘汰赛对阵表|不勾选时，按你登记球队的顺序分组"
+
+#: scripts/screens/tournament_menus.gd:130
+msgid "Usar este torneio"
+msgstr "使用此赛事"
+
+#: scripts/screens/tournament_menus.gd:130
+msgid "Criar o torneio"
+msgstr "创建赛事"
+
+#: scripts/screens/tournament_menus.gd:137
+msgid "nenhum time ainda"
+msgstr "还没有球队"
+
+#: scripts/screens/tournament_menus.gd:141 scripts/screens/tournament_menus.gd:183 scripts/screens/tournament_menus.gd:523
+msgid "{n} jogador"
+msgstr "{n} 名球员"
+
+#: scripts/screens/tournament_menus.gd:155
+msgid "A ordem do desempate repete \\\"{k}\\\". Cada critério aparece uma vez."
+msgstr "决胜顺序中重复出现“{k}”。每个标准只能出现一次。"
+
+#: scripts/screens/tournament_menus.gd:168
+msgid "Já existe um torneio salvo com o nome {title}. Escolha outro nome."
+msgstr "已有名为 {title} 的赛事存档。请换一个名称。"
+
+#: scripts/screens/tournament_menus.gd:171
+msgid "Torneio {title} criado com {roster} times."
+msgstr "赛事 {title} 已创建，共 {roster} 支球队。"
+
+#: scripts/screens/tournament_menus.gd:178
+msgid "Nome do time novo"
+msgstr "新球队名称"
+
+#: scripts/screens/tournament_menus.gd:179
+msgid "Adicionar o time"
+msgstr "添加球队"
+
+#: scripts/screens/tournament_menus.gd:185
+msgid "Times do torneio"
+msgstr "赛事球队"
+
+#: scripts/screens/tournament_menus.gd:191
+msgid "Escreva o nome do time."
+msgstr "请输入球队名称。"
+
+#: scripts/screens/tournament_menus.gd:197
+msgid "No máximo {valor} times."
+msgstr "最多 {valor} 支球队。"
+
+#: scripts/screens/tournament_menus.gd:203
+msgid "Time {name} adicionado. São {teams}."
+msgstr "{name} 队已添加。现在共 {teams}。"
+
+#: scripts/screens/tournament_menus.gd:209 scripts/screens/tournament_menus.gd:690
+msgid "Nome do time"
+msgstr "球队名称"
+
+#: scripts/screens/tournament_menus.gd:210 scripts/screens/tournament_menus.gd:701
+msgid "Jogador novo"
+msgstr "新球员"
+
+#: scripts/screens/tournament_menus.gd:211 scripts/screens/tournament_menus.gd:702
+msgid "Adicionar o jogador"
+msgstr "添加球员"
+
+#: scripts/screens/tournament_menus.gd:214
+msgid "{name}|Enter tira o jogador do time"
+msgstr "{name}|回车将该球员移出球队"
+
+#: scripts/screens/tournament_menus.gd:215
+msgid "Tirar o time do torneio"
+msgstr "将球队移出赛事"
+
+#: scripts/screens/tournament_menus.gd:217 scripts/screens/tournament_menus.gd:719
+msgid "Time {time}"
+msgstr "{time} 队"
+
+#: scripts/screens/tournament_menus.gd:223
+msgid "Escreva o nome do jogador."
+msgstr "请输入球员名字。"
+
+#: scripts/screens/tournament_menus.gd:227
+msgid "{name} já está cadastrado no time {name2}."
+msgstr "{name} 已在 {name2} 队中登记。"
+
+#: scripts/screens/tournament_menus.gd:230
+msgid "No máximo {valor} jogadores por time."
+msgstr "每队最多 {valor} 名球员。"
+
+#: scripts/screens/tournament_menus.gd:235
+msgid "{name} entrou no time {name2}. São {players}."
+msgstr "{name} 已加入 {name2} 队。现在共 {players}。"
+
+#: scripts/screens/tournament_menus.gd:241 scripts/screens/tournament_menus.gd:744
+msgid "{name} saiu do time."
+msgstr "{name} 已离队。"
+
+#: scripts/screens/tournament_menus.gd:250
+msgid "Time {name} tirado."
+msgstr "{name} 队已移出。"
+
+#: scripts/screens/tournament_menus.gd:257
+msgid "nenhuma"
+msgstr "无"
+
+#: scripts/screens/tournament_menus.gd:265
+msgid " com ida e volta"
+msgstr "，两回合"
+
+#: scripts/screens/tournament_menus.gd:266
+msgid ", depois "
+msgstr "，然后是 "
+
+#: scripts/screens/tournament_menus.gd:272
+msgid "Usar a sugestão do jogo|ela muda quando o número de times muda"
+msgstr "使用游戏推荐|球队数量变化时，推荐也会变"
+
+#: scripts/screens/tournament_menus.gd:276
+msgid "Fases sugeridas: {defs}."
+msgstr "推荐阶段：{defs}。"
+
+#: scripts/screens/tournament_menus.gd:279 scripts/screens/tournament_menus.gd:335
+msgid "Fase {n}: {fase}"
+msgstr "第 {n} 阶段：{fase}"
+
+#: scripts/screens/tournament_menus.gd:280
+msgid "Adicionar fase de grupos ou pontos corridos|só pode ser a primeira fase"
+msgstr "添加小组赛或循环积分赛|只能作为第一阶段"
+
+#: scripts/screens/tournament_menus.gd:282
+msgid "Já existe uma fase de grupos."
+msgstr "已有小组赛。"
+
+#: scripts/screens/tournament_menus.gd:287
+msgid "Fase de grupos adicionada no começo."
+msgstr "小组赛已加在最前。"
+
+#: scripts/screens/tournament_menus.gd:288
+msgid "Adicionar mata-mata até a final|só pode ser a última fase"
+msgstr "添加打到决赛的淘汰赛|只能作为最后一个阶段"
+
+#: scripts/screens/tournament_menus.gd:290
+msgid "Já existe um mata-mata."
+msgstr "已有淘汰赛。"
+
+#: scripts/screens/tournament_menus.gd:295
+msgid "Mata-mata adicionado no fim."
+msgstr "淘汰赛已加在最后。"
+
+#: scripts/screens/tournament_menus.gd:298
+msgid "Fases do torneio"
+msgstr "赛事阶段"
+
+#: scripts/screens/tournament_menus.gd:303
+msgid "as fases servem para {teams} times."
+msgstr "这些阶段可容纳 {teams} 支球队。"
+
+#: scripts/screens/tournament_menus.gd:310
+msgid "Grupos|1 grupo é pontos corridos: todos contra todos"
+msgstr "小组|1 个小组即循环积分赛：所有球队互相对阵"
+
+#: scripts/screens/tournament_menus.gd:311
+msgid "1, pontos corridos"
+msgstr "1 个，循环积分"
+
+#: scripts/screens/tournament_menus.gd:315
+msgid "Turno único, todos se enfrentam uma vez"
+msgstr "单循环，每队交手一次"
+
+#: scripts/screens/tournament_menus.gd:315
+msgid "Turno e returno, ida e volta"
+msgstr "双循环，主客各一场"
+
+#: scripts/screens/tournament_menus.gd:319
+msgid "Quantos passam de cada grupo"
+msgstr "每组出线几支"
+
+#: scripts/screens/tournament_menus.gd:319
+msgid "Só o primeiro"
+msgstr "仅第一名"
+
+#: scripts/screens/tournament_menus.gd:319
+msgid "Os dois primeiros"
+msgstr "前两名"
+
+#: scripts/screens/tournament_menus.gd:319
+msgid "Os três primeiros"
+msgstr "前三名"
+
+#: scripts/screens/tournament_menus.gd:319
+msgid "Os quatro primeiros"
+msgstr "前四名"
+
+#: scripts/screens/tournament_menus.gd:324
+msgid "Ida e volta|dois jogos em cada confronto, menos na final. Empate no placar somado vai aos pênaltis"
+msgstr "两回合|每对阵两场，决赛除外。总比分打平进入点球大战"
+
+#: scripts/screens/tournament_menus.gd:328
+msgid "Tirar esta fase"
+msgstr "移除此阶段"
+
+#: scripts/screens/tournament_menus.gd:333
+msgid "Fase tirada."
+msgstr "阶段已移除。"
+
+#: scripts/screens/tournament_menus.gd:335
+msgid "grupos"
+msgstr "小组"
+
+#: scripts/screens/tournament_menus.gd:346
+msgid "Encerramento da partida|o torneio é sempre por tempo, e não muda; por gols só existe na partida única, no campeonato, na carreira e na sala comum"
+msgstr "比赛结束方式|赛事始终按时间结束，不可更改；按进球数只在单场比赛、锦标赛、生涯和普通房间中可用"
+
+#: scripts/screens/tournament_menus.gd:347
+msgid "Por tempo, fixo no torneio"
+msgstr "按时间，赛事中固定"
+
+#: scripts/screens/tournament_menus.gd:350
+msgid "Gols da vitória por ausência|quando um time não aparece, o outro ganha por este placar a 0"
+msgstr "缺席判胜的比分|一方未到场时，另一方以此比分 0 获胜"
+
+#: scripts/screens/tournament_menus.gd:355
+msgid "Desempate {p}|a ordem dos critérios que separam times com os mesmos pontos"
+msgstr "决胜标准 {p}|积分相同时用于排名的标准顺序"
+
+#: scripts/screens/tournament_menus.gd:359
+msgid "Partida e desempate"
+msgstr "比赛与决胜"
+
+#: scripts/screens/tournament_menus.gd:363
+msgid ". Se ainda empatar, vale o sorteio"
+msgstr "。仍然打平则抽签决定"
+
+#: scripts/screens/tournament_menus.gd:369
+msgid "Próximas partidas"
+msgstr "接下来的比赛"
+
+#: scripts/screens/tournament_menus.gd:383
+msgid "Prêmios"
+msgstr "奖项"
+
+#: scripts/screens/tournament_menus.gd:386
+msgid "Correções"
+msgstr "更正"
+
+#: scripts/screens/tournament_menus.gd:388
+msgid "Abrir a sala do torneio|a sala online onde as partidas são jogadas"
+msgstr "打开赛事房间|进行比赛的在线房间"
+
+#: scripts/screens/tournament_menus.gd:391
+msgid "Times e jogadores|nomes cadastrados"
+msgstr "球队和球员|已登记的名字"
+
+#: scripts/screens/tournament_menus.gd:401
+msgid "Copiar a tabela do torneio|o torneio de agora inteiro em Markdown, para colar no VS Code e ver no Open Preview"
+msgstr "复制赛事表格|将当前赛事完整导出为 Markdown，可粘贴到 VS Code 用 Open Preview 查看"
+
+#: scripts/screens/tournament_menus.gd:406
+msgid "Tabela copiada"
+msgstr "表格已复制"
+
+#: scripts/screens/tournament_menus.gd:412
+msgid "Terminado, campeão {pod}."
+msgstr "已结束，冠军 {pod}。"
+
+#: scripts/screens/tournament_menus.gd:412
+msgid "Terminado."
+msgstr "已结束。"
+
+#: scripts/screens/tournament_menus.gd:415
+msgid "{n} partida para jogar agora, e mais fases a montar."
+msgstr "现在有 {n} 场可赛，另有阶段待排定。"
+
+#: scripts/screens/tournament_menus.gd:416
+msgid "{n} partida para jogar agora."
+msgstr "现在有 {n} 场可赛。"
+
+#: scripts/screens/tournament_menus.gd:423
+msgid "Nenhuma partida pendente. "
+msgstr "没有待赛的比赛。 "
+
+#: scripts/screens/tournament_menus.gd:428
+msgid "Faltam fases que o jogo monta quando estas acabarem."
+msgstr "还有阶段要在这些打完后由游戏排定。"
+
+#: scripts/screens/tournament_menus.gd:439
+msgid "{k}º, {name}, {pontos}, saldo {sg}"
+msgstr "第 {k} 名，{name}，{pontos} 分，净胜球 {sg}"
+
+#: scripts/screens/tournament_menus.gd:441
+msgid "classificado"
+msgstr "出线"
+
+#: scripts/screens/tournament_menus.gd:461
+msgid "Vitória por ausência. "
+msgstr "缺席判胜。 "
+
+#: scripts/screens/tournament_menus.gd:463
+msgid " Placar registrado à mão."
+msgstr " 比分为手动录入。"
+
+#: scripts/screens/tournament_menus.gd:476
+msgid "{name}: espera a fase anterior."
+msgstr "{name}：等待上一阶段。"
+
+#: scripts/screens/tournament_menus.gd:485
+msgid "; volta: "
+msgstr "；次回合： "
+
+#: scripts/screens/tournament_menus.gd:501
+msgid "Nenhuma partida jogada ainda."
+msgstr "还没有比赛。"
+
+#: scripts/screens/tournament_menus.gd:511
+msgid "Os prêmios aparecem depois das primeiras partidas."
+msgstr "首轮比赛后显示奖项。"
+
+#: scripts/screens/tournament_menus.gd:515
+msgid "Melhor jogador: nota média, mínimo de {n} jogo. Os pesos estão em data/torneio_notas.txt."
+msgstr "最佳球员：按平均评分，至少 {n} 场。权重在 data/torneio_notas.txt 中。"
+
+#: scripts/screens/tournament_menus.gd:524
+msgid "ninguém cadastrado"
+msgstr "还没有登记"
+
+#: scripts/screens/tournament_menus.gd:541
+msgid "{n} jogo de volta fechado, que abre depois da ida."
+msgstr "{n} 场次回合待进行，首回合结束后开放。"
+
+#: scripts/screens/tournament_menus.gd:543
+msgid "Não há partida pendente. "
+msgstr "没有待赛的比赛。 "
+
+#: scripts/screens/tournament_menus.gd:545
+msgid "Partida do torneio. {status_text}"
+msgstr "赛事比赛。{status_text}"
+
+#: scripts/screens/tournament_menus.gd:559
+msgid "falta jogar"
+msgstr "尚未开赛"
+
+#: scripts/screens/tournament_menus.gd:562
+msgid "Partidas e correções. Primeiro as que faltam, depois as jogadas"
+msgstr "比赛与更正。先列未赛，再列已赛"
+
+#: scripts/screens/tournament_menus.gd:571
+msgid "Registrar o placar à mão|usado para uma partida jogada fora da sala, ou para corrigir"
+msgstr "手动录入比分|用于在房间外进行的比赛，或用于更正"
+
+#: scripts/screens/tournament_menus.gd:572
+msgid "Vitória por ausência para {home}|{home2} ganha por {wo_goals} a 0"
+msgstr "判 {home} 缺席获胜|{home2} 以 {wo_goals} 比 0 获胜"
+
+#: scripts/screens/tournament_menus.gd:573
+msgid "Vitória por ausência para {away}|{away2} ganha por {wo_goals} a 0"
+msgstr "判 {away} 缺席获胜|{away2} 以 {wo_goals} 比 0 获胜"
+
+#: scripts/screens/tournament_menus.gd:575
+msgid "Anular a partida|ela volta a faltar jogar"
+msgstr "取消比赛|该场重新变为未赛"
+
+#: scripts/screens/tournament_menus.gd:583
+msgid "Nenhuma partida das fases seguintes será refeita."
+msgstr "后续阶段的比赛不会被重赛。"
+
+#: scripts/screens/tournament_menus.gd:584
+msgid "Atenção: {n} partida já jogada das fases seguintes será refeita."
+msgstr "注意：后续阶段已有 {n} 场需要重赛。"
+
+#: scripts/screens/tournament_menus.gd:590
+msgid "Vitória por ausência para {name}. {warn} Confirmar?"
+msgstr "判 {name} 缺席获胜。{warn} 确认吗？"
+
+#: scripts/screens/tournament_menus.gd:591
+msgid "Sim, vitória por ausência para {name}"
+msgstr "确认，判 {name} 缺席获胜"
+
+#: scripts/screens/tournament_menus.gd:596
+msgid "Vitória por ausência registrada: {i}."
+msgstr "缺席判胜已记录：{i}。"
+
+#: scripts/screens/tournament_menus.gd:602
+msgid "Anular: {i}. {i2} Confirmar?"
+msgstr "取消：{i}。{i2} 确认吗？"
+
+#: scripts/screens/tournament_menus.gd:603
+msgid "Sim, anular a partida"
+msgstr "确认，取消该场比赛"
+
+#: scripts/screens/tournament_menus.gd:608
+msgid "Partida anulada. Ela volta a faltar jogar."
+msgstr "比赛已取消，重新变为未赛。"
+
+#: scripts/screens/tournament_menus.gd:623
+msgid "Gols de {home}"
+msgstr "{home} 的进球"
+
+#: scripts/screens/tournament_menus.gd:624
+msgid "Gols de {away}"
+msgstr "{away} 的进球"
+
+#: scripts/screens/tournament_menus.gd:625
+msgid "Pênaltis de {home}|deixe 0 a 0 se não teve disputa"
+msgstr "{home} 的点球|没有点球大战就留 0 比 0"
+
+#: scripts/screens/tournament_menus.gd:626
+msgid "Pênaltis de {away}|deixe 0 a 0 se não teve disputa"
+msgstr "{away} 的点球|没有点球大战就留 0 比 0"
+
+#: scripts/screens/tournament_menus.gd:630
+msgid "Gols de {p}, {t}|para o artilheiro"
+msgstr "{p} 的进球，共 {t}|用于射手榜"
+
+#: scripts/screens/tournament_menus.gd:632
+msgid "Guardar o placar"
+msgstr "保存比分"
+
+#: scripts/screens/tournament_menus.gd:633
+msgid "Voltar sem guardar"
+msgstr "不保存返回"
+
+#: scripts/screens/tournament_menus.gd:634
+msgid "Placar à mão: {home} contra {away}. {played}"
+msgstr "手动比分：{home} 对 {away}。{played}"
+
+#: scripts/screens/tournament_menus.gd:658 scripts/server/server_tournament.gd:300
+msgid "Os gols dos jogadores passam do placar. Confira."
+msgstr "球员进球数超过总比分，请核对。"
+
+#: scripts/screens/tournament_menus.gd:672
+msgid "Placar guardado: {i}."
+msgstr "比分已保存：{i}。"
+
+#: scripts/screens/tournament_menus.gd:684
+msgid "Times e jogadores. Os times não mudam depois de criado o torneio; os nomes sim"
+msgstr "球队和球员。赛事创建后球队不可更改，名字可以"
+
+#: scripts/screens/tournament_menus.gd:691
+msgid "Guardar o nome do time"
+msgstr "保存球队名称"
+
+#: scripts/screens/tournament_menus.gd:698
+msgid "Time agora é {t}."
+msgstr "球队现为 {t}。"
+
+#: scripts/screens/tournament_menus.gd:710
+msgid "{strip_edges} entrou no time."
+msgstr "{strip_edges} 已加入球队。"
+
+#: scripts/screens/tournament_menus.gd:717
+msgid "{name}|trocar o nome ou tirar do time"
+msgstr "{name}|改名或移出球队"
+
+#: scripts/screens/tournament_menus.gd:724
+msgid "Jogador {nome}"
+msgstr "球员 {nome}"
+
+#: scripts/screens/tournament_menus.gd:725
+msgid "Nome|os números já guardados passam para o nome novo"
+msgstr "名字|已保存的数据会归到新名字下"
+
+#: scripts/screens/tournament_menus.gd:726
+msgid "Guardar o nome"
+msgstr "保存名字"
+
+#: scripts/screens/tournament_menus.gd:734
+msgid "Agora é {strip_edges}."
+msgstr "现为 {strip_edges}。"
+
+#: scripts/screens/tournament_menus.gd:737
+msgid "Tirar do time|os números já guardados continuam nas tabelas"
+msgstr "移出球队|已保存的数据仍留在各榜单中"
+
+#: scripts/screens/tournament_menus.gd:759
+msgid "Desempate {n}"
+msgstr "决胜标准 {n}"
+
+#: scripts/screens/tournament_menus.gd:760
+msgid "Gols da vitória por ausência"
+msgstr "缺席判胜的比分"
+
+#: scripts/screens/tournament_menus.gd:766
+msgid "Guardar as regras|a ordem do desempate vale na hora para as tabelas"
+msgstr "保存规则|决胜顺序立即用于榜单"
+
+#: scripts/screens/tournament_menus.gd:766
+msgid "Guardar a ordem do desempate|vale na hora para as tabelas"
+msgstr "保存决胜顺序|立即用于榜单"
+
+#: scripts/screens/tournament_menus.gd:770
+msgid "A ordem repete \\\"{k}\\\". Cada critério aparece uma vez."
+msgstr "顺序中重复出现“{k}”。每个标准只能出现一次。"
+
+#: scripts/screens/tournament_menus.gd:778
+msgid "Desempate guardado."
+msgstr "决胜顺序已保存。"
+
+#: scripts/screens/tournament_menus.gd:784
+msgid "Apagar o torneio {title}. O arquivo some e não volta. Confirmar?"
+msgstr "删除赛事 {title}。文件将消失且无法恢复。确认吗？"
+
+#: scripts/screens/tournament_menus.gd:790 scripts/server/room_manager.gd:660
+msgid "Torneio apagado."
+msgstr "赛事已删除。"
 
 #: scripts/screens/training_scenarios.gd:9
 msgid "Chutar contra o goleiro"
