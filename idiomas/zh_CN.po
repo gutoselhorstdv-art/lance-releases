@@ -8,6 +8,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+#: scripts/core/audio_mix.gd:191 scripts/core/audio_mix.gd:192
+msgid "Volume da música"
+msgstr "音乐音量"
+
+#: scripts/core/audio_mix.gd:205
+msgid "{nome}: {n} por cento"
+msgstr "{nome}：{n}%"
+
 #: scripts/core/career.gd:35 data/nacoes.txt:24
 msgid "Brasil"
 msgstr "巴西"
@@ -1403,6 +1411,98 @@ msgstr "无；稍后再设置"
 #: scripts/core/controls.gd:351
 msgid "nada no controle"
 msgstr "手柄上无"
+
+#: scripts/core/features.gd:16 scripts/ui/help_menu.gd:30
+msgid "F segurado, de qualquer lugar do campo: cruzamento. A mira passa de um lado ao outro da área, como a do chute, e soa onde passa. O clique é grave na esquerda da área, médio no centro e agudo na direita; quando passa pelo lado de um aliado na área, vira um bipe. Solte F para cruzar ali; soltando no bipe, a bola vai na cabeça do aliado. O cruzamento passa por cima de quem está no caminho. De longe, o cruzamento erra mais; o Passe faz errar menos. Vale com a bola rolando e no escanteio, na falta e no lateral. Um toque curto em F continua sendo passe."
+msgstr "按住 F，球场任何位置：传中。准星从禁区一侧扫到另一侧，和射门一样，扫到哪里就响到哪里。点击音在禁区左侧低、中间中、右侧高；扫过禁区内队友时变成一声提示音。在那里松开 F 即传中；在提示音处松开，球会落到队友头上。传中会越过挡在路上的人。距离越远，传中越不准；传球属性可减少误差。球在滚动、角球、任意球和界外球时都可用。短按 F 仍是传球。"
+
+#: scripts/core/features.gd:18 scripts/ui/help_menu.gd:60
+msgid "Bola alta: no cruzamento, um som toca no ponto onde a bola vai chegar na altura da cabeça. Ele desliza subindo com o ponto à frente, descendo com ele atrás e fica reto na mesma linha; um bipe duplo diz que você chegou. Três bipes marcam o tempo, como no gol. Depois do terceiro, antes de a bola chegar, quem ataca aperta J para cabecear para o gol, F para escorar para um aliado ou K para dominar no peito; entre o segundo e o terceiro, sai fraco. Quem defende afasta com qualquer uma das três, e o goleiro sai se a bola cair na pequena área. Ganha quem acertar melhor o tempo; no empate, a ficha decide. A Finalização dá pontaria e força à cabeçada, e a Marcação, ao afastar. A bola cabeceada segue um pouco o caminho do cruzamento: vindo da direita, tende a ir para a esquerda."
+msgstr "高球：传中时，球到达头球高度的位置会响一声。这个点向前移动时声音上升，落在身后时声音下降，同一直线上保持平稳；双声提示表示你到位了。三声提示像射门一样标记时机。第三声之后、球到之前，进攻方按 J 头球攻门，按 F 蹭给队友，按 K 胸部停球；在第二声和第三声之间按，力量偏弱。防守方按这三个键任一解围，球落在小禁区时门将会出击。时机把握更好的一方获胜；打平则由能力值决定。射门属性提升头球准度和力量，防守属性提升解围。头球会稍微沿着传中方向走：从右路来的球，容易往左去。"
+
+#: scripts/core/features.gd:20 scripts/ui/help_menu.gd:61
+msgid "Treino de bola parada: em Aprender, Prática, há cobrar falta, cobrar, cabecear e defender escanteio e, no gol, defender falta. Cada lance recomeça sozinho, e eu digo o resultado e os acertos, como: Gol! 2 de 5."
+msgstr "定位球训练：在“学习”“练习”中，可以练罚任意球、主罚、头球和防守角球，以及在球门处防守任意球。每个回合会自动重来，我会播报结果和成功次数，例如：进球！5 次中 2 次。"
+
+#: scripts/core/features.gd:21
+msgid "Treino de bola parada: em Aprender, Prática, há cobrar falta, cobrar e defender escanteio e, no gol, defender falta. Cada lance recomeça sozinho, e eu digo o resultado e os acertos, como: Gol! 2 de 5."
+msgstr "定位球训练：在“学习”“练习”中，可以练罚任意球、主罚和防守角球，以及在球门处防守任意球。每个回合会自动重来，我会播报结果和成功次数，例如：进球！5 次中 2 次。"
+
+#: scripts/core/features.gd:22 scripts/screens/training_scenarios.gd:53
+msgid "Você cobra escanteio, cada vez de um lado, com três aliados na área. Segure F: a mira passa de um lado ao outro da área, como a do chute. O clique é grave na esquerda, médio no centro e agudo na direita, e vira um bipe quando passa por um aliado. Solte F para cruzar ali; no bipe, a bola vai na cabeça dele. Um toque em F passa curto. Eu digo o resultado e os acertos."
+msgstr "你主罚角球，每次换一侧，禁区内有三名队友。按住 F：准星从禁区一侧扫到另一侧，和射门一样。点击音左侧低、中间中、右侧高，扫过队友时变成提示音。在那里松开 F 即传中；在提示音处松开，球会到队友头上。轻点 F 是短传。我会播报结果和成功次数。"
+
+#: scripts/core/features.gd:23
+msgid "Você cobra escanteio, de um lado diferente a cada vez, com três aliados na área. U e I escolhem o aliado, F passa para ele, J chuta direto. Eu digo o resultado e os acertos."
+msgstr "你主罚角球，每次换一侧，禁区内有三名队友。U 和 I 选择队友，F 传给他，J 直接射门。我会播报结果和成功次数。"
+
+#: scripts/core/features.gd:24 scripts/screens/training_scenarios.gd:57
+msgid "O adversário cobra escanteio, e você defende sozinho na área; seus aliados esperam fora dela. Se ele cruzar, um som toca onde a bola chega: subindo, o ponto está à frente; descendo, atrás; um bipe duplo diz que você chegou. Lá, depois do terceiro bipe, aperte J, F ou K para afastar de cabeça. Perto de quem tem a bola, J começa o duelo, K dá o bote e K segurado é carrinho. Eu digo o resultado e as suas defesas."
+msgstr "对手主罚角球，你独自在禁区内防守，队友在禁区外等待。对方传中时，球到达的位置会响：上升表示点在前方，下降表示在身后，双声提示表示你到位了。到位后，在第三声提示之后按 J、F 或 K 头球解围。靠近持球者时，J 开始对抗，K 出脚抢断，按住 K 是铲球。我会播报结果和你的解围次数。"
+
+#: scripts/core/features.gd:25
+msgid "O adversário cobra escanteio e você defende com três aliados. Perto da bola, J inicia o duelo, K dá o bote e K segurado é carrinho. Eu digo o resultado e as suas defesas."
+msgstr "对手主罚角球，你和三名队友一起防守。靠近球时，J 开始对抗，K 出脚抢断，按住 K 是铲球。我会播报结果和你的解围次数。"
+
+#: scripts/core/features.gd:27
+msgid "Passar ou pedir a bola"
+msgstr "传球或要球"
+
+#: scripts/core/features.gd:28 scripts/screens/tutorial.gd:99 scripts/ui/sound_glossary.gd:53
+msgid "Mira do cruzamento, com F segurado: o clique é grave na esquerda da área, médio no centro e agudo na direita"
+msgstr "传中准星，按住 F：点击音禁区左侧低、中间中、右侧高"
+
+#: scripts/core/features.gd:30 scripts/screens/tutorial.gd:100 scripts/ui/sound_glossary.gd:54
+msgid "Mira do cruzamento em cima de um aliado"
+msgstr "传中准星落在队友身上"
+
+#: scripts/core/features.gd:32 scripts/screens/tutorial.gd:97 scripts/ui/sound_glossary.gd:55
+msgid "Farol da bola alta, no ponto onde ela chega: sobe com o ponto à frente, desce com ele atrás, fica reto na mesma linha e dá um bipe duplo quando você chegou. Aqui: à frente, atrás, na linha, chegou"
+msgstr "高球指示音，在球到达的位置：点在前方时上升，在身后时下降，同一直线保持平稳，到位时双声提示。此处：前方、身后、同线、到位"
+
+#: scripts/core/features.gd:34 scripts/ui/sound_glossary.gd:56
+msgid "Bola alta chegando: três bipes no ponto onde ela chega. Depois do terceiro, J cabeceia, F escora, K domina"
+msgstr "高球到来：在球到达的位置三声提示。第三声后，J 头球，F 蹭传，K 停球"
+
+#: scripts/core/features.gd:36 scripts/ui/help_menu.gd:190
+msgid "X segurado, de qualquer lugar do campo: cruzamento. Solte X para cruzar onde a mira está soando."
+msgstr "按住 X，球场任何位置：传中。在准星响起的位置松开 X 即传中。"
+
+#: scripts/core/features.gd:40 scripts/ui/help_menu.gd:35 scripts/ui/help_menu.gd:194
+msgid "Maestria: com 3 pontos numa habilidade, você ganha algo só dela. Passe: a mira do cruzamento bipa no aliado, e soltando no bipe a bola vai na cabeça dele. Finalização: o quarto bipe da carga e o chute alto. Drible: drible perfeito deixa o marcador parado mais tempo e você sai numa arrancada. Marcação: marcando quem tem a bola, você ouve baixinho para onde ele vai chutar ou passar. Pique: começando a correr com o fôlego cheio, o primeiro segundo é mais rápido e não gasta fôlego."
+msgstr "精通：某项技能达到 3 点后，会获得专属能力。传球：传中准星扫到队友时会响提示音，在提示音处松开，球会落到他头上。射门：蓄力第四声和高球射门。过人：完美过人让防守者停留更久，你能加速甩开。防守：盯防持球者时，能低声听到他要射门还是传球的方向。冲刺：满体力起跑时，第一秒更快且不耗体力。"
+
+#: scripts/core/features.gd:42 scripts/ui/help_menu.gd:58
+msgid "Falta perigosa, até uns 26 metros: o outro time faz barreira a 9 metros. A mira soa abafada com a barreira ou o goleiro na frente. Procure o canto limpo, ou, com 3 de Finalização, segure J até o bipe agudo para chutar por cima."
+msgstr "危险任意球，约 26 米以内：对方在 9 米处排人墙。人墙或门将挡在前面时，准星声音发闷。找空当，或在射门 3 点时按住 J 到高音提示，吊过人墙射门。"
+
+#: scripts/core/features.gd:43
+msgid "Falta perigosa, até uns 26 metros: o outro time faz barreira a 9 metros. A mira soa abafada com a barreira ou o goleiro na frente. Procure o canto limpo, ou segure J até o bipe agudo para chutar por cima."
+msgstr "危险任意球，约 26 米以内：对方在 9 米处排人墙。人墙或门将挡在前面时，准星声音发闷。找空当，或在射门 3 点时按住 J 到高音提示，吊过人墙射门。"
+
+#: scripts/core/features.gd:44 scripts/screens/training_scenarios.gd:49
+msgid "Faltas perigosas de 16 a 25 metros, de lados diferentes, com barreira de três. Mira abafada: barreira ou goleiro na frente. Procure o canto limpo, ou, com 3 de Finalização, segure J até o bipe agudo para chutar por cima. Eu digo o resultado e os seus gols."
+msgstr "16 到 25 米的危险任意球，左右两侧轮换，三人人墙。准星发闷：人墙或门将挡在前面。找空当，或在射门 3 点时按住 J 到高音提示吊射。我会播报结果和你的进球。"
+
+#: scripts/core/features.gd:45
+msgid "Faltas perigosas de 16 a 25 metros, de lados diferentes, com barreira de três. Mira abafada: barreira ou goleiro na frente. Procure o canto limpo, ou segure J até o bipe agudo para chutar por cima. Eu digo o resultado e os seus gols."
+msgstr "16 到 25 米的危险任意球，左右两侧轮换，三人人墙。准星发闷：人墙或门将挡在前面。找空当，或在射门 3 点时按住 J 到高音提示吊射。我会播报结果和你的进球。"
+
+#: scripts/core/features.gd:46
+msgid "Mira abafada: barreira ou goleiro na frente. Com 3 de Finalização, segure J até o bipe agudo para chutar por cima."
+msgstr "准星发闷：人墙或门将挡在前面。射门 3 点时，按住 J 到高音提示吊射。"
+
+#: scripts/core/features.gd:47
+msgid "Mira abafada: barreira ou goleiro na frente. Segure J até o bipe agudo para chutar por cima."
+msgstr "准星发闷：人墙或门将挡在前面。按住 J 到高音提示吊射。"
+
+#: scripts/core/features.gd:48 scripts/screens/tutorial.gd:46 scripts/ui/sound_glossary.gd:22
+msgid "Quarto bipe, só com 3 de Finalização: soltando nele, o chute sai alto; depois, sai fraco"
+msgstr "第四声，仅射门 3 点：在此时松开，射门偏高；之后松开，力量偏弱"
+
+#: scripts/core/features.gd:49
+msgid "Bipe mais forte: soltando depois dele, o chute sai fraco"
+msgstr "更响的提示音：在它之后松开，射门力量偏弱"
 
 #: scripts/core/skills.gd:15 scripts/screens/tutorial.gd:65 scripts/ui/sound_glossary.gd:61
 msgid "Drible"
@@ -7844,6 +7944,62 @@ msgstr "按钮可在设置、按键与手柄中修改。"
 msgid "Glossário de sons"
 msgstr "声音图鉴"
 
+#: scripts/ui/menu_stack.gd:315 scripts/ui/menu_stack.gd:457
+msgid "caractere não permitido"
+msgstr "不允许的字符"
+
+#: scripts/ui/menu_stack.gd:316
+msgid "limite de {n}"
+msgstr "上限 {n}"
+
+#: scripts/ui/menu_stack.gd:386
+msgid "cancelado"
+msgstr "已取消"
+
+#: scripts/ui/menu_stack.gd:572
+msgid "Você já está em {menu}."
+msgstr "你已在 {menu}。"
+
+#: scripts/ui/menu_stack.gd:656
+msgid "Este item não tem descrição."
+msgstr "此项没有说明。"
+
+#: scripts/ui/menu_stack.gd:815 scripts/ui/menu_stack.gd:869
+msgid "{valor}, {n} de {total}"
+msgstr "{valor}，第 {n} 项，共 {total} 项"
+
+#: scripts/ui/menu_stack.gd:835 scripts/ui/menu_stack.gd:860
+msgid "marcada"
+msgstr "已勾选"
+
+#: scripts/ui/menu_stack.gd:835 scripts/ui/menu_stack.gd:860
+msgid "desmarcada"
+msgstr "未勾选"
+
+#: scripts/ui/menu_stack.gd:858
+msgid "submenu"
+msgstr "子菜单"
+
+#: scripts/ui/menu_stack.gd:860
+msgid "caixa de seleção"
+msgstr "复选框"
+
+#: scripts/ui/menu_stack.gd:862
+msgid "deslizante"
+msgstr "滑块"
+
+#: scripts/ui/menu_stack.gd:865
+msgid "seletor"
+msgstr "选择器"
+
+#: scripts/ui/menu_stack.gd:867
+msgid "campo de senha"
+msgstr "密码框"
+
+#: scripts/ui/menu_stack.gd:867
+msgid "caixa de edição"
+msgstr "输入框"
+
 #: scripts/ui/skill_sheet.gd:32
 msgid "sem pontos livres"
 msgstr "没有自由点数"
@@ -7915,6 +8071,502 @@ msgstr "清空方案"
 #: scripts/ui/skills_menu.gd:53
 msgid "Ficha zerada. {n} pontos livres."
 msgstr "方案已清空。{n} 点自由。"
+
+#: scripts/ui/sound_glossary.gd:14
+msgid "Bola e chute"
+msgstr "球与射门"
+
+#: scripts/ui/sound_glossary.gd:17
+msgid "Toque na bola, quando você conduz"
+msgstr "带球时触球"
+
+#: scripts/ui/sound_glossary.gd:18
+msgid "Domínio: alguém ficou com a bola"
+msgstr "停球：有人拿到了球"
+
+#: scripts/ui/sound_glossary.gd:19
+msgid "Mira do chute, perto do gol: vai de um lado ao outro. Grave fora, agudo dentro, abafado com goleiro ou barreira na frente. Aqui: fora, dentro"
+msgstr "射门准星，靠近球门：从一侧扫到另一侧。门外低、门内高，门将或人墙挡在前面时发闷。此处：门外、门内"
+
+#: scripts/ui/sound_glossary.gd:20
+msgid "Começou a armar o chute"
+msgstr "开始蓄力射门"
+
+#: scripts/ui/sound_glossary.gd:23
+msgid "Chute"
+msgstr "射门"
+
+#: scripts/ui/sound_glossary.gd:27
+msgid "A bola bateu na perna de alguém. Agudo em aliado, grave em adversário"
+msgstr "球打在某人腿上。队友高音，对手低音"
+
+#: scripts/ui/sound_glossary.gd:28
+msgid "Bola no peito ou no corpo"
+msgstr "球打在胸部或身体上"
+
+#: scripts/ui/sound_glossary.gd:29
+msgid "Chute bloqueado: toca junto com a batida"
+msgstr "射门被封堵：与击球声同时响"
+
+#: scripts/ui/sound_glossary.gd:30
+msgid "Passe cortado: toca junto com a batida"
+msgstr "传球被断：与击球声同时响"
+
+#: scripts/ui/sound_glossary.gd:31
+msgid "A bola bateu na barreira"
+msgstr "球打在人墙上"
+
+#: scripts/ui/sound_glossary.gd:35
+msgid "Passos de um aliado, um pouco mais agudos"
+msgstr "队友的脚步声，略高"
+
+#: scripts/ui/sound_glossary.gd:36
+msgid "Passos de um adversário, um pouco mais graves"
+msgstr "对手的脚步声，略低"
+
+#: scripts/ui/sound_glossary.gd:37
+msgid "Trombada: você encostou em alguém"
+msgstr "碰撞：你撞到了人"
+
+#: scripts/ui/sound_glossary.gd:44
+msgid "Radar do adversário agudo: dá para desarmar"
+msgstr "对手雷达高音：可以抢断"
+
+#: scripts/ui/sound_glossary.gd:45
+msgid "Com a bola no pé: adversário perto, onde ele está. Mais rápido de perto"
+msgstr "脚下有球时：附近对手的位置。越近越快"
+
+#: scripts/ui/sound_glossary.gd:46
+msgid "Com a bola no pé: adversário na linha do passe"
+msgstr "脚下有球时：对手在传球线路上"
+
+#: scripts/ui/sound_glossary.gd:47
+msgid "Com a bola no pé: adversário na linha do chute"
+msgstr "脚下有球时：对手在射门线路上"
+
+#: scripts/ui/sound_glossary.gd:48
+msgid "Radar do goleiro com a bola na mão"
+msgstr "门将持球时的雷达"
+
+#: scripts/ui/sound_glossary.gd:50
+msgid "Radar do goleiro adversário, quando você ataca perto do gol"
+msgstr "你靠近球门进攻时，对方门将的雷达"
+
+#: scripts/ui/sound_glossary.gd:52
+msgid "Duelo e carrinho"
+msgstr "对抗与铲球"
+
+#: scripts/ui/sound_glossary.gd:75
+msgid "No gol: agudo, você saiu da área e joga como linha; grave, voltou e é goleiro de novo"
+msgstr "在球门处：高音表示你出了禁区、按场上球员踢；低音表示你回到门将位置"
+
+#: scripts/ui/sound_glossary.gd:79
+msgid "Juiz e apitos"
+msgstr "裁判与哨声"
+
+#: scripts/ui/sound_glossary.gd:85
+msgid "Apito de cartão, depois do de falta"
+msgstr "出牌哨，在犯规哨之后"
+
+#: scripts/ui/sound_glossary.gd:86
+msgid "Apito de aviso: falta um minuto"
+msgstr "提醒哨：还剩一分钟"
+
+#: scripts/ui/sound_glossary.gd:87
+msgid "Faltam 5 segundos para cobrar. Só quem cobra ouve"
+msgstr "距主罚还剩 5 秒。只有主罚者能听到"
+
+#: scripts/ui/sound_glossary.gd:91
+msgid "Torcida e passe"
+msgstr "球迷与传球"
+
+#: scripts/ui/sound_glossary.gd:93
+msgid "Torcida animada: o time dela ataca perto do gol ou está ganhando"
+msgstr "球迷欢呼：其球队在球门附近进攻或领先"
+
+#: scripts/ui/sound_glossary.gd:94
+msgid "Mudou de região do campo: o som vai para o lado novo; agudo para o ataque, grave para a defesa"
+msgstr "换到球场另一区域：声音移到新的一侧；进攻方向高音，防守方向低音"
+
+#: scripts/ui/sound_glossary.gd:95
+msgid "Gol: a torcida de quem fez comemora, e no fim a de quem venceu"
+msgstr "进球：进球方的球迷庆祝，最后是获胜方的球迷"
+
+#: scripts/ui/sound_glossary.gd:96
+msgid "Lamento: a torcida de quem levou o gol ou perdeu o jogo"
+msgstr "叹息：失球或输球一方的球迷"
+
+#: scripts/ui/sound_glossary.gd:97
+msgid "Uuuh: chute raspando, trave ou defesa, na torcida de quem atacava"
+msgstr "呜声：射门擦柱、中框或被扑出时，进攻方球迷发出"
+
+#: scripts/ui/sound_glossary.gd:98
+msgid "Vaia: falta, cartão ou pênalti contra o time da torcida"
+msgstr "嘘声：对球迷支持球队不利的犯规、出牌或点球"
+
+#: scripts/ui/sound_glossary.gd:99
+msgid "Aplauso: defesa do goleiro, pênalti a favor, começo e intervalo"
+msgstr "掌声：门将扑救、获得点球、开场和中场休息"
+
+#: scripts/ui/sound_glossary.gd:103
+msgid "Sons dos menus"
+msgstr "菜单音效"
+
+#: scripts/ui/sound_glossary.gd:104
+msgid "Andar na lista de um menu, de item em item"
+msgstr "在菜单列表中逐项移动"
+
+#: scripts/ui/sound_glossary.gd:105
+msgid "Deu a volta no menu, do último ao primeiro ou o contrário"
+msgstr "菜单循环到头，从最后一项回到第一项或反之"
+
+#: scripts/ui/sound_glossary.gd:106
+msgid "Limite: fim da lista, item sem descrição, ou valor no máximo ou no mínimo"
+msgstr "边界：列表尽头、无说明的项，或数值已到最大或最小"
+
+#: scripts/ui/sound_glossary.gd:107
+msgid "Sino de erro nos menus: senha errada, apelido em uso, feedback cedo demais ou letra que o campo não aceita"
+msgstr "菜单错误提示音：密码错误、昵称被占用、反馈提交过快或输入框不接受的字符"
+
+#: scripts/ui/sound_glossary.gd:108
+msgid "Abrir um submenu, ou uma partida"
+msgstr "打开子菜单或一场比赛"
+
+#: scripts/ui/sound_glossary.gd:109
+msgid "Voltar ou fechar: Escape, ou o item Voltar"
+msgstr "返回或关闭：Escape，或“返回”项"
+
+#: scripts/ui/sound_glossary.gd:110
+msgid "Confirmar: Enter num botão"
+msgstr "确认：在按钮上按回车"
+
+#: scripts/ui/sound_glossary.gd:111
+msgid "Deslizante ou seletor: no mínimo soa à esquerda, no máximo à direita. Aqui: mínimo e máximo"
+msgstr "滑块或选择器：最小值在左，最大值在右。此处：最小和最大"
+
+#: scripts/ui/sound_glossary.gd:112
+msgid "Caixa de seleção marcada: som mais agudo"
+msgstr "复选框已勾选：声音较高"
+
+#: scripts/ui/sound_glossary.gd:113
+msgid "Caixa de seleção desmarcada: som mais grave"
+msgstr "复选框未勾选：声音较低"
+
+#: scripts/ui/sound_glossary.gd:114
+msgid "Cancelar uma ação, como recusar uma atualização"
+msgstr "取消操作，如拒绝更新"
+
+#: scripts/ui/sound_glossary.gd:116
+msgid "Sons do online"
+msgstr "联机音效"
+
+#: scripts/ui/sound_glossary.gd:117
+msgid "Onde você está nas mensagens: à esquerda as mais antigas, à direita as mais novas"
+msgstr "你在消息中的位置：左边较早，右边较新"
+
+#: scripts/ui/sound_glossary.gd:118
+msgid "Conta criada no Servidor principal"
+msgstr "主服务器上创建了账号"
+
+#: scripts/ui/sound_glossary.gd:119
+msgid "Alguém criou uma sala pública"
+msgstr "有人创建了公开房间"
+
+#: scripts/ui/sound_glossary.gd:120
+msgid "Aviso do servidor ou de quem o administra"
+msgstr "服务器或管理员的通知"
+
+#: scripts/ui/sound_glossary.gd:121
+msgid "Pendência da administração: denúncia, sugestão de moderador ou feedback novo"
+msgstr "管理待办：举报、版主推荐或新反馈"
+
+#: scripts/ui/sound_glossary.gd:122
+msgid "Novo aviso do dia"
+msgstr "今天的新通知"
+
+#: scripts/ui/sound_glossary.gd:123
+msgid "Sua mensagem de chat foi enviada"
+msgstr "你的聊天消息已发送"
+
+#: scripts/ui/sound_glossary.gd:124
+msgid "Chegou uma mensagem de chat"
+msgstr "收到一条聊天消息"
+
+#: scripts/ui/sound_glossary.gd:125
+msgid "Alguém entrou no servidor"
+msgstr "有人进入服务器"
+
+#: scripts/ui/sound_glossary.gd:126
+msgid "Alguém saiu do servidor"
+msgstr "有人离开服务器"
+
+#: scripts/ui/sound_glossary.gd:127
+msgid "Alguém entrou na sala"
+msgstr "有人进入房间"
+
+#: scripts/ui/sound_glossary.gd:128
+msgid "Alguém saiu da sala"
+msgstr "有人离开房间"
+
+#: scripts/ui/sound_glossary.gd:129
+msgid "Chegou uma mensagem privada"
+msgstr "收到一条私信"
+
+#: scripts/ui/sound_glossary.gd:130
+msgid "Um amigo entrou no servidor"
+msgstr "一位好友进入服务器"
+
+#: scripts/ui/sound_glossary.gd:131
+msgid "Convite para uma sala"
+msgstr "房间邀请"
+
+#: scripts/ui/sound_glossary.gd:133
+msgid "Vinhetas"
+msgstr "片头音效"
+
+#: scripts/ui/sound_glossary.gd:134
+msgid "Vinheta do começo da partida"
+msgstr "比赛开始的片头音"
+
+#: scripts/ui/sound_glossary.gd:135
+msgid "Vinheta de gol"
+msgstr "进球片头音"
+
+#: scripts/ui/sound_glossary.gd:136
+msgid "Vinheta do intervalo"
+msgstr "中场片头音"
+
+#: scripts/ui/sound_glossary.gd:137
+msgid "Vinheta de empate no fim do jogo"
+msgstr "终场平局片头音"
+
+#: scripts/ui/sound_glossary.gd:138
+msgid "Vinheta de vitória"
+msgstr "胜利片头音"
+
+#: scripts/ui/sound_glossary.gd:139
+msgid "Vinheta de derrota"
+msgstr "失败片头音"
+
+#: scripts/ui/sound_glossary.gd:151
+msgid "Glossário de sons. Enter toca cada som"
+msgstr "声音词典。回车试听每个声音"
+
+#: scripts/ui/splash.gd:14
+msgid "Karkarah Studios apresenta"
+msgstr "Karkarah Studios 呈现"
+
+#: scripts/ui/splash.gd:14
+msgid "Lance!"
+msgstr "兰西！"
+
+#: scripts/ui/text_field_voice.gd:9
+msgid "espaço"
+msgstr "空格"
+
+#: scripts/ui/text_field_voice.gd:9
+msgid "dois pontos"
+msgstr "冒号"
+
+#: scripts/ui/text_field_voice.gd:10
+msgid "hífen"
+msgstr "连字符"
+
+#: scripts/ui/text_field_voice.gd:10
+msgid "exclamação"
+msgstr "感叹号"
+
+#: scripts/ui/text_field_voice.gd:10
+msgid "interrogação"
+msgstr "问号"
+
+#: scripts/ui/text_field_voice.gd:10
+msgid "apóstrofo"
+msgstr "撇号"
+
+#: scripts/ui/text_field_voice.gd:11
+msgid "abre parêntese"
+msgstr "左圆括号"
+
+#: scripts/ui/text_field_voice.gd:11
+msgid "fecha parêntese"
+msgstr "右圆括号"
+
+#: scripts/ui/text_field_voice.gd:11
+msgid "abre colchete"
+msgstr "左方括号"
+
+#: scripts/ui/text_field_voice.gd:12
+msgid "fecha colchete"
+msgstr "右方括号"
+
+#: scripts/ui/text_field_voice.gd:12
+msgid "abre chave"
+msgstr "左花括号"
+
+#: scripts/ui/text_field_voice.gd:12
+msgid "fecha chave"
+msgstr "右花括号"
+
+#: scripts/ui/text_field_voice.gd:12
+msgid "barra invertida"
+msgstr "反斜杠"
+
+#: scripts/ui/text_field_voice.gd:13
+msgid "barra vertical"
+msgstr "竖线"
+
+#: scripts/ui/text_field_voice.gd:13
+msgid "cifrão"
+msgstr "美元符号"
+
+#: scripts/ui/text_field_voice.gd:14
+msgid "e comercial"
+msgstr "和号"
+
+#: scripts/ui/text_field_voice.gd:14
+msgid "menor que"
+msgstr "小于号"
+
+#: scripts/ui/text_field_voice.gd:14
+msgid "maior que"
+msgstr "大于号"
+
+#: scripts/ui/text_field_voice.gd:15
+msgid "acento agudo"
+msgstr "尖音符"
+
+#: scripts/ui/text_field_voice.gd:16
+msgid "ordinal feminino"
+msgstr "阴性序数符号"
+
+#: scripts/ui/text_field_voice.gd:16
+msgid "ordinal masculino"
+msgstr "阳性序数符号"
+
+#: scripts/ui/text_field_voice.gd:16
+msgid "parágrafo"
+msgstr "段落符号"
+
+#: scripts/ui/text_field_voice.gd:16
+msgid "traço"
+msgstr "短横线"
+
+#: scripts/ui/text_field_voice.gd:16
+msgid "travessão"
+msgstr "长破折号"
+
+#: scripts/ui/text_field_voice.gd:17
+msgid "reticências"
+msgstr "省略号"
+
+#: scripts/ui/text_field_voice.gd:17
+msgid "abre aspas"
+msgstr "左双引号"
+
+#: scripts/ui/text_field_voice.gd:17
+msgid "fecha aspas"
+msgstr "右双引号"
+
+#: scripts/ui/text_field_voice.gd:17
+msgid "abre aspa simples"
+msgstr "左单引号"
+
+#: scripts/ui/text_field_voice.gd:17
+msgid "fecha aspa simples"
+msgstr "右单引号"
+
+#: scripts/ui/text_field_voice.gd:46
+msgid "não dá para copiar a senha"
+msgstr "密码无法复制"
+
+#: scripts/ui/text_field_voice.gd:47
+msgid "copiado"
+msgstr "已复制"
+
+#: scripts/ui/text_field_voice.gd:47 scripts/ui/text_field_voice.gd:75
+msgid "nada selecionado"
+msgstr "未选中内容"
+
+#: scripts/ui/text_field_voice.gd:50
+msgid "desfeito"
+msgstr "已撤销"
+
+#: scripts/ui/text_field_voice.gd:50
+msgid "refeito"
+msgstr "已重做"
+
+#: scripts/ui/text_field_voice.gd:52
+msgid "recortado"
+msgstr "已剪切"
+
+#: scripts/ui/text_field_voice.gd:58
+msgid "colado, {texto}"
+msgstr "已粘贴，{texto}"
+
+#: scripts/ui/text_field_voice.gd:62
+msgid "apagado"
+msgstr "已删除"
+
+#: scripts/ui/text_field_voice.gd:62
+msgid "apagados {n}"
+msgstr "已删除 {n} 个字符"
+
+#: scripts/ui/text_field_voice.gd:65
+msgid "apagado {texto}"
+msgstr "已删除 {texto}"
+
+#: scripts/ui/text_field_voice.gd:67 scripts/ui/text_field_voice.gd:99
+msgid "um caractere"
+msgstr "一个字符"
+
+#: scripts/ui/text_field_voice.gd:71
+msgid "nada para desfazer"
+msgstr "没有可撤销的操作"
+
+#: scripts/ui/text_field_voice.gd:71
+msgid "nada para refazer"
+msgstr "没有可重做的操作"
+
+#: scripts/ui/text_field_voice.gd:74
+msgid "não dá para recortar a senha"
+msgstr "密码无法剪切"
+
+#: scripts/ui/text_field_voice.gd:80 scripts/ui/text_field_voice.gd:81 scripts/ui/text_field_voice.gd:92
+msgid "em branco"
+msgstr "空白"
+
+#: scripts/ui/text_field_voice.gd:81 scripts/ui/text_field_voice.gd:95 scripts/ui/text_field_voice.gd:99
+msgid "início"
+msgstr "开头"
+
+#: scripts/ui/text_field_voice.gd:85 scripts/ui/text_field_voice.gd:139 scripts/ui/text_field_voice.gd:140
+msgid "{texto} selecionado"
+msgstr "已选中 {texto}"
+
+#: scripts/ui/text_field_voice.gd:95
+msgid "fim"
+msgstr "结尾"
+
+#: scripts/ui/text_field_voice.gd:132 scripts/ui/text_field_voice.gd:136
+msgid "{texto} não selecionado"
+msgstr "未选中 {texto}"
+
+#: scripts/ui/text_field_voice.gd:157
+msgid "vazio"
+msgstr "空"
+
+#: scripts/ui/text_field_voice.gd:160
+msgid "{n} espaço"
+msgstr "{n} 个空格"
+
+#: scripts/ui/text_field_voice.gd:165
+msgid "{letra} maiúsculo"
+msgstr "大写 {letra}"
+
+#: scripts/ui/text_field_voice.gd:170
+msgid "{n} caractere"
+msgstr "{n} 个字符"
 
 #: scripts/visual/match_view.gd:75
 msgid "ESCANTEIO"
@@ -8035,3 +8687,739 @@ msgstr "就绪"
 #: scripts/visual/menu_view.gd:562
 msgid "AGUARDANDO"
 msgstr "等待中"
+
+#: data/estilos.txt:42
+msgid "Sufoco"
+msgstr "全场紧逼"
+
+#: data/estilos.txt:43
+msgid "pressão no campo inteiro: dois vão em cima de quem tem a bola, e todo mundo corre até cansar"
+msgstr "全场压迫：两人上前逼抢持球者，所有人不停奔跑直到体力耗尽"
+
+#: data/estilos.txt:54
+msgid "Ferrolho"
+msgstr "铁桶阵"
+
+#: data/estilos.txt:55
+msgid "retranca: todo mundo fecha perto do próprio gol e só arrisca chute de longe"
+msgstr "密集防守：所有人收缩到本方球门附近，只尝试远射"
+
+#: data/estilos.txt:69
+msgid "Contragolpe"
+msgstr "防守反击"
+
+#: data/estilos.txt:70
+msgid "espera atrás e, quando rouba a bola, lança o atacante, que fica plantado lá na frente"
+msgstr "在后场等待，断球后长传前锋，前锋一直顶在最前面"
+
+#: data/estilos.txt:83
+msgid "Toque de bola"
+msgstr "短传控球"
+
+#: data/estilos.txt:84
+msgid "passes curtos, um pertinho do outro, sem pressa; só chuta de perto do gol"
+msgstr "短传为主，队员彼此靠近，不着急；只在球门附近射门"
+
+#: data/estilos.txt:98
+msgid "Pelas pontas"
+msgstr "边路进攻"
+
+#: data/estilos.txt:99
+msgid "abre o jogo nas laterais, corre pela beirada e corta para dentro perto da área"
+msgstr "在边路拉开，沿边线突破，接近禁区时内切"
+
+#: data/estilos.txt:106
+msgid "Bombardeio"
+msgstr "远射轰炸"
+
+#: data/estilos.txt:107
+msgid "chuta de qualquer lugar depois do meio-campo, com força, e nem sempre acerta o gol"
+msgstr "过中场后任何位置都大力射门，但不一定射正"
+
+#: data/estilos.txt:115
+msgid "Raça e catimba"
+msgstr "拼抢加拖延"
+
+#: data/estilos.txt:116
+msgid "chega duro: muito carrinho, inclusive por trás, e muita falta"
+msgstr "动作凶狠：频繁铲球，包括背后铲球，犯规很多"
+
+#: data/estilos.txt:126
+msgid "Ginga"
+msgstr "桑巴盘带"
+
+#: data/estilos.txt:127
+msgid "futebol moleque: cada um quer driblar e quase ninguém passa"
+msgstr "街头踢法：人人都想过人，几乎没人传球"
+
+#: data/estilos.txt:135
+msgid "Tudo no craque"
+msgstr "全押核心"
+
+#: data/estilos.txt:136
+msgid "a bola sempre procura o melhor jogador do time, que tenta resolver sozinho"
+msgstr "球总是找队里最好的球员，由他单干解决"
+
+#: data/estilos.txt:142
+msgid "Camaleão"
+msgstr "变色龙"
+
+#: data/estilos.txt:143
+msgid "muda com o placar: perdendo, parte para o sufoco; ganhando, fecha no ferrolho"
+msgstr "随比分变化：落后时全场紧逼，领先时收缩死守"
+
+#: data/formacoes.txt:31
+msgid "zagueiro"
+msgstr "中后卫"
+
+#: data/formacoes.txt:32
+msgid "fecha a área, marca o centroavante adversário e sai jogando com passes curtos"
+msgstr "守住禁区，盯防对方中锋，短传出球"
+
+#: data/formacoes.txt:38
+msgid "lateral direito"
+msgstr "右后卫"
+
+#: data/formacoes.txt:39
+msgid "sobe pela direita para apoiar o ataque e volta para marcar o ponta"
+msgstr "沿右路上前助攻，回防时盯对方的边锋"
+
+#: data/formacoes.txt:46
+msgid "lateral esquerdo"
+msgstr "左后卫"
+
+#: data/formacoes.txt:47
+msgid "sobe pela esquerda para apoiar o ataque e volta para marcar o ponta"
+msgstr "沿左路上前助攻，回防时盯对方的边锋"
+
+#: data/formacoes.txt:54
+msgid "volante"
+msgstr "后腰"
+
+#: data/formacoes.txt:55
+msgid "protege a defesa, rouba a bola no meio e distribui o jogo"
+msgstr "保护防线，在中场断球并组织进攻"
+
+#: data/formacoes.txt:61
+msgid "meia"
+msgstr "前腰"
+
+#: data/formacoes.txt:62
+msgid "arma as jogadas, aparece entre as linhas e chega para chutar"
+msgstr "组织进攻，在两条线之间接球，并前插射门"
+
+#: data/formacoes.txt:68
+msgid "ponta direita"
+msgstr "右边锋"
+
+#: data/formacoes.txt:69
+msgid "abre pela direita, volta para marcar o lateral e corta para o gol"
+msgstr "在右路拉开，回防时盯对方边后卫，内切射门"
+
+#: data/formacoes.txt:76
+msgid "ponta esquerda"
+msgstr "左边锋"
+
+#: data/formacoes.txt:77
+msgid "abre pela esquerda, volta para marcar o lateral e corta para o gol"
+msgstr "在左路拉开，回防时盯对方边后卫，内切射门"
+
+#: data/formacoes.txt:84
+msgid "centroavante"
+msgstr "中锋"
+
+#: data/formacoes.txt:85
+msgid "fica na frente, briga com os zagueiros e termina as jogadas"
+msgstr "顶在最前面，与中后卫对抗，完成最后一击"
+
+#: data/formacoes.txt:92
+msgid "faz tudo, defende e ataca"
+msgstr "全能，攻守都做"
+
+#: data/formacoes.txt:101
+msgid "quatro defensores, quatro no meio e dois centroavantes"
+msgstr "四后卫、四中场、两中锋"
+
+#: data/formacoes.txt:115
+msgid "quatro defensores, três no meio, dois pontas e um centroavante"
+msgstr "四后卫、三中场、两边锋、一中锋"
+
+#: data/formacoes.txt:129
+msgid "três zagueiros, os laterais como alas pelos lados, cinco no meio e dois centroavantes"
+msgstr "三中卫，边后卫改打边翼卫，五中场、两中锋"
+
+#: data/formacoes.txt:143
+msgid "quatro defensores, dois volantes, três meias na frente deles e um centroavante"
+msgstr "四后卫、两后腰、三前腰、一中锋"
+
+#: data/formacoes.txt:157
+msgid "cinco atrás, com três zagueiros e os laterais, três no meio e dois centroavantes"
+msgstr "五后卫（三中卫加两边后卫）、三中场、两中锋"
+
+#: data/formacoes.txt:173
+msgid "um contra um: você faz tudo"
+msgstr "一对一：你包办一切"
+
+#: data/formacoes.txt:178
+msgid "um atrás e um na frente"
+msgstr "一前一后"
+
+#: data/formacoes.txt:185
+msgid "um atrás, um no meio e um na frente"
+msgstr "一后、一中、一前"
+
+#: data/formacoes.txt:193
+msgid "um atrás e dois pontas abertos"
+msgstr "一后卫、两边锋拉开"
+
+#: data/formacoes.txt:201
+msgid "losango: um atrás, dois meias pelos lados e um na frente"
+msgstr "菱形：一后、两前腰分居两侧、一前"
+
+#: data/formacoes.txt:210
+msgid "dois zagueiros, um meia e um centroavante"
+msgstr "两中卫、一前腰、一中锋"
+
+#: data/formacoes.txt:219
+msgid "dois zagueiros, dois meias pelos lados e um centroavante"
+msgstr "两中卫、两边前卫、一中锋"
+
+#: data/formacoes.txt:229
+msgid "um zagueiro, os dois laterais, um meia e um centroavante"
+msgstr "一中卫、两边后卫、一前腰、一中锋"
+
+#: data/formacoes.txt:239
+msgid "dois zagueiros, um volante e dois pontas"
+msgstr "两中卫、一后腰、两边锋"
+
+#: data/metas.txt:32
+msgid "fazer um gol"
+msgstr "打进一球"
+
+#: data/metas.txt:39
+msgid "fazer dois gols"
+msgstr "打进两球"
+
+#: data/metas.txt:46
+msgid "acertar três chutes no gol"
+msgstr "射正三次"
+
+#: data/metas.txt:53
+msgid "chutar quatro vezes"
+msgstr "射门四次"
+
+#: data/metas.txt:60
+msgid "dar uma assistência"
+msgstr "送出一次助攻"
+
+#: data/metas.txt:67
+msgid "acertar oito passes"
+msgstr "传球成功八次"
+
+#: data/metas.txt:74
+msgid "acertar quinze passes"
+msgstr "传球成功十五次"
+
+#: data/metas.txt:81
+msgid "fazer três dribles certos"
+msgstr "过人成功三次"
+
+#: data/metas.txt:88
+msgid "fazer três desarmes"
+msgstr "抢断三次"
+
+#: data/metas.txt:95
+msgid "fazer cinco desarmes"
+msgstr "抢断五次"
+
+#: data/metas.txt:102
+msgid "dar dois carrinhos certos"
+msgstr "铲球成功两次"
+
+#: data/metas.txt:109
+msgid "não fazer falta"
+msgstr "不犯规"
+
+#: data/metas.txt:116
+msgid "perder a bola no máximo duas vezes"
+msgstr "丢球不超过两次"
+
+#: data/metas.txt:123
+msgid "não sofrer gol"
+msgstr "零封对手"
+
+#: data/metas.txt:129
+msgid "não sofrer gol contra um time forte"
+msgstr "面对强队零封"
+
+#: data/metas.txt:136
+msgid "sofrer no máximo um gol"
+msgstr "失球不超过一个"
+
+#: data/metas.txt:143
+msgid "fazer três defesas"
+msgstr "扑救三次"
+
+#: data/metas.txt:150
+msgid "fazer seis defesas"
+msgstr "扑救六次"
+
+#: data/metas.txt:157
+msgid "encaixar duas bolas"
+msgstr "稳稳接住两次"
+
+#: data/metas.txt:164
+msgid "sair certo nos pés de um atacante"
+msgstr "成功出击一次前锋脚下球"
+
+#: data/metas.txt:171
+msgid "acertar quatro passes com a mão ou com o pé"
+msgstr "用手或脚传球成功四次"
+
+#: data/metas.txt:178
+msgid "vencer a partida"
+msgstr "赢下比赛"
+
+#: data/metas.txt:184
+msgid "vencer um time forte"
+msgstr "战胜强队"
+
+#: data/metas.txt:191
+msgid "não perder para um time forte"
+msgstr "不输给强队"
+
+#: data/metas.txt:198
+msgid "fazer três gols com o time"
+msgstr "随队打进三球"
+
+#: data/metas.txt:206
+msgid "passar do adversário no mata-mata, sem perder"
+msgstr "淘汰赛越过对手且不输球"
+
+#: data/metas.txt:213
+msgid "marcar pela seleção"
+msgstr "国家队进球"
+
+#: data/metas.txt:221
+msgid "vencer pela seleção"
+msgstr "国家队获胜"
+
+#: data/metas.txt:228
+msgid "marcar {n} gols na temporada"
+msgstr "赛季打进 {n} 球"
+
+#: data/metas.txt:234
+msgid "dar {n} assistências na temporada"
+msgstr "赛季送出 {n} 次助攻"
+
+#: data/metas.txt:240
+msgid "ficar {n} jogos sem sofrer gol"
+msgstr "连续 {n} 场零封"
+
+#: data/metas.txt:246
+msgid "fazer {n} defesas na temporada"
+msgstr "赛季完成 {n} 次扑救"
+
+#: data/metas.txt:252
+msgid "jogar {n} partidas na temporada"
+msgstr "赛季出场 {n} 场"
+
+#: data/metas.txt:258
+msgid "terminar a temporada com nota média {n}"
+msgstr "赛季平均评分达到 {n}"
+
+#: data/nacoes.txt:25
+msgid "brasileiro"
+msgstr "巴西"
+
+#: data/nacoes.txt:34
+msgid "Argentina"
+msgstr "阿根廷"
+
+#: data/nacoes.txt:35
+msgid "argentino"
+msgstr "阿根廷"
+
+#: data/nacoes.txt:59
+msgid "Uruguai"
+msgstr "乌拉圭"
+
+#: data/nacoes.txt:60
+msgid "uruguaio"
+msgstr "乌拉圭"
+
+#: data/nacoes.txt:84
+msgid "Colômbia"
+msgstr "哥伦比亚"
+
+#: data/nacoes.txt:85
+msgid "colombiano"
+msgstr "哥伦比亚"
+
+#: data/nacoes.txt:109
+msgid "Chile"
+msgstr "智利"
+
+#: data/nacoes.txt:110
+msgid "chileno"
+msgstr "智利"
+
+#: data/nacoes.txt:134
+msgid "Equador"
+msgstr "厄瓜多尔"
+
+#: data/nacoes.txt:135
+msgid "equatoriano"
+msgstr "厄瓜多尔"
+
+#: data/nacoes.txt:159
+msgid "Paraguai"
+msgstr "巴拉圭"
+
+#: data/nacoes.txt:160
+msgid "paraguaio"
+msgstr "巴拉圭"
+
+#: data/nacoes.txt:184
+msgid "Peru"
+msgstr "秘鲁"
+
+#: data/nacoes.txt:185
+msgid "peruano"
+msgstr "秘鲁"
+
+#: data/nacoes.txt:209
+msgid "Bolívia"
+msgstr "玻利维亚"
+
+#: data/nacoes.txt:210
+msgid "boliviano"
+msgstr "玻利维亚"
+
+#: data/nacoes.txt:234
+msgid "Venezuela"
+msgstr "委内瑞拉"
+
+#: data/nacoes.txt:235
+msgid "venezuelano"
+msgstr "委内瑞拉"
+
+#: data/nacoes.txt:261
+msgid "Espanha"
+msgstr "西班牙"
+
+#: data/nacoes.txt:262
+msgid "espanhol"
+msgstr "西班牙"
+
+#: data/nacoes.txt:286
+msgid "Inglaterra"
+msgstr "英格兰"
+
+#: data/nacoes.txt:287
+msgid "inglês"
+msgstr "英格兰"
+
+#: data/nacoes.txt:311
+msgid "França"
+msgstr "法国"
+
+#: data/nacoes.txt:312
+msgid "francês"
+msgstr "法国"
+
+#: data/nacoes.txt:336
+msgid "Alemanha"
+msgstr "德国"
+
+#: data/nacoes.txt:337
+msgid "alemão"
+msgstr "德国"
+
+#: data/nacoes.txt:361
+msgid "Itália"
+msgstr "意大利"
+
+#: data/nacoes.txt:362
+msgid "italiano"
+msgstr "意大利"
+
+#: data/nacoes.txt:386
+msgid "Portugal"
+msgstr "葡萄牙"
+
+#: data/nacoes.txt:387
+msgid "português"
+msgstr "葡萄牙"
+
+#: data/nacoes.txt:411
+msgid "Holanda"
+msgstr "荷兰"
+
+#: data/nacoes.txt:412
+msgid "holandês"
+msgstr "荷兰"
+
+#: data/nacoes.txt:436
+msgid "Bélgica"
+msgstr "比利时"
+
+#: data/nacoes.txt:437
+msgid "belga"
+msgstr "比利时"
+
+#: data/nacoes.txt:461
+msgid "Croácia"
+msgstr "克罗地亚"
+
+#: data/nacoes.txt:462
+msgid "croata"
+msgstr "克罗地亚"
+
+#: data/nacoes.txt:486
+msgid "Dinamarca"
+msgstr "丹麦"
+
+#: data/nacoes.txt:487
+msgid "dinamarquês"
+msgstr "丹麦"
+
+#: data/nacoes.txt:511
+msgid "Suíça"
+msgstr "瑞士"
+
+#: data/nacoes.txt:512
+msgid "suíço"
+msgstr "瑞士"
+
+#: data/nacoes.txt:535
+msgid "Sérvia"
+msgstr "塞尔维亚"
+
+#: data/nacoes.txt:536
+msgid "sérvio"
+msgstr "塞尔维亚"
+
+#: data/nacoes.txt:559
+msgid "Polônia"
+msgstr "波兰"
+
+#: data/nacoes.txt:560
+msgid "polonês"
+msgstr "波兰"
+
+#: data/nacoes.txt:583
+msgid "Suécia"
+msgstr "瑞典"
+
+#: data/nacoes.txt:584
+msgid "sueco"
+msgstr "瑞典"
+
+#: data/nacoes.txt:607
+msgid "Áustria"
+msgstr "奥地利"
+
+#: data/nacoes.txt:608
+msgid "austríaco"
+msgstr "奥地利"
+
+#: data/nacoes.txt:631
+msgid "Escócia"
+msgstr "苏格兰"
+
+#: data/nacoes.txt:632
+msgid "escocês"
+msgstr "苏格兰"
+
+#: data/nacoes.txt:658
+msgid "Marrocos"
+msgstr "摩洛哥"
+
+#: data/nacoes.txt:659
+msgid "marroquino"
+msgstr "摩洛哥"
+
+#: data/nacoes.txt:683
+msgid "Senegal"
+msgstr "塞内加尔"
+
+#: data/nacoes.txt:684
+msgid "senegalês"
+msgstr "塞内加尔"
+
+#: data/nacoes.txt:708
+msgid "Nigéria"
+msgstr "尼日利亚"
+
+#: data/nacoes.txt:709
+msgid "nigeriano"
+msgstr "尼日利亚"
+
+#: data/nacoes.txt:733
+msgid "Costa do Marfim"
+msgstr "科特迪瓦"
+
+#: data/nacoes.txt:734
+msgid "marfinense"
+msgstr "科特迪瓦"
+
+#: data/nacoes.txt:758
+msgid "Camarões"
+msgstr "喀麦隆"
+
+#: data/nacoes.txt:759
+msgid "camaronês"
+msgstr "喀麦隆"
+
+#: data/nacoes.txt:783
+msgid "Egito"
+msgstr "埃及"
+
+#: data/nacoes.txt:784
+msgid "egípcio"
+msgstr "埃及"
+
+#: data/nacoes.txt:808
+msgid "Gana"
+msgstr "加纳"
+
+#: data/nacoes.txt:809
+msgid "ganês"
+msgstr "加纳"
+
+#: data/nacoes.txt:833
+msgid "Cabo Verde"
+msgstr "佛得角"
+
+#: data/nacoes.txt:834
+msgid "cabo-verdiano"
+msgstr "佛得角"
+
+#: data/nacoes.txt:860
+msgid "Japão"
+msgstr "日本"
+
+#: data/nacoes.txt:861
+msgid "japonês"
+msgstr "日本"
+
+#: data/nacoes.txt:885
+msgid "Coreia do Sul"
+msgstr "韩国"
+
+#: data/nacoes.txt:886
+msgid "sul-coreano"
+msgstr "韩国"
+
+#: data/nacoes.txt:910
+msgid "Irã"
+msgstr "伊朗"
+
+#: data/nacoes.txt:911
+msgid "iraniano"
+msgstr "伊朗"
+
+#: data/nacoes.txt:934
+msgid "Austrália"
+msgstr "澳大利亚"
+
+#: data/nacoes.txt:935
+msgid "australiano"
+msgstr "澳大利亚"
+
+#: data/nacoes.txt:959
+msgid "Arábia Saudita"
+msgstr "沙特阿拉伯"
+
+#: data/nacoes.txt:960
+msgid "saudita"
+msgstr "沙特阿拉伯"
+
+#: data/nacoes.txt:984
+msgid "Catar"
+msgstr "卡塔尔"
+
+#: data/nacoes.txt:985
+msgid "catariano"
+msgstr "卡塔尔"
+
+#: data/nacoes.txt:1008
+msgid "Uzbequistão"
+msgstr "乌兹别克斯坦"
+
+#: data/nacoes.txt:1009
+msgid "uzbeque"
+msgstr "乌兹别克斯坦"
+
+#: data/nacoes.txt:1032
+msgid "China"
+msgstr "中国"
+
+#: data/nacoes.txt:1033
+msgid "chinês"
+msgstr "中国"
+
+#: data/nacoes.txt:1059
+msgid "México"
+msgstr "墨西哥"
+
+#: data/nacoes.txt:1060
+msgid "mexicano"
+msgstr "墨西哥"
+
+#: data/nacoes.txt:1084
+msgid "Estados Unidos"
+msgstr "美国"
+
+#: data/nacoes.txt:1085
+msgid "norte-americano"
+msgstr "美国"
+
+#: data/nacoes.txt:1108
+msgid "Canadá"
+msgstr "加拿大"
+
+#: data/nacoes.txt:1109
+msgid "canadense"
+msgstr "加拿大"
+
+#: data/nacoes.txt:1132
+msgid "Costa Rica"
+msgstr "哥斯达黎加"
+
+#: data/nacoes.txt:1133
+msgid "costa-riquenho"
+msgstr "哥斯达黎加"
+
+#: data/nacoes.txt:1157
+msgid "Panamá"
+msgstr "巴拿马"
+
+#: data/nacoes.txt:1158
+msgid "panamenho"
+msgstr "巴拿马"
+
+#: data/nacoes.txt:1181
+msgid "Jamaica"
+msgstr "牙买加"
+
+#: data/nacoes.txt:1182
+msgid "jamaicano"
+msgstr "牙买加"
+
+#: data/nacoes.txt:1206
+msgid "Honduras"
+msgstr "洪都拉斯"
+
+#: data/nacoes.txt:1207
+msgid "hondurenho"
+msgstr "洪都拉斯"
+
+#: data/nacoes.txt:1230
+msgid "El Salvador"
+msgstr "萨尔瓦多"
+
+#: data/nacoes.txt:1231
+msgid "salvadorenho"
+msgstr "萨尔瓦多"
