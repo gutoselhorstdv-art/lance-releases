@@ -1,0 +1,4661 @@
+# Simplified Chinese translation for Lance
+# Generated for the volunteer localization project; see COVERAGE.md
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"X-Language-Name: 简体中文\n"
+"X-Decimal-Separator: .\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: scripts/core/career.gd:35 data/nacoes.txt:24
+msgid "Brasil"
+msgstr "巴西"
+
+#: scripts/core/career.gd:41 data/nacoes.txt:26 data/nacoes.txt:36
+msgid "América do Sul"
+msgstr "南美洲"
+
+#: scripts/core/career.gd:41 data/nacoes.txt:263 data/nacoes.txt:288
+msgid "Europa"
+msgstr "欧洲"
+
+#: scripts/core/career.gd:41 data/nacoes.txt:660 data/nacoes.txt:685
+msgid "África"
+msgstr "非洲"
+
+#: scripts/core/career.gd:41 data/nacoes.txt:862 data/nacoes.txt:887
+msgid "Ásia"
+msgstr "亚洲"
+
+#: scripts/core/career.gd:41 data/nacoes.txt:1061 data/nacoes.txt:1086
+msgid "América do Norte"
+msgstr "北美洲"
+
+#: scripts/core/career.gd:68
+msgid "Campeonato do Sertão"
+msgstr "内陆锦标赛"
+
+#: scripts/core/career.gd:68
+msgid "Campeonato do Litoral"
+msgstr "沿海锦标赛"
+
+#: scripts/core/career.gd:68
+msgid "Campeonato do Planalto"
+msgstr "高原锦标赛"
+
+#: scripts/core/career.gd:68
+msgid "Copa América do Sul"
+msgstr "南美杯"
+
+#: scripts/core/career.gd:68
+msgid "Copa da Europa"
+msgstr "欧洲杯"
+
+#: scripts/core/career.gd:69
+msgid "Copa Africana de Nações"
+msgstr "非洲国家杯"
+
+#: scripts/core/career.gd:69
+msgid "Copa da Ásia"
+msgstr "亚洲杯"
+
+#: scripts/core/career.gd:69
+msgid "Copa da América do Norte"
+msgstr "北美洲杯"
+
+#: scripts/core/career.gd:77
+msgid "Campeonato do Sertão; Campeonato do Litoral; Campeonato do Planalto"
+msgstr "内陆锦标赛；沿海锦标赛；高原锦标赛"
+
+#: scripts/core/career.gd:78
+msgid "Série A"
+msgstr "甲级联赛"
+
+#: scripts/core/career.gd:78
+msgid "Série B"
+msgstr "乙级联赛"
+
+#: scripts/core/career.gd:78
+msgid "Supercopa"
+msgstr "超级杯"
+
+#: scripts/core/career.gd:78
+msgid "Copa Nacional"
+msgstr "国家杯"
+
+#: scripts/core/career.gd:88
+msgid "Taça Continental da América do Sul"
+msgstr "南美大陆杯"
+
+#: scripts/core/career.gd:88
+msgid "Taça dos Campeões da Europa"
+msgstr "欧洲冠军杯"
+
+#: scripts/core/career.gd:89
+msgid "Taça dos Campeões da África"
+msgstr "非洲冠军杯"
+
+#: scripts/core/career.gd:89
+msgid "Taça dos Campeões da Ásia"
+msgstr "亚洲冠军杯"
+
+#: scripts/core/career.gd:90
+msgid "Taça dos Campeões da América do Norte"
+msgstr "北美洲冠军杯"
+
+#: scripts/core/career.gd:91
+msgid "Mundial de Clubes"
+msgstr "世俱杯"
+
+#: scripts/core/career.gd:91
+msgid "Copa do Mundo"
+msgstr "世界杯"
+
+#: scripts/core/career.gd:91 scripts/net/lobby_ranking.gd:8
+msgid "Amistosos"
+msgstr "友谊赛"
+
+#: scripts/core/career.gd:92
+msgid "Eliminatórias"
+msgstr "预选赛"
+
+#: scripts/core/career.gd:93
+msgid "Copa América do Sul; Copa da Europa; Copa Africana de Nações; Copa da Ásia; Copa da América do Norte"
+msgstr "南美杯；欧洲杯；非洲国家杯；亚洲杯；北美洲杯"
+
+#: scripts/core/career.gd:97
+msgid "Mundial Sub-20"
+msgstr "U20 世界杯"
+
+#: scripts/core/career.gd:97
+msgid "Olimpíadas"
+msgstr "奥运会"
+
+#: scripts/core/career.gd:105
+msgid "Bola de Ouro"
+msgstr "金球奖"
+
+#: scripts/core/career.gd:106
+msgid "Luva de Ouro"
+msgstr "金手套"
+
+#: scripts/core/career.gd:307
+msgid "Novato"
+msgstr "最佳新人"
+
+#: scripts/core/career.gd:329
+msgid "R$ {n} mil"
+msgstr "R$ {n} 千"
+
+#: scripts/core/career.gd:332
+msgid "milhão"
+msgstr "百万"
+
+#: scripts/core/career.gd:332
+msgid "milhões"
+msgstr "百万"
+
+#: scripts/core/career.gd:336 scripts/net/lobby_ranking.gd:82 scripts/ui/skills_menu.gd:55
+msgid "goleiro"
+msgstr "门将"
+
+#: scripts/core/career.gd:336 scripts/screens/career_menus.gd:436 scripts/ui/skills_menu.gd:55
+msgid "jogador de linha"
+msgstr "场上球员"
+
+#: scripts/core/career.gd:343 scripts/core/career_season.gd:528 scripts/core/career_season.gd:628
+msgid "de {pais}"
+msgstr "来自{pais}"
+
+#: scripts/core/career.gd:349
+msgid "{short}, {t}, {level}, joga no estilo {style}"
+msgstr "{short}，{t}，{level}，踢{style}风格"
+
+#: scripts/core/career.gd:359
+msgid ". Cláusula: {texto}, bônus de {bonus}"
+msgstr "。条款：{texto}，奖金 {bonus}"
+
+#: scripts/core/career.gd:360
+msgid "{short}, {t}, {level}, {t2}. {salary} por mês, contrato de {temporadas}, você chega como {role}{is_empty}{clause}"
+msgstr "{short}，{t}，{level}，{t2}。月薪 {salary}，合同 {temporadas}，你以{role}身份加入{is_empty}{clause}"
+
+#: scripts/core/career.gd:360 scripts/core/career_close.gd:140 scripts/core/career_close.gd:144
+msgid "{n} temporada"
+msgstr "{n} 个赛季"
+
+#: scripts/core/career.gd:360 scripts/screens/career_menus.gd:1023
+msgid ". Posição: {posicao}"
+msgstr "。位置：{posicao}"
+
+#: scripts/core/career.gd:366
+msgid "{name}, carreira encerrada aos {age} anos"
+msgstr "{name}，{age} 岁退役"
+
+#: scripts/core/career.gd:367 scripts/core/career_player.gd:114 scripts/screens/career_menus.gd:637
+msgid "sem clube"
+msgstr "无俱乐部"
+
+#: scripts/core/career.gd:368
+msgid "temporada {n}"
+msgstr "第 {n} 赛季"
+
+#: scripts/core/career.gd:368
+msgid "janela de transferências"
+msgstr "转会窗口"
+
+#: scripts/core/career.gd:368
+msgid "escolhendo o primeiro clube"
+msgstr "选择第一家具乐部"
+
+#: scripts/core/career.gd:369
+msgid "{nome}, {anos} anos, {onde}, {quando}"
+msgstr "{nome}，{anos} 岁，{onde}，{quando}"
+
+#: scripts/core/career.gd:431
+msgid "Testinho"
+msgstr "试训"
+
+#: scripts/core/career_close.gd:28
+msgid "Fim da temporada {season_no}. {club_name} terminou em {pos}º na {my_league}."
+msgstr "{season_no} 赛季结束。{club_name} 在{my_league}排名第 {pos}。"
+
+#: scripts/core/career_close.gd:29
+msgid "Você jogou {partidas}"
+msgstr "你出场 {partidas}"
+
+#: scripts/core/career_close.gd:29 scripts/core/career_extras.gd:463 scripts/core/career_season.gd:489
+msgid "{n} partida"
+msgstr "{n} 场"
+
+#: scripts/core/career_close.gd:31
+msgid ", com {defesas3}, {gols} e {jogos} sem sofrer gol"
+msgstr "，完成 {defesas3}、{gols}，{jogos} 场零封"
+
+#: scripts/core/career_close.gd:31 scripts/core/tournament.gd:809 scripts/match/match_summary.gd:163
+msgid "{n} defesa"
+msgstr "{n} 次扑救"
+
+#: scripts/core/career_close.gd:31 scripts/screens/career_menus.gd:689
+msgid "{n} gol sofrido"
+msgstr "{n} 个失球"
+
+#: scripts/core/career_close.gd:31 scripts/core/career_close.gd:41 scripts/core/career_close.gd:44
+msgid "{n} jogo"
+msgstr "{n} 场"
+
+#: scripts/core/career_close.gd:33
+msgid ", com {gols3} e {assistencias}"
+msgstr "，打进 {gols3}，助攻 {assistencias}"
+
+#: scripts/core/career_close.gd:33 scripts/core/career_close.gd:41 scripts/core/career_close.gd:44
+msgid "{n} gol"
+msgstr "{n} 球"
+
+#: scripts/core/career_close.gd:33 scripts/core/tournament.gd:776 scripts/match/match_summary.gd:169
+msgid "{n} assistência"
+msgstr "{n} 次助攻"
+
+#: scripts/core/career_close.gd:35
+msgid ". Nota média {season_rating}"
+msgstr "。平均评分 {season_rating}"
+
+#: scripts/core/career_close.gd:37
+msgid ". Ficou no banco em {banco}"
+msgstr "。{banco} 场坐替补席"
+
+#: scripts/core/career_close.gd:41
+msgid "Pela seleção: {jogos}{sel_gols}."
+msgstr "国家队：{jogos}{sel_gols}。"
+
+#: scripts/core/career_close.gd:44
+msgid "Pela seleção de base: {jogos}{base_gols}."
+msgstr "青年国家队：{jogos}{base_gols}。"
+
+#: scripts/core/career_close.gd:52 scripts/core/career_close.gd:76
+msgid "campeão "
+msgstr "冠军 "
+
+#: scripts/core/career_close.gd:54
+msgid "acesso para a {div_name}"
+msgstr "升入{div_name}"
+
+#: scripts/core/career_close.gd:60
+msgid "artilheiro da {my_league}, com {goals} gols"
+msgstr "{my_league}最佳射手，打进 {goals} 球"
+
+#: scripts/core/career_close.gd:67
+msgid "melhor defesa da {my_league}"
+msgstr "{my_league}最佳防守"
+
+#: scripts/core/career_close.gd:69
+msgid "destaque da temporada, nota média acima de {real}"
+msgstr "赛季最佳球员，平均评分超过 {real}"
+
+#: scripts/core/career_close.gd:71
+msgid "experiência de jovem: jogou {games} partidas"
+msgstr "年轻球员经验：出场 {games} 场"
+
+#: scripts/core/career_close.gd:74
+msgid "cumpriu {metas} metas nas partidas"
+msgstr "完成 {metas} 项比赛目标"
+
+#: scripts/core/career_close.gd:80 scripts/screens/career_menus.gd:1003
+msgid "Conquistas: {lista}."
+msgstr "成就：{lista}。"
+
+#: scripts/core/career_close.gd:83
+msgid "Você ganhou {pontos} de habilidade para distribuir."
+msgstr "你获得 {pontos} 点能力值可分配。"
+
+#: scripts/core/career_close.gd:83 scripts/core/tournament.gd:823 scripts/net/lobby_ranking.gd:86
+msgid "{n} ponto"
+msgstr "{n} 点"
+
+#: scripts/core/career_close.gd:85
+msgid "Você já está no máximo de {num} pontos."
+msgstr "你已达到 {num} 点上限。"
+
+#: scripts/core/career_close.gd:91
+msgid "Salários da temporada: {paid}{cut}. No banco você tem {money}."
+msgstr "本赛季薪水：{paid}{cut}。账户余额 {money}。"
+
+#: scripts/core/career_close.gd:91
+msgid ", menos {valor} do empresário"
+msgstr "，扣除经纪人 {valor}"
+
+#: scripts/core/career_close.gd:97
+msgid "Patrocínios do assessor de imprensa: {sponsor}."
+msgstr "新闻官谈下的赞助：{sponsor}。"
+
+#: scripts/core/career_close.gd:102
+msgid "Recorde da carreira: {goals_season} gols numa temporada!"
+msgstr "生涯纪录：单赛季 {goals_season} 球！"
+
+#: scripts/core/career_close.gd:106
+msgid "Recorde da carreira: {clean_season} jogos sem sofrer gol numa temporada!"
+msgstr "生涯纪录：单赛季 {clean_season} 场零封！"
+
+#: scripts/core/career_close.gd:116
+msgid "Você fez {age} anos."
+msgstr "你 {age} 岁了。"
+
+#: scripts/core/career_close.gd:124
+msgid "A idade pesou: você perdeu um ponto de {lost}."
+msgstr "年龄影响显现：{lost} 下降 1 点。"
+
+#: scripts/core/career_close.gd:129
+msgid "Com {age} anos, chegou a hora de pendurar as chuteiras. A carreira acabou."
+msgstr "{age} 岁，到了挂靴的时候。生涯结束。"
+
+#: scripts/core/career_close.gd:140
+msgid "Seu contrato acabou. {club_name} quer renovar: {salary} por mês, {temporadas}."
+msgstr "合同到期。{club_name} 希望续约：月薪 {salary}，{temporadas}。"
+
+#: scripts/core/career_close.gd:142
+msgid "Seu contrato acabou e {club_name} não quis renovar. Escolha uma das propostas."
+msgstr "合同到期，{club_name} 不愿续约。请从报价中选择一个。"
+
+#: scripts/core/career_close.gd:144
+msgid "Você ainda tem {temporadas} de contrato com {club_name}."
+msgstr "你与{club_name}还有 {temporadas}合同。"
+
+#: scripts/core/career_close.gd:146
+msgid "A janela de transferências abriu: {propostas}{abroad}."
+msgstr "转会窗口开启：{propostas}{abroad}。"
+
+#: scripts/core/career_close.gd:146 scripts/core/career_extras.gd:542 scripts/screens/career_menus.gd:273
+msgid "{n} proposta"
+msgstr "{n} 份报价"
+
+#: scripts/core/career_close.gd:146
+msgid ", {n} de fora"
+msgstr "，其中 {n} 份来自国外"
+
+#: scripts/core/career_close.gd:148
+msgid "Se quiser, já pode encerrar a carreira."
+msgstr "如果愿意，现在就可以结束生涯。"
+
+#: scripts/core/career_close.gd:168
+msgid "Artilheiro da {league}: {player}, do {team}, com {goals} gols."
+msgstr "{league}最佳射手：{team}的{player}，打进 {goals} 球。"
+
+#: scripts/core/career_close.gd:171
+msgid "Craque da {league}: você!"
+msgstr "{league}最佳球员：你！"
+
+#: scripts/core/career_close.gd:172
+msgid "craque da {league}"
+msgstr "{league}最佳球员"
+
+#: scripts/core/career_close.gd:173
+msgid "Craque da {league}"
+msgstr "{league}最佳球员"
+
+#: scripts/core/career_close.gd:177
+msgid "Craque da {league}: {player}, do campeão {champ}."
+msgstr "{league}最佳球员：冠军{champ}的{player}。"
+
+#: scripts/core/career_close.gd:179
+msgid "Você está na seleção do campeonato."
+msgstr "你入选了赛事最佳阵容。"
+
+#: scripts/core/career_close.gd:180
+msgid "Seleção da {league}"
+msgstr "{league}最佳阵容"
+
+#: scripts/core/career_close.gd:207
+msgid "{ball}: você é o melhor jogador do mundo!"
+msgstr "{ball}：你是世界最佳球员！"
+
+#: scripts/core/career_close.gd:211
+msgid "{premio}: {nome}, do {time}."
+msgstr "{premio}：{time}的{nome}。"
+
+#: scripts/core/career_close.gd:214
+msgid " Você ficou em {k}º."
+msgstr " 你排名第 {k}。"
+
+#: scripts/core/career_close.gd:215
+msgid "{lugar}º na {premio}"
+msgstr "{premio}第 {lugar} 名"
+
+#: scripts/core/career_close.gd:234
+msgid "melhor goleiro da {league}"
+msgstr "{league}最佳门将"
+
+#: scripts/core/career_close.gd:236
+msgid "Melhor goleiro da {league}: você!"
+msgstr "{league}最佳门将：你！"
+
+#: scripts/core/career_close.gd:240
+msgid "Melhor goleiro da {league}: o do {best_team}, a melhor defesa."
+msgstr "{league}最佳门将：最佳防守{best_team}的门将。"
+
+#: scripts/core/career_close.gd:244
+msgid "{glove}: você é o melhor goleiro do mundo!"
+msgstr "{glove}：你是世界最佳门将！"
+
+#: scripts/core/career_close.gd:251
+msgid "{glove}: o goleiro do {champ}, campeão da Europa."
+msgstr "{glove}：欧洲冠军{champ}的门将。"
+
+#: scripts/core/career_close.gd:268
+msgid "{name}: {short} campeã."
+msgstr "{name}：{short}夺冠。"
+
+#: scripts/core/career_close.gd:270
+msgid "{time} parou {onde}."
+msgstr "{time}止步{onde}。"
+
+#: scripts/core/career_close.gd:274
+msgid "{short} se classificou para a Copa do Mundo"
+msgstr "{short}晋级世界杯"
+
+#: scripts/core/career_close.gd:275
+msgid "{short} ficou fora da Copa do Mundo"
+msgstr "{short}无缘世界杯"
+
+#: scripts/core/career_close.gd:287 scripts/screens/cup_menus.gd:426
+msgid "na fase: {fase}"
+msgstr "止步{fase}"
+
+#: scripts/core/career_close.gd:289 scripts/match/duel.gd:79
+msgid "cedo"
+msgstr "较早阶段"
+
+#: scripts/core/career_close.gd:322
+msgid "habilidade, dos que estavam livres"
+msgstr "能力，从自由身中选"
+
+#: scripts/core/career_extras.gd:12
+msgid "preparador físico"
+msgstr "体能教练"
+
+#: scripts/core/career_extras.gd:12
+msgid "empresário"
+msgstr "经纪人"
+
+#: scripts/core/career_extras.gd:13
+msgid "preparador de habilidade"
+msgstr "技术教练"
+
+#: scripts/core/career_extras.gd:13
+msgid "analista de vídeo"
+msgstr "录像分析师"
+
+#: scripts/core/career_extras.gd:13
+msgid "psicólogo"
+msgstr "心理师"
+
+#: scripts/core/career_extras.gd:14
+msgid "assessor de imprensa"
+msgstr "新闻官"
+
+#: scripts/core/career_extras.gd:16
+msgid "Fisioterapeuta particular: lesões pela metade e mais curtas"
+msgstr "私人理疗师：伤病时间减半且更短"
+
+#: scripts/core/career_extras.gd:17
+msgid "Preparador físico: cansa 30 por cento menos nas partidas seguidas, e a idade tira pontos com metade da chance"
+msgstr "体能教练：连续比赛疲劳减少 30%，年龄扣点时概率减半"
+
+#: scripts/core/career_extras.gd:18
+msgid "Empresário: uma proposta a mais em cada janela, clubes de fora te contratam com um ponto a menos e salários 10 por cento maiores"
+msgstr "经纪人：每个转会窗口多一份报价，国外俱乐部签你的门槛降低 1 点，薪水高 10%"
+
+#: scripts/core/career_extras.gd:19
+msgid "Preparador de habilidade: um ponto a mais, durante as partidas, na habilidade que você escolher, até o máximo de 3. Não fica na ficha"
+msgstr "技术教练：比赛中你选择的能力 +1，最多 3 点。不计入档案"
+
+#: scripts/core/career_extras.gd:20
+msgid "Analista de vídeo: antes de cada partida, avisa como o adversário joga: o esquema, o melhor jogador e o goleiro"
+msgstr "录像分析师：每场比赛前告知对手打法：阵型、最佳球员和门将"
+
+#: scripts/core/career_extras.gd:21
+msgid "Psicólogo: depois de uma derrota ou de uma partida ruim, a sua forma cai bem menos e volta mais rápido"
+msgstr "心理师：输球或表现不佳后状态下降更少，恢复更快"
+
+#: scripts/core/career_extras.gd:22
+msgid "Nutricionista: o fôlego gasta 12 por cento menos nas partidas, e o cansaço sobe menos"
+msgstr "营养师：比赛中体能消耗减少 12%，疲劳增长更慢"
+
+#: scripts/core/career_extras.gd:23
+msgid "Assessor de imprensa: patrocínio no fim de cada temporada e mais reputação"
+msgstr "新闻官：每赛季末获得赞助，声望更高"
+
+#: scripts/core/career_extras.gd:24
+msgid "Advogado: salários 10 por cento maiores nas propostas e bônus de cláusula 50 por cento maiores"
+msgstr "律师：报价薪水高 10%，条款奖金高 50%"
+
+#: scripts/core/career_extras.gd:25
+msgid "Olheiro: clubes mais fortes olham para você (um ponto a mais) e vem uma proposta a mais por janela"
+msgstr "球探：更强的俱乐部会关注你（门槛降 1 点），每窗口多一份报价"
+
+#: scripts/core/career_extras.gd:50
+msgid "Dinheiro curto: o serviço custa {fee} por temporada e você tem {money}."
+msgstr "资金不足：该服务每赛季 {fee}，你只有 {money}。"
+
+#: scripts/core/career_extras.gd:54
+msgid "Contratado. {resto}"
+msgstr "已聘用。{resto}"
+
+#: scripts/core/career_extras.gd:54
+msgid "Ele fica com {real} por cento do seu salário."
+msgstr "他抽取你薪水的 {real}%。"
+
+#: scripts/core/career_extras.gd:55
+msgid "Pago: {fee}. No banco ficam {money}."
+msgstr "已支付 {fee}。账户余额 {money}。"
+
+#: scripts/core/career_extras.gd:63
+msgid "Dispensado. Não paga mais a partir da próxima temporada."
+msgstr "已解约。下赛季起不再支付。"
+
+#: scripts/core/career_extras.gd:74
+msgid "Sem dinheiro para pagar o {id}: ele saiu."
+msgstr "没钱支付{id}：他已离开。"
+
+#: scripts/core/career_extras.gd:109
+msgid "Você é o novo capitão do {club_name}!"
+msgstr "你成为{club_name}的新队长！"
+
+#: scripts/core/career_extras.gd:113
+msgid "Você é o novo capitão da seleção {my_nation}!"
+msgstr "你成为{my_nation}国家队的新队长！"
+
+#: scripts/core/career_extras.gd:252
+msgid "{texto}, bônus de {bonus}"
+msgstr "{texto}，奖金 {bonus}"
+
+#: scripts/core/career_extras.gd:253
+msgid "Metas: {lista}."
+msgstr "目标：{lista}。"
+
+#: scripts/core/career_extras.gd:269
+msgid "Metas: {done} de {list} cumpridas"
+msgstr "目标：完成 {done}/{list}"
+
+#: scripts/core/career_extras.gd:270
+msgid ", bônus de {bonus}"
+msgstr "，奖金 {bonus}"
+
+#: scripts/core/career_extras.gd:270
+msgid ", sem bônus"
+msgstr "，无奖金"
+
+#: scripts/core/career_extras.gd:273
+msgid "Cumpridas: {lista}."
+msgstr "已完成：{lista}。"
+
+#: scripts/core/career_extras.gd:275
+msgid "Faltaram: {lista}."
+msgstr "未完成：{lista}。"
+
+#: scripts/core/career_extras.gd:308
+msgid "um astro"
+msgstr "球星"
+
+#: scripts/core/career_extras.gd:313
+msgid "pouco conhecido"
+msgstr "鲜为人知"
+
+#: scripts/core/career_extras.gd:320 scripts/core/career_extras.gd:334
+msgid "em grande fase"
+msgstr "状态火热"
+
+#: scripts/core/career_extras.gd:321 scripts/core/career_extras.gd:332
+msgid "numa má fase"
+msgstr "状态低迷"
+
+#: scripts/core/career_extras.gd:333
+msgid " Sua forma caiu: você está numa má fase."
+msgstr " 你的状态下滑：目前状态低迷。"
+
+#: scripts/core/career_extras.gd:335
+msgid " Você está em grande fase!"
+msgstr " 你状态火热！"
+
+#: scripts/core/career_extras.gd:382
+msgid "Cláusula do contrato cumprida: {texto}. Bônus de {bonus}."
+msgstr "合同条款达成：{texto}。奖金 {bonus}。"
+
+#: scripts/core/career_extras.gd:383
+msgid "Cláusula do contrato não cumprida: {texto}."
+msgstr "合同条款未达成：{texto}。"
+
+#: scripts/core/career_extras.gd:401
+msgid "Você já chama atenção: o adversário joga mais firme em cima de você."
+msgstr "你已引起注意：对手对你防守更凶。"
+
+#: scripts/core/career_extras.gd:403
+msgid "Os adversários te conhecem: marcação dupla, dois jogadores em cima de quem está com a bola."
+msgstr "对手熟悉你了：双人盯防，两人逼抢持球者。"
+
+#: scripts/core/career_extras.gd:405
+msgid "Você é a estrela: marcação dupla, carrinhos duros e o adversário no nível difícil."
+msgstr "你是球星：双人盯防、凶狠滑铲，对手以困难难度出战。"
+
+#: scripts/core/career_extras.gd:406
+msgid "Os adversários ainda não dão atenção especial a você."
+msgstr "对手还没有特别盯防你。"
+
+#: scripts/core/career_extras.gd:441
+msgid "Análise: {short} joga no {nome}, estilo {style}. O melhor deles é {name}, com {pontos} pontos ({pontos2}). O goleiro é do tipo {nome2}."
+msgstr "分析：{short}效力于{nome}，{style}风格。最强球员是{name}，{pontos} 分（{pontos2}）。门将类型为{nome2}。"
+
+#: scripts/core/career_extras.gd:463
+msgid " Você se machucou: fica fora de {partidas}."
+msgstr " 你受伤了：缺阵 {partidas}。"
+
+#: scripts/core/career_extras.gd:477
+msgid "muito cansado"
+msgstr "非常疲劳"
+
+#: scripts/core/career_extras.gd:480
+msgid "um pouco cansado"
+msgstr "有些疲劳"
+
+#: scripts/core/career_extras.gd:492
+msgid " A melhor nota da sua carreira!"
+msgstr " 你生涯最高评分！"
+
+#: scripts/core/career_extras.gd:498
+msgid " Recorde da carreira: {saves} defesas numa partida!"
+msgstr " 生涯纪录：单场 {saves} 次扑救！"
+
+#: scripts/core/career_extras.gd:504
+msgid " Recorde: {invicto} jogos seguidos sem sofrer gol!"
+msgstr " 纪录：连续 {invicto} 场零封！"
+
+#: scripts/core/career_extras.gd:510
+msgid " Recorde da carreira: {goals} gols numa partida!"
+msgstr " 生涯纪录：单场 {goals} 球！"
+
+#: scripts/core/career_extras.gd:515
+msgid " Recorde: {sequencia} jogos seguidos marcando!"
+msgstr " 纪录：连续 {sequencia} 场进球！"
+
+#: scripts/core/career_extras.gd:530
+msgid " A janela do meio da temporada fechou."
+msgstr " 赛季中期转会窗口已关闭。"
+
+#: scripts/core/career_extras.gd:542
+msgid " A janela do meio da temporada abriu: {propostas}. Elas ficam na central até a {valor}."
+msgstr " 赛季中期转会窗口开启：{propostas}。报价保留至{valor}。"
+
+#: scripts/core/career_extras.gd:542
+msgid "rodada {n} das ligas"
+msgstr "联赛第 {n} 轮"
+
+#: scripts/core/career_extras.gd:570
+msgid "Contrato assinado com o {club_name}, no meio da temporada! {salary} por mês, {temporadas}. A primeira metade do salário do clube antigo já está no banco."
+msgstr "赛季中期与{club_name}签约！月薪 {salary}，{temporadas}。原俱乐部前半赛季薪水已到账。"
+
+#: scripts/core/career_nations.gd:213 scripts/core/career_nations.gd:213
+msgid "{name} Sub-20"
+msgstr "{name} U20"
+
+#: scripts/core/career_nations.gd:214 scripts/core/career_nations.gd:214
+msgid "{name} Olímpico"
+msgstr "{name} 国奥"
+
+#: scripts/core/career_player.gd:59
+msgid "No {nome} você joga de {kind}"
+msgstr "在{nome}你踢{kind}"
+
+#: scripts/core/career_player.gd:64
+msgid " É a sua posição secundária"
+msgstr " 这是你的副位置"
+
+#: scripts/core/career_player.gd:64
+msgid ", em que você rende um pouco menos."
+msgstr "，在该位置你的表现略差。"
+
+#: scripts/core/career_player.gd:66
+msgid " Fica fora das suas duas posições"
+msgstr " 不属于你的两个位置"
+
+#: scripts/core/career_player.gd:66
+msgid ", em que você rende menos."
+msgstr "，在该位置你表现更差。"
+
+#: scripts/core/career_player.gd:81
+msgid "Nesta partida o seu papel muda. {human}"
+msgstr "本场比赛你的角色有变化。{human}"
+
+#: scripts/core/career_player.gd:86
+msgid "{player}; secundária: {player2}"
+msgstr "{player}；副位置：{player2}"
+
+#: scripts/core/career_player.gd:298
+msgid "em alta pelos gols"
+msgstr "因进球而走红"
+
+#: scripts/core/career_player.gd:299
+msgid "em alta pelas boas notas"
+msgstr "因高分而走红"
+
+#: scripts/core/career_player.gd:299
+msgid "em alta porque você joga sempre"
+msgstr "因稳定出场而走红"
+
+#: scripts/core/career_player.gd:301
+msgid "em baixa porque você joga pouco"
+msgstr "因出场少而低迷"
+
+#: scripts/core/career_player.gd:302
+msgid "em baixa pelas notas"
+msgstr "因评分低而低迷"
+
+#: scripts/core/career_season.gd:295
+msgid "seleção"
+msgstr "国家队"
+
+#: scripts/core/career_season.gd:299
+msgid "sem liga"
+msgstr "无联赛"
+
+#: scripts/core/career_season.gd:354
+msgid "Continuar a carreira"
+msgstr "继续生涯"
+
+#: scripts/core/career_season.gd:359
+msgid " Você é reserva, mas o técnico te escalou hoje."
+msgstr " 你是替补，但教练今天让你首发。"
+
+#: scripts/core/career_season.gd:361
+msgid " Você é o capitão."
+msgstr " 你是队长。"
+
+#: scripts/core/career_season.gd:365
+msgid " Você está cansado: começa com menos fôlego."
+msgstr " 你很疲劳：开局体能较少。"
+
+#: scripts/core/career_season.gd:370
+msgid " Treino especial em {key}."
+msgstr " 专项训练：{key}。"
+
+#: scripts/core/career_season.gd:378
+msgid " Você está numa má fase: um ponto a menos em {best}."
+msgstr " 你状态低迷：{best} 减 1 点。"
+
+#: scripts/core/career_season.gd:451
+msgid " Sua nota: {n}."
+msgstr " 你的评分：{n}。"
+
+#: scripts/core/career_season.gd:481
+msgid "Você ficou no banco. "
+msgstr "你坐在替补席。 "
+
+#: scripts/core/career_season.gd:483
+msgid "Você está lesionado e ficou fora. "
+msgstr "你受伤缺阵。 "
+
+#: scripts/core/career_season.gd:485
+msgid "O técnico te poupou: você estava muito cansado. "
+msgstr "教练让你轮休：你太疲劳了。 "
+
+#: scripts/core/career_season.gd:489
+msgid " Você está recuperado."
+msgstr " 你已伤愈。"
+
+#: scripts/core/career_season.gd:489
+msgid " Faltam {partidas} para você voltar."
+msgstr " 还需 {partidas} 才能复出。"
+
+#: scripts/core/career_season.gd:516
+msgid "{n} rodada sem você em campo, sorteada."
+msgstr "第 {n} 轮你未上场，随机产生。"
+
+#: scripts/core/career_season.gd:518
+msgid " Você foi convocado: {short}!"
+msgstr " 你被征召：{short}！"
+
+#: scripts/core/career_season.gd:549
+msgid "A seleção"
+msgstr "国家队"
+
+#: scripts/core/career_season.gd:549 scripts/screens/cup_menus.gd:68 scripts/screens/cup_menus.gd:298
+msgid "Seu time"
+msgstr "你的球队"
+
+#: scripts/core/career_season.gd:550
+msgid "Empate com {opp}, {mine} a {theirs}."
+msgstr "与{opp}战平，{mine} 比 {theirs}。"
+
+#: scripts/core/career_season.gd:552
+msgid "perdeu para"
+msgstr "输给了"
+
+#: scripts/core/career_season.gd:557
+msgid "Nos pênaltis, {quem} passou, {a} a {b}."
+msgstr "点球大战，{quem}晋级，{a} 比 {b}。"
+
+#: scripts/core/career_season.gd:557
+msgid "Nos pênaltis, {quem} caiu, {a} a {b}."
+msgstr "点球大战，{quem}出局，{a} 比 {b}。"
+
+#: scripts/core/career_season.gd:613
+msgid "Fora: {nomes}."
+msgstr "缺阵：{nomes}。"
+
+#: scripts/core/career_season.gd:621
+msgid " Campeão {t}!"
+msgstr " {t}冠军！"
+
+#: scripts/core/career_season.gd:638
+msgid " A temporada acabou. Feche a temporada para ver o resumo e as propostas."
+msgstr " 赛季结束。结束赛季以查看总结和报价。"
+
+#: scripts/core/career_world.gd:69
+msgid "Copa de {name}"
+msgstr "{name}杯"
+
+#: scripts/core/career_world.gd:71
+msgid "Supercopa de {name}"
+msgstr "{name}超级杯"
+
+#: scripts/core/career_world.gd:75
+msgid "Atlético {name} {k}"
+msgstr "竞技{name} {k}"
+
+#: scripts/core/career_world.gd:224
+msgid " Júnior"
+msgstr " 儒尼奥尔"
+
+#: scripts/core/career_world.gd:224
+msgid " Neto"
+msgstr " 内图"
+
+#: scripts/core/career_world.gd:224
+msgid " Filho"
+msgstr " 菲略"
+
+#: scripts/core/career_world.gd:438
+msgid "{my_nation} está na Copa do Mundo do ano que vem!"
+msgstr "{my_nation}晋级明年的世界杯！"
+
+#: scripts/core/career_world.gd:444
+msgid "Sobem para a {div_name}: {short}. Caem para a {div_name2}: {short2}."
+msgstr "升入{div_name}：{short}。降入{div_name2}：{short2}。"
+
+#: scripts/core/career_world.gd:446
+msgid "Seu clube subiu!"
+msgstr "你的俱乐部升级了！"
+
+#: scripts/core/career_world.gd:448
+msgid "Seu clube caiu para a {div_name}."
+msgstr "你的俱乐部降入{div_name}。"
+
+#: scripts/core/controls.gd:14
+msgid "Andar para cima (para o ataque)"
+msgstr "向上移动（朝进攻方向）"
+
+#: scripts/core/controls.gd:15
+msgid "Andar para baixo"
+msgstr "向下移动"
+
+#: scripts/core/controls.gd:16
+msgid "Andar para a esquerda"
+msgstr "向左移动"
+
+#: scripts/core/controls.gd:17
+msgid "Andar para a direita"
+msgstr "向右移动"
+
+#: scripts/core/controls.gd:18
+msgid "Correr"
+msgstr "奔跑"
+
+#: scripts/core/controls.gd:19
+msgid "Chutar, desarmar e defender (segurar)"
+msgstr "射门、抢断和防守（按住）"
+
+#: scripts/core/controls.gd:20
+msgid "Driblar, bote, pular carrinho, sair nos pés e, segurando, carrinho"
+msgstr "盘带、上抢、跳过滑铲、出击封堵，按住则滑铲"
+
+#: scripts/core/controls.gd:21 scripts/core/features.gd:26
+msgid "Passar, cruzar (segurando) ou pedir a bola"
+msgstr "传球、传中（按住）或要球"
+
+#: scripts/core/controls.gd:22
+msgid "Escolher aliado à frente de você (só entre os que estão à frente)"
+msgstr "选择身前的队友（仅限身前的球员）"
+
+#: scripts/core/controls.gd:23
+msgid "Escolher aliado atrás de você (só entre os que estão atrás)"
+msgstr "选择身后的队友（仅限身后的球员）"
+
+#: scripts/core/controls.gd:24
+msgid "Onde está a bola"
+msgstr "球在哪里"
+
+#: scripts/core/controls.gd:25
+msgid "Sua posição"
+msgstr "你的位置"
+
+#: scripts/core/controls.gd:26
+msgid "Onde está o goleiro adversário"
+msgstr "对方门将在哪里"
+
+#: scripts/core/controls.gd:27
+msgid "Onde está o adversário"
+msgstr "对手在哪里"
+
+#: scripts/core/controls.gd:28
+msgid "Seu fôlego"
+msgstr "你的体能"
+
+#: scripts/core/controls.gd:29
+msgid "Placar e tempo"
+msgstr "比分与时间"
+
+#: scripts/core/controls.gd:30
+msgid "Repetir a última fala"
+msgstr "重读上一句"
+
+#: scripts/core/controls.gd:31
+msgid "Ajuda"
+msgstr "帮助"
+
+#: scripts/core/controls.gd:32 scripts/screens/training_screen.gd:539
+msgid "Pausa"
+msgstr "暂停"
+
+#: scripts/core/controls.gd:33
+msgid "Marcar pronto, na sala do online"
+msgstr "在联机房间中标记准备"
+
+#: scripts/core/controls.gd:34
+msgid "Mensagens do online: categoria anterior"
+msgstr "联机消息：上一类别"
+
+#: scripts/core/controls.gd:35
+msgid "Mensagens do online: próxima categoria"
+msgstr "联机消息：下一类别"
+
+#: scripts/core/controls.gd:36
+msgid "Mensagens do online: ações da mensagem lida"
+msgstr "联机消息：当前消息的操作"
+
+#: scripts/core/controls.gd:37
+msgid "Quem está aqui, no online"
+msgstr "联机中谁在这里"
+
+#: scripts/core/controls.gd:38
+msgid "Abrir a caixa de mensagem do online"
+msgstr "打开联机消息框"
+
+#: scripts/core/controls.gd:39
+msgid "Mensagens do online: a anterior, e com Shift a mais antiga"
+msgstr "联机消息：上一条，按住 Shift 到最早一条"
+
+#: scripts/core/controls.gd:40
+msgid "Mensagens do online: a seguinte, e com Shift a mais nova"
+msgstr "联机消息：下一条，按住 Shift 到最新一条"
+
+#: scripts/core/controls.gd:41
+msgid "Abrir as Opções em qualquer tela"
+msgstr "在任何界面打开设置"
+
+#: scripts/core/controls.gd:42
+msgid "Ouvir o ping do online"
+msgstr "播报联机延迟"
+
+#: scripts/core/controls.gd:43
+msgid "Tela cheia ou janela"
+msgstr "全屏或窗口"
+
+#: scripts/core/controls.gd:44
+msgid "Servidor: abrir a administração"
+msgstr "服务器：打开管理"
+
+#: scripts/core/controls.gd:45
+msgid "Servidor: abrir os seus amigos"
+msgstr "服务器：打开好友"
+
+#: scripts/core/controls.gd:46
+msgid "Servidor: abrir os jogadores online"
+msgstr "服务器：打开在线玩家"
+
+#: scripts/core/controls.gd:47
+msgid "Espectador ou expulso: trocar o time que assiste"
+msgstr "观战或被罚下：切换观战球队"
+
+#: scripts/core/controls.gd:48
+msgid "Espectador ou expulso: trocar a visão (do jogador, aérea, lateral)"
+msgstr "观战或被罚下：切换视角（球员、俯视、转播）"
+
+#: scripts/core/controls.gd:80
+msgid "seta para cima"
+msgstr "上方向键"
+
+#: scripts/core/controls.gd:80
+msgid "seta para baixo"
+msgstr "下方向键"
+
+#: scripts/core/controls.gd:80
+msgid "seta para a esquerda"
+msgstr "左方向键"
+
+#: scripts/core/controls.gd:80
+msgid "seta para a direita"
+msgstr "右方向键"
+
+#: scripts/core/controls.gd:81
+msgid "Espaço"
+msgstr "空格"
+
+#: scripts/core/controls.gd:81
+msgid "Shift"
+msgstr "Shift"
+
+#: scripts/core/controls.gd:81
+msgid "Control"
+msgstr "Ctrl"
+
+#: scripts/core/controls.gd:81
+msgid "Alt"
+msgstr "Alt"
+
+#: scripts/core/controls.gd:81
+msgid "Tab"
+msgstr "Tab"
+
+#: scripts/core/controls.gd:81
+msgid "Escape"
+msgstr "Escape"
+
+#: scripts/core/controls.gd:82
+msgid "Enter"
+msgstr "回车"
+
+#: scripts/core/controls.gd:82
+msgid "Backspace"
+msgstr "退格"
+
+#: scripts/core/controls.gd:82
+msgid "Caps Lock"
+msgstr "大写锁定"
+
+#: scripts/core/controls.gd:83
+msgid "primeira tecla ao lado do P"
+msgstr "P 键右边的第一个键"
+
+#: scripts/core/controls.gd:83
+msgid "segunda tecla ao lado do P"
+msgstr "P 键右边的第二个键"
+
+#: scripts/core/controls.gd:83 scripts/ui/text_field_voice.gd:9
+msgid "ponto e vírgula"
+msgstr "分号"
+
+#: scripts/core/controls.gd:84 scripts/ui/text_field_voice.gd:9
+msgid "vírgula"
+msgstr "逗号"
+
+#: scripts/core/controls.gd:87
+msgid "A"
+msgstr "A"
+
+#: scripts/core/controls.gd:87
+msgid "B"
+msgstr "B"
+
+#: scripts/core/controls.gd:87
+msgid "X"
+msgstr "X"
+
+#: scripts/core/controls.gd:87
+msgid "Y"
+msgstr "Y"
+
+#: scripts/core/controls.gd:88
+msgid "LB"
+msgstr "LB"
+
+#: scripts/core/controls.gd:88
+msgid "RB"
+msgstr "RB"
+
+#: scripts/core/controls.gd:88
+msgid "Back"
+msgstr "Back"
+
+#: scripts/core/controls.gd:88
+msgid "Start"
+msgstr "Start"
+
+#: scripts/core/controls.gd:89
+msgid "apertar o analógico esquerdo"
+msgstr "按下左摇杆"
+
+#: scripts/core/controls.gd:89
+msgid "apertar o analógico direito"
+msgstr "按下右摇杆"
+
+#: scripts/core/controls.gd:90
+msgid "direcional para cima"
+msgstr "十字键上"
+
+#: scripts/core/controls.gd:90
+msgid "direcional para baixo"
+msgstr "十字键下"
+
+#: scripts/core/controls.gd:91
+msgid "direcional para a esquerda"
+msgstr "十字键左"
+
+#: scripts/core/controls.gd:91
+msgid "direcional para a direita"
+msgstr "十字键右"
+
+#: scripts/core/controls.gd:239
+msgid "tecla {n}"
+msgstr "按键 {n}"
+
+#: scripts/core/controls.gd:244
+msgid "botão {n}"
+msgstr "按钮 {n}"
+
+#: scripts/core/controls.gd:249
+msgid "gatilho esquerdo"
+msgstr "左扳机"
+
+#: scripts/core/controls.gd:251
+msgid "gatilho direito"
+msgstr "右扳机"
+
+#: scripts/core/controls.gd:253
+msgid "analógico esquerdo para a direita"
+msgstr "左摇杆向右"
+
+#: scripts/core/controls.gd:253
+msgid "analógico esquerdo para a esquerda"
+msgstr "左摇杆向左"
+
+#: scripts/core/controls.gd:255
+msgid "analógico esquerdo para baixo"
+msgstr "左摇杆向下"
+
+#: scripts/core/controls.gd:255
+msgid "analógico esquerdo para cima"
+msgstr "左摇杆向上"
+
+#: scripts/core/controls.gd:257
+msgid "analógico direito para a direita"
+msgstr "右摇杆向右"
+
+#: scripts/core/controls.gd:257
+msgid "analógico direito para a esquerda"
+msgstr "右摇杆向左"
+
+#: scripts/core/controls.gd:259
+msgid "analógico direito para baixo"
+msgstr "右摇杆向下"
+
+#: scripts/core/controls.gd:259
+msgid "analógico direito para cima"
+msgstr "右摇杆向上"
+
+#: scripts/core/controls.gd:260
+msgid "eixo {n}"
+msgstr "轴 {n}"
+
+#: scripts/core/controls.gd:268
+msgid "nenhum botão"
+msgstr "无按钮"
+
+#: scripts/core/controls.gd:268
+msgid "nenhuma tecla"
+msgstr "无按键"
+
+#: scripts/core/controls.gd:269
+msgid "{acao}, {entradas}"
+msgstr "{acao}，{entradas}"
+
+#: scripts/core/controls.gd:270 scripts/core/controls.gd:352
+msgid "ou"
+msgstr "或"
+
+#: scripts/core/controls.gd:314
+msgid "Cancelado. {atual}"
+msgstr "已取消。{atual}"
+
+#: scripts/core/controls.gd:327
+msgid "{acao} agora é {tecla}."
+msgstr "{acao}现在是{tecla}。"
+
+#: scripts/core/controls.gd:329
+msgid "Essa tecla era de {outra}, que ficou com {resto}."
+msgstr "这个键原属{outra}，已改为{resto}。"
+
+#: scripts/core/controls.gd:342
+msgid "{acao} no controle agora é {botao}."
+msgstr "{acao}的手柄按钮现在是{botao}。"
+
+#: scripts/core/controls.gd:344
+msgid "Esse botão era de {outra}, que ficou com {resto}."
+msgstr "这个按钮原属{outra}，已改为{resto}。"
+
+#: scripts/core/controls.gd:351
+msgid "nada; defina outra depois"
+msgstr "无；稍后再设置"
+
+#: scripts/core/controls.gd:351
+msgid "nada no controle"
+msgstr "手柄上无"
+
+#: scripts/core/skills.gd:15 scripts/screens/tutorial.gd:65 scripts/ui/sound_glossary.gd:61
+msgid "Drible"
+msgstr "盘带"
+
+#: scripts/core/skills.gd:15
+msgid "Marcação"
+msgstr "防守"
+
+#: scripts/core/skills.gd:15
+msgid "Finalização"
+msgstr "射门"
+
+#: scripts/core/skills.gd:15
+msgid "Passe"
+msgstr "传球"
+
+#: scripts/core/skills.gd:15
+msgid "Pique"
+msgstr "冲刺"
+
+#: scripts/core/skills.gd:16
+msgid "Reposição"
+msgstr "发球"
+
+#: scripts/core/skills.gd:16
+msgid "Impulsão"
+msgstr "弹跳"
+
+#: scripts/core/skills.gd:16
+msgid "Elasticidade"
+msgstr "柔韧"
+
+#: scripts/core/skills.gd:16
+msgid "Firmeza"
+msgstr "稳健"
+
+#: scripts/core/skills.gd:17
+msgid "Força"
+msgstr "力量"
+
+#: scripts/core/skills.gd:21
+msgid "no duelo, atacando: janela do drible maior, e desempata contra a marcação"
+msgstr "对抗进攻时：盘带判定窗口更大，与防守对抗时占优"
+
+#: scripts/core/skills.gd:22
+msgid "no duelo, defendendo: janela do bote maior, e desempata contra o drible"
+msgstr "对抗防守时：上抢判定窗口更大，与盘带对抗时占优"
+
+#: scripts/core/skills.gd:23
+msgid "chute mais forte e bipes de força mais rápidos"
+msgstr "射门更有力，力量提示音更快"
+
+#: scripts/core/skills.gd:24
+msgid "passe mais preciso e rasteiro até mais longe"
+msgstr "传球更准，地滚球传得更远"
+
+#: scripts/core/skills.gd:25
+msgid "corre e anda mais rápido, aguenta mais tempo em pique e recupera o fôlego mais rápido"
+msgstr "跑动更快，冲刺持续更久，体能恢复更快"
+
+#: scripts/core/skills.gd:26
+msgid "chutão mais longe, carga mais rápida e passe com a mão mais forte"
+msgstr "开大脚更远，蓄力更快，手抛球更有力"
+
+#: scripts/core/skills.gd:27
+msgid "mergulho mais longe e mais rápido, e anda mais rápido no gol"
+msgstr "倒地扑救更远更快，门前移动更快"
+
+#: scripts/core/skills.gd:28
+msgid "alcance maior das mãos e do corpo nas defesas"
+msgstr "扑救时手和身体的覆盖范围更大"
+
+#: scripts/core/skills.gd:29
+msgid "janela para encaixar maior e segura bolas mais fortes"
+msgstr "抱球判定窗口更大，能接住更有力的球"
+
+#: scripts/core/skills.gd:30
+msgid "espalma a bola para mais longe, para fora do perigo"
+msgstr "拨球更远，把球拨离危险区域"
+
+#: scripts/core/skills.gd:45
+msgid "mais 10 ms na janela do perfeito e 15 ms na do bom, e desempata a seu favor"
+msgstr "完美窗口 +10 毫秒，良好窗口 +15 毫秒，判定平局时算你赢"
+
+#: scripts/core/skills.gd:46
+msgid "mais 10 ms na janela do perfeito e 15 ms na do bom no bote, e desempata a seu favor"
+msgstr "上抢的完美窗口 +10 毫秒、良好窗口 +15 毫秒，判定平局时算你赢"
+
+#: scripts/core/skills.gd:47
+msgid "carga do chute 7 por cento mais rápida e até 1 metro por segundo a mais no chute"
+msgstr "射门蓄力快 7%，球速最多提高每秒 1 米"
+
+#: scripts/core/skills.gd:48
+msgid "desvio 20 por cento menor, rasteiro 3 metros mais longe e passe forte mais rápido"
+msgstr "偏差减少 20%，地滚球远 3 米，大力传球更快"
+
+#: scripts/core/skills.gd:49
+msgid "corrida e passo 3 por cento mais rápidos, 15 por cento mais tempo de pique e recuperação 8 por cento mais rápida"
+msgstr "跑动和步频快 3%，冲刺时间长 15%，恢复快 8%"
+
+#: scripts/core/skills.gd:50
+msgid "chutão 5 por cento mais longe e carga 4 por cento mais rápida"
+msgstr "开大脚远 5%，蓄力快 4%"
+
+#: scripts/core/skills.gd:51
+msgid "mergulho 7 por cento mais longe e mais rápido, e passos 4 por cento mais rápidos"
+msgstr "倒地扑救远 7%、更快，门前脚步快 4%"
+
+#: scripts/core/skills.gd:52
+msgid "alcance das mãos e do corpo 7 por cento maior"
+msgstr "手和身体的覆盖范围大 7%"
+
+#: scripts/core/skills.gd:53
+msgid "janela de encaixe 25 ms maior antes do 3º bipe e 10 ms mais perto da bola no fim"
+msgstr "第三声前的抱球窗口 +25 毫秒，末端贴近球的时间 +10 毫秒"
+
+#: scripts/core/skills.gd:54
+msgid "espalmada 30 por cento mais forte"
+msgstr "拨球力量大 30%"
+
+#: scripts/core/skills.gd:62
+msgid "drible perfeito no duelo deixa o marcador parado mais tempo e você sai numa arrancada"
+msgstr "对抗中完美盘带会让防守者停更久，你可以加速摆脱"
+
+#: scripts/core/skills.gd:63
+msgid "marcando quem tem a bola, você ouve baixinho para onde ele vai chutar ou passar"
+msgstr "盯防持球人时，会轻声提示他将射向或传向哪里"
+
+#: scripts/core/skills.gd:64
+msgid "o quarto bipe da carga e o chute alto"
+msgstr "蓄力的第四声提示和高球射门"
+
+#: scripts/core/skills.gd:65
+msgid "a mira do cruzamento bipa no aliado, e soltando no bipe a bola vai na cabeça dele"
+msgstr "传中瞄准点在队友身上会响，提示音时松开球就落到他头上"
+
+#: scripts/core/skills.gd:66
+msgid "começando a correr com o fôlego cheio, o primeiro segundo é mais rápido e não gasta fôlego"
+msgstr "满体能起跑时，第一秒更快且不消耗体能"
+
+#: scripts/core/skills.gd:86
+msgid "No nível máximo. Maestria: {maestria}."
+msgstr "已达最高等级。精通：{maestria}。"
+
+#: scripts/core/skills.gd:86
+msgid "No nível máximo."
+msgstr "已达最高等级。"
+
+#: scripts/core/skills.gd:88
+msgid "Próximo nível, {n}: {efeito}, e a maestria: {maestria}."
+msgstr "下一级（{n}）：{efeito}，精通：{maestria}。"
+
+#: scripts/core/skills.gd:90
+msgid "Próximo nível, {n}: {efeito}."
+msgstr "下一级（{n}）：{efeito}。"
+
+#: scripts/core/skills.gd:100
+msgid "Coringa"
+msgstr "多面手"
+
+#: scripts/core/skills.gd:100
+msgid "um pouco de tudo"
+msgstr "样样都会一点"
+
+#: scripts/core/skills.gd:103
+msgid "Zagueiro"
+msgstr "后卫"
+
+#: scripts/core/skills.gd:103
+msgid "marca firme e sai jogando"
+msgstr "防守硬朗，出球稳健"
+
+#: scripts/core/skills.gd:106 scripts/match/training_narrator.gd:376
+msgid "Lateral"
+msgstr "边后卫"
+
+#: scripts/core/skills.gd:106
+msgid "sobe e desce o campo inteiro"
+msgstr "满场上下奔跑"
+
+#: scripts/core/skills.gd:109
+msgid "Volante"
+msgstr "后腰"
+
+#: scripts/core/skills.gd:109
+msgid "rouba a bola e distribui"
+msgstr "抢断后分球"
+
+#: scripts/core/skills.gd:112
+msgid "Meia"
+msgstr "前腰"
+
+#: scripts/core/skills.gd:112
+msgid "arma o jogo e chega para chutar"
+msgstr "组织进攻并前插射门"
+
+#: scripts/core/skills.gd:115
+msgid "Ponta"
+msgstr "边前卫"
+
+#: scripts/core/skills.gd:115
+msgid "veloz e driblador"
+msgstr "速度快，善盘带"
+
+#: scripts/core/skills.gd:118
+msgid "Centroavante"
+msgstr "中锋"
+
+#: scripts/core/skills.gd:118
+msgid "vive de gol"
+msgstr "靠进球吃饭"
+
+#: scripts/core/skills.gd:124
+msgid "Seguro"
+msgstr "稳健型"
+
+#: scripts/core/skills.gd:127
+msgid "Paredão"
+msgstr "铁闸型"
+
+#: scripts/core/skills.gd:127
+msgid "encaixa tudo o que chega nas mãos, e o que não encaixa vai para longe"
+msgstr "手边来的球都能抱住，抱不住的则远远击出"
+
+#: scripts/core/skills.gd:130
+msgid "Voador"
+msgstr "飞人型"
+
+#: scripts/core/skills.gd:130
+msgid "voa de um canto ao outro"
+msgstr "能从一侧飞到另一侧"
+
+#: scripts/core/skills.gd:133
+msgid "Goleiro-líbero"
+msgstr "清道夫门将"
+
+#: scripts/core/skills.gd:133
+msgid "joga com os pés e lança o contra-ataque"
+msgstr "用脚出球，发动反击"
+
+#: scripts/core/skills.gd:136
+msgid "Espalmador"
+msgstr "击球型"
+
+#: scripts/core/skills.gd:136
+msgid "não segura, mas manda tudo para longe do gol"
+msgstr "不抱球，但把球都击离球门"
+
+#: scripts/core/skills.gd:266
+msgid "nenhum ponto"
+msgstr "没有点数"
+
+#: scripts/main.gd:60
+msgid "{n} por cento."
+msgstr "{n}%。"
+
+#: scripts/main.gd:67
+msgid "Pronto. O Lance vai fechar e abrir na versão nova."
+msgstr "好了。Lance 将关闭，并以新版本重新打开。"
+
+#: scripts/main.gd:169 scripts/screens/training_screen.gd:690
+msgid "Continuando."
+msgstr "继续。"
+
+#: scripts/main.gd:171
+msgid "Ajuda fechada."
+msgstr "帮助已关闭。"
+
+#: scripts/main.gd:171
+msgid "Opções fechadas."
+msgstr "设置已关闭。"
+
+#: scripts/main.gd:204
+msgid "Tela cheia."
+msgstr "全屏。"
+
+#: scripts/main.gd:204
+msgid "Janela."
+msgstr "窗口。"
+
+#: scripts/main.gd:227
+msgid "É a sua primeira vez no Lance. Quer fazer o tutorial? Ele ensina pelos sons, passo a passo"
+msgstr "这是你第一次玩 Lance。要做教程吗？它会用声音一步步教你"
+
+#: scripts/main.gd:228
+msgid "Sim, como jogador de linha|andar, achar a bola, chutar, o duelo e o passe"
+msgstr "是，以场上球员身份|移动、找球、射门、对抗和传球"
+
+#: scripts/main.gd:229
+msgid "Sim, como goleiro|andar no gol, defender, mergulhar e repor a bola"
+msgstr "是，以门将身份|在门前移动、扑救、倒地扑球和发球"
+
+#: scripts/main.gd:230
+msgid "Agora não|o tutorial fica no menu principal, para fazer quando quiser"
+msgstr "现在不做|教程在主菜单里，随时可以做"
+
+#: scripts/main.gd:242
+msgid "Menu principal"
+msgstr "主菜单"
+
+#: scripts/main.gd:243
+msgid "Jogar|partida única, campeonato e carreira"
+msgstr "开始游戏|单场比赛、锦标赛和生涯"
+
+#: scripts/main.gd:244 scripts/net/online_lobby.gd:208
+msgid "Jogar online"
+msgstr "联机对战"
+
+#: scripts/main.gd:245
+msgid "Aprender|tutorial, prática e ajuda"
+msgstr "学习|教程、专项训练和帮助"
+
+#: scripts/main.gd:246 scripts/main_options.gd:16
+msgid "Opções"
+msgstr "设置"
+
+#: scripts/main.gd:247 scripts/screens/screen_results.gd:294 scripts/screens/training_screen.gd:537
+msgid "Sair"
+msgstr "退出"
+
+#: scripts/main.gd:255
+msgid "Jogar"
+msgstr "开始游戏"
+
+#: scripts/main.gd:256
+msgid "Partida única|um jogo com as suas regras"
+msgstr "单场比赛|按你设定的规则踢一场"
+
+#: scripts/main.gd:257
+msgid "Campeonato|uma copa com vários times"
+msgstr "锦标赛|多支球队参加的杯赛"
+
+#: scripts/main.gd:258
+msgid "Carreira|a vida de um jogador, temporada por temporada"
+msgstr "生涯|一名球员的职业生涯，逐赛季推进"
+
+#: scripts/main.gd:259 scripts/screens/screen_results.gd:105 scripts/screens/tournament_menus.gd:394
+msgid "Voltar"
+msgstr "返回"
+
+#: scripts/main.gd:265
+msgid "Aprender"
+msgstr "学习"
+
+#: scripts/main.gd:266
+msgid "Tutorial guiado|lições passo a passo, na linha e no gol"
+msgstr "引导教程|场上与门将的分步课程"
+
+#: scripts/main.gd:267
+msgid "Prática|uma ação por vez, sons e situações"
+msgstr "专项训练|每次练一个动作，含声音与场景"
+
+#: scripts/main.gd:268
+msgid "Ajuda: teclas e sons"
+msgstr "帮助：按键与声音"
+
+#: scripts/main.gd:274
+msgid "Partida única"
+msgstr "单场比赛"
+
+#: scripts/main.gd:276
+msgid "Modo"
+msgstr "模式"
+
+#: scripts/main.gd:276
+msgid "Treino livre"
+msgstr "自由训练"
+
+#: scripts/main.gd:276 scripts/net/feedback_info.gd:28
+msgid "Partida"
+msgstr "比赛"
+
+#: scripts/main.gd:279 scripts/net/lobby_ranking.gd:374 scripts/screens/career_menus.gd:72
+msgid "Posição"
+msgstr "位置"
+
+#: scripts/main.gd:279 scripts/screens/career_menus.gd:72
+msgid "Jogador de linha"
+msgstr "场上球员"
+
+#: scripts/main.gd:279 scripts/match/training_narrator.gd:958 scripts/screens/career_menus.gd:72
+msgid "Goleiro"
+msgstr "门将"
+
+#: scripts/main.gd:282 scripts/main.gd:315 scripts/net/lobby_room.gd:183
+msgid "Configurações da partida"
+msgstr "比赛设置"
+
+#: scripts/main.gd:301
+msgid "você no gol"
+msgstr "你守门"
+
+#: scripts/main.gd:301
+msgid "você na linha"
+msgstr "你在场上"
+
+#: scripts/main.gd:303
+msgid "Começar: treino livre, {onde}"
+msgstr "开始：自由训练，{onde}"
+
+#: scripts/main.gd:306
+msgid "você de {posicao}"
+msgstr "你担任{posicao}"
+
+#: scripts/main.gd:307
+msgid "Começar: partida, {tamanho}, {onde}, {fim}"
+msgstr "开始：比赛，{tamanho}，{onde}，{fim}"
+
+#: scripts/main.gd:324 scripts/net/lobby_room.gd:429 scripts/net/lobby_room.gd:446
+msgid "Jogadores de linha por time"
+msgstr "每队场上球员人数"
+
+#: scripts/main.gd:329
+msgid "Sua posição|o técnico te escala nela, ou na mais parecida"
+msgstr "你的位置|教练会让你踢这个位置，或最接近的位置"
+
+#: scripts/main.gd:338 scripts/net/lobby_room.gd:451
+msgid "Dificuldade dos bots"
+msgstr "电脑难度"
+
+#: scripts/main.gd:338 scripts/net/lobby_room.gd:451 scripts/screens/career_menus.gd:81
+msgid "Fácil"
+msgstr "简单"
+
+#: scripts/main.gd:338 scripts/net/feedback_info.gd:30 scripts/net/lobby_room.gd:451
+msgid "Normal"
+msgstr "普通"
+
+#: scripts/main.gd:338 scripts/net/lobby_room.gd:451 scripts/screens/career_menus.gd:81
+msgid "Difícil"
+msgstr "困难"
+
+#: scripts/main.gd:341
+msgid "Estilo do adversário"
+msgstr "对手风格"
+
+#: scripts/main.gd:342
+msgid "Sorteado a cada partida"
+msgstr "每场随机"
+
+#: scripts/main.gd:345 scripts/screens/cup_menus.gd:69
+msgid "Estilo dos aliados"
+msgstr "队友风格"
+
+#: scripts/main.gd:349 scripts/main.gd:365
+msgid "Disputa de pênaltis|empate no fim vai para os pênaltis"
+msgstr "点球决胜|终场平局进入点球大战"
+
+#: scripts/main.gd:352
+msgid "Bots com nomes|desligado, são Aliado 1, Adversário 2"
+msgstr "电脑球员用名字|关闭时显示为队友 1、对手 2"
+
+#: scripts/main.gd:355 scripts/main.gd:367
+msgid "Escolher o cobrador|vale para lateral, escanteio e falta perigosa. Desligado, cobra quem estiver mais perto"
+msgstr "选择主罚者|适用于界外球、角球和危险任意球。关闭时由最近的人主罚"
+
+#: scripts/main.gd:358
+msgid "Goleiro no treino livre"
+msgstr "自由训练中的门将"
+
+#: scripts/main.gd:375
+msgid "Chutar pro gol"
+msgstr "射门"
+
+#: scripts/main.gd:376 scripts/screens/training_scenarios.gd:42
+msgid "Passar e pedir a bola"
+msgstr "传球与要球"
+
+#: scripts/main.gd:377 scripts/screens/training_scenarios.gd:33
+msgid "Driblar o defensor"
+msgstr "盘带过人"
+
+#: scripts/main.gd:378
+msgid "Desarmar: bote ou carrinho"
+msgstr "抢断：上抢或滑铲"
+
+#: scripts/main.gd:379
+msgid "Desarmar devagar, com o tempo explicado"
+msgstr "慢速抢断，并讲解时机"
+
+#: scripts/main.gd:380 scripts/screens/training_scenarios.gd:44 scripts/screens/tutorial.gd:70
+msgid "Pular o carrinho"
+msgstr "跳过滑铲"
+
+#: scripts/main.gd:381 scripts/screens/training_scenarios.gd:46
+msgid "Cobrar pênalti"
+msgstr "主罚点球"
+
+#: scripts/main.gd:382
+msgid "Cobrar falta de vários lugares"
+msgstr "从多个位置罚任意球"
+
+#: scripts/main.gd:383 scripts/screens/training_scenarios.gd:52
+msgid "Cobrar escanteio"
+msgstr "主罚角球"
+
+#: scripts/main.gd:384 scripts/screens/training_scenarios.gd:54
+msgid "Cabecear escanteio"
+msgstr "角球头球"
+
+#: scripts/main.gd:385 scripts/screens/training_scenarios.gd:56
+msgid "Defender escanteio"
+msgstr "防守角球"
+
+#: scripts/main.gd:386
+msgid "Disputa de pênaltis, cobrando"
+msgstr "点球大战：主罚"
+
+#: scripts/main.gd:389
+msgid "Defender chutes"
+msgstr "扑救射门"
+
+#: scripts/main.gd:390 scripts/screens/training_scenarios.gd:76
+msgid "Sair nos pés do atacante"
+msgstr "出击封堵脚下"
+
+#: scripts/main.gd:391 scripts/screens/training_scenarios.gd:50
+msgid "Defender falta"
+msgstr "防守任意球"
+
+#: scripts/main.gd:392 scripts/screens/training_scenarios.gd:69
+msgid "Disputa de pênaltis, no gol"
+msgstr "点球大战：守门"
+
+#: scripts/main.gd:398
+msgid "Prática: escolha a ação"
+msgstr "专项训练：选择动作"
+
+#: scripts/main.gd:399
+msgid "Jogador de linha|chute, passe, drible, desarme e bolas paradas"
+msgstr "场上球员|射门、传球、盘带、抢断和定位球"
+
+#: scripts/main.gd:400
+msgid "Goleiro|defesas, saída nos pés e pênaltis"
+msgstr "门将|扑救、出击封堵和点球"
+
+#: scripts/main.gd:407
+msgid "Prática de goleiro"
+msgstr "门将专项训练"
+
+#: scripts/main.gd:407
+msgid "Prática de jogador de linha"
+msgstr "场上球员专项训练"
+
+#: scripts/main.gd:447 scripts/main.gd:476
+msgid "Partida abandonada. Não conta: jogue de novo quando quiser."
+msgstr "比赛已放弃，不计成绩：随时可以重新开始。"
+
+#: scripts/main.gd:482
+msgid "Tutorial guiado: qual você quer?"
+msgstr "引导教程：你想学哪个？"
+
+#: scripts/main.gd:483
+msgid "Jogador de linha, {n} lições|andar, perguntar, bola, fôlego, chute, duelo, carrinho, passe e a partida"
+msgstr "场上球员，{n} 课|移动、要球、找球、体能、射门、对抗、滑铲、传球和比赛"
+
+#: scripts/main.gd:485
+msgid "Goleiro, {n} lições|andar no gol, defesa, mergulho, bola para fora, saída, reposição e chute"
+msgstr "门将，{n} 课|门前移动、扑救、倒地、扑出底线、出击、发球和开球"
+
+#: scripts/main.gd:494
+msgid "Começar do início"
+msgstr "从头开始"
+
+#: scripts/main.gd:497
+msgid "Lição {n}: {nome}"
+msgstr "第 {n} 课：{nome}"
+
+#: scripts/main.gd:500
+msgid "Tutorial de goleiro: escolha a lição"
+msgstr "门将教程：选择课程"
+
+#: scripts/main.gd:500
+msgid "Tutorial de jogador de linha: escolha a lição"
+msgstr "场上球员教程：选择课程"
+
+#: scripts/main.gd:566
+msgid "Sair do Lance?"
+msgstr "退出 Lance？"
+
+#: scripts/main.gd:567
+msgid "Não"
+msgstr "否"
+
+#: scripts/main.gd:568 scripts/net/lobby_server.gd:516
+msgid "Sim, sair"
+msgstr "是，退出"
+
+#: scripts/main.gd:573
+msgid "Até logo."
+msgstr "回头见。"
+
+#: scripts/main_options.gd:17
+msgid "Idioma|o idioma do jogo"
+msgstr "语言|游戏语言"
+
+#: scripts/main_options.gd:18 scripts/main_options.gd:66
+msgid "Som e música"
+msgstr "声音与音乐"
+
+#: scripts/main_options.gd:19
+msgid "Narrador e falas|a voz de narração e quem lê cada tipo de fala"
+msgstr "解说与朗读|解说音色，以及各类文本由谁朗读"
+
+#: scripts/main_options.gd:20
+msgid "Teclas e controle"
+msgstr "按键与手柄"
+
+#: scripts/main_options.gd:21 scripts/main_options.gd:94 scripts/ui/help_menu.gd:8
+msgid "Menus"
+msgstr "菜单"
+
+#: scripts/main_options.gd:22 scripts/main_options.gd:32
+msgid "Gráficos"
+msgstr "画面"
+
+#: scripts/main_options.gd:23
+msgid "Atualizações"
+msgstr "更新"
+
+#: scripts/main_options.gd:24
+msgid "Online e chat|como avisar as mensagens do servidor, da sala e do chat"
+msgstr "联机与聊天|服务器、房间和聊天消息的提示方式"
+
+#: scripts/main_options.gd:25
+msgid "Salvar relatório de erros|para mandar a quem cuida do jogo quando algo dá errado. Não leva o chat nem o que o jogo falou"
+msgstr "保存错误报告|出问题时发给开发者。不含聊天内容和游戏语音"
+
+#: scripts/main_options.gd:33
+msgid "Gráficos do jogo|desenha a partida e os menus na tela, para quem enxerga. O som não muda"
+msgstr "游戏画面|为看得见的玩家绘制比赛和菜单。声音不受影响"
+
+#: scripts/main_options.gd:38
+msgid "Câmera da partida"
+msgstr "比赛镜头"
+
+#: scripts/main_options.gd:38
+msgid "perto do seu jogador"
+msgstr "跟随你的球员"
+
+#: scripts/main_options.gd:38
+msgid "lateral, de transmissão"
+msgstr "转播视角，横向"
+
+#: scripts/main_options.gd:41
+msgid "Perto do seu jogador: vista de cima, seguindo você. Lateral: o campo deitado como na TV, seu ataque para a direita, a câmera na bola. Quem assiste troca com V."
+msgstr "跟随你的球员：俯视视角，镜头跟着你。转播视角：球场横向摆放，如电视转播，你进攻方向朝右，镜头跟球。观战者可用 V 切换。"
+
+#: scripts/main_options.gd:42
+msgid "Minimapa|o campo inteiro no canto superior direito, com os jogadores em pontos, você com um anel e a bola maior"
+msgstr "小地图|右上角显示整个球场，球员为圆点，你带光环，球更大"
+
+#: scripts/main_options.gd:45
+msgid "Tema dos menus"
+msgstr "菜单主题"
+
+#: scripts/main_options.gd:48
+msgid "Como é o tema: {descricao}"
+msgstr "主题说明：{descricao}"
+
+#: scripts/main_options.gd:49
+msgid "Alto contraste|times em cor forte com contorno preto, grama quase preta, linhas brancas e bola rosa"
+msgstr "高对比度|球员为亮色加黑边，草皮近黑，白线，粉色球"
+
+#: scripts/main_options.gd:52
+msgid "Modo daltonismo|seu time de amarelo, o adversário de roxo e seu anel ciano"
+msgstr "色盲模式|你的球队黄色，对手紫色，你的光环青色"
+
+#: scripts/main_options.gd:55
+msgid "Reduzir animações|sem pulos de comemoração, bola girando, rede estufando nem balanço na corrida"
+msgstr "减少动画|取消庆祝跳跃、球体旋转、球网鼓起和跑动摆动"
+
+#: scripts/main_options.gd:58
+msgid "Tela cheia|também com F11, em qualquer tela"
+msgstr "全屏|任何界面也可按 F11"
+
+#: scripts/main_options.gd:67
+msgid "Volume geral|todo o som do jogo"
+msgstr "总音量|游戏全部声音"
+
+#: scripts/main_options.gd:68
+msgid "Volume dos menus"
+msgstr "菜单音量"
+
+#: scripts/main_options.gd:71 scripts/main_options.gd:117 scripts/main_options.gd:138
+msgid "por cento"
+msgstr "百分之"
+
+#: scripts/main_options.gd:72
+msgid "Volume do jogo|bola, passos e apito"
+msgstr "比赛音量|球声、脚步和哨声"
+
+#: scripts/main_options.gd:73
+msgid "Volume da torcida|tudo das duas torcidas: o som contínuo e as reações"
+msgstr "观众音量|两队球迷的全部声音：持续环境声与反应"
+
+#: scripts/main_options.gd:74
+msgid "Som ao mudar de região|esquerda, centro e direita; defesa, meio e ataque"
+msgstr "区域切换音效|左、中、右；防守、中场和进攻"
+
+#: scripts/main_options.gd:77
+msgid "HRTF|áudio binaural, só com fones: frente, trás e lados mais naturais. Vale na próxima partida"
+msgstr "HRTF|双耳音频，仅限耳机：前后左右更自然。下一场比赛生效"
+
+#: scripts/main_options.gd:82
+msgid "HRTF indisponível: faltam arquivos do Steam Audio na pasta do jogo."
+msgstr "HRTF 不可用：游戏目录缺少 Steam Audio 文件。"
+
+#: scripts/main_options.gd:83
+msgid "Torcida reage ao jogo|as duas torcidas comemoram, vaiam, aplaudem e se animam no ataque"
+msgstr "观众随比赛反应|两队球迷会欢呼、嘘声、鼓掌，进攻时更热烈"
+
+#: scripts/main_options.gd:86
+msgid "Volume do ambiente|só o som contínuo das duas torcidas, além do volume da torcida"
+msgstr "环境音量|仅两队球迷的持续声，叠加在观众音量之上"
+
+#: scripts/main_options.gd:87
+msgid "Volume da música|Page Up aumenta e Page Down diminui, em qualquer tela"
+msgstr "音乐音量|任何界面可用 Page Up 增大、Page Down 减小"
+
+#: scripts/main_options.gd:88
+msgid "Volume das vinhetas|começo de partida, gols e fim de jogo"
+msgstr "过场音效音量|开场、进球和终场"
+
+#: scripts/main_options.gd:95
+msgid "Menus dão a volta do último ao primeiro"
+msgstr "菜单在末项后可回到首项"
+
+#: scripts/main_options.gd:98
+msgid "Logo da Karkarah Studios ao abrir o jogo"
+msgstr "启动时显示 Karkarah Studios 标志"
+
+#: scripts/main_options.gd:106
+msgid "Atualizações. Versão atual: {versao}"
+msgstr "更新。当前版本：{versao}"
+
+#: scripts/main_options.gd:107
+msgid "Procurar atualização ao abrir o jogo"
+msgstr "启动时检查更新"
+
+#: scripts/main_options.gd:110
+msgid "Procurar atualização agora"
+msgstr "立即检查更新"
+
+#: scripts/main_options.gd:123
+msgid "Narrador ligado|desligado, o leitor de tela fala no lugar"
+msgstr "解说开启|关闭时由读屏软件朗读"
+
+#: scripts/main_options.gd:129
+msgid "Nenhuma voz de narração neste idioma"
+msgstr "该语言没有解说音色"
+
+#: scripts/main_options.gd:130
+msgid "Instale uma voz neste idioma nas configurações de fala do Windows."
+msgstr "请在 Windows 语音设置中安装该语言的语音。"
+
+#: scripts/main_options.gd:134
+msgid "Voz"
+msgstr "音色"
+
+#: scripts/main_options.gd:137
+msgid "Velocidade"
+msgstr "语速"
+
+#: scripts/main_options.gd:139 scripts/ui/help_menu.gd:24 scripts/ui/help_menu.gd:218
+msgid "Volume"
+msgstr "音量"
+
+#: scripts/main_options.gd:141
+msgid "Tom"
+msgstr "音调"
+
+#: scripts/main_options.gd:143
+msgid "Testar a voz"
+msgstr "试听音色"
+
+#: scripts/main_options.gd:144
+msgid "Quem lê cada fala|para cada tipo: não ler, leitor de tela ou narrador"
+msgstr "各类朗读方式|每类可选：不读、读屏软件或解说"
+
+#: scripts/main_options.gd:146
+msgid "Narrador e falas"
+msgstr "解说与朗读"
+
+#: scripts/main_options.gd:153
+msgid "Gol! Que golaço! Placar: seu time 1, adversário 0."
+msgstr "进球！好球！比分：你的球队 1，对手 0。"
+
+#: scripts/main_options.gd:154
+msgid "O narrador não falou. O leitor de tela fala no lugar."
+msgstr "解说没有发声，由读屏软件代替朗读。"
+
+#: scripts/main_options.gd:160
+msgid "Essa voz falhou. Falou a voz {voz}."
+msgstr "该音色失败，已改用音色 {voz}。"
+
+#: scripts/main_options.gd:173
+msgid "Quem lê cada fala"
+msgstr "各类朗读方式"
+
+#: scripts/main_update.gd:17
+msgid "Só atualiza no jogo instalado."
+msgstr "仅在已安装的游戏中更新。"
+
+#: scripts/main_update.gd:20
+msgid "Procurando atualização..."
+msgstr "正在检查更新……"
+
+#: scripts/main_update.gd:29
+msgid "Você já está na versão mais nova, {versao}."
+msgstr "已是最新版本 {versao}。"
+
+#: scripts/main_update.gd:33
+msgid "Versão nova: {nova}. Atualize pelo menu principal."
+msgstr "新版本：{nova}。请在主菜单中更新。"
+
+#: scripts/main_update.gd:41
+msgid "Sem descrição."
+msgstr "无说明。"
+
+#: scripts/main_update.gd:44
+msgid "Versão nova: {nova}. A sua é {atual}."
+msgstr "新版本：{nova}，你的是 {atual}。"
+
+#: scripts/main_update.gd:45
+msgid "Atualizar agora, {n} megabytes"
+msgstr "立即更新，{n} MB"
+
+#: scripts/main_update.gd:46
+msgid "O que mudou|as novidades desta versão"
+msgstr "更新内容|本版本的新变化"
+
+#: scripts/main_update.gd:47
+msgid "Depois"
+msgstr "稍后"
+
+#: scripts/main_update.gd:54
+msgid "Baixando a versão {versao}. Eu aviso o andamento."
+msgstr "正在下载版本 {versao}，我会播报进度。"
+
+#: scripts/main_update.gd:55 scripts/net/lobby_social.gd:103 scripts/net/lobby_social.gd:152
+msgid "Cancelar"
+msgstr "取消"
+
+#: scripts/main_update.gd:66
+msgid "Atualização cancelada."
+msgstr "更新已取消。"
+
+#: scripts/screens/career_menus.gd:48
+msgid "Continuar: {carreira}"
+msgstr "继续：{carreira}"
+
+#: scripts/screens/career_menus.gd:49
+msgid "Começar uma carreira nova|a atual é apagada quando a nova começar"
+msgstr "开始新生涯|新生涯开始后，当前生涯会被删除"
+
+#: scripts/screens/career_menus.gd:63
+msgid "Posição principal: o técnico te escala nela"
+msgstr "主位置：教练会把你排在这个位置"
+
+#: scripts/screens/career_menus.gd:66
+msgid "Posição secundária|no onze contra onze, nela você rende um pouco menos, e fora das duas, menos ainda"
+msgstr "副位置|在十一人制中，该位置表现略差；两个位置之外更差"
+
+#: scripts/screens/career_menus.gd:70
+msgid "Carreira nova"
+msgstr "新生涯"
+
+#: scripts/screens/career_menus.gd:71
+msgid "Nome do seu jogador"
+msgstr "你的球员名字"
+
+#: scripts/screens/career_menus.gd:74
+msgid "Nacionalidade|a carreira começa num clube do seu país, e é a seleção dele que te convoca"
+msgstr "国籍|生涯从你所在国家的俱乐部开始，也是该国国家队征召你"
+
+#: scripts/screens/career_menus.gd:80
+msgid "Dificuldade|a força dos clubes e a inteligência dos bots"
+msgstr "难度|俱乐部实力和电脑智能"
+
+#: scripts/screens/career_menus.gd:120
+msgid "personalizada a partir da {nome}"
+msgstr "基于{nome}自定义"
+
+#: scripts/screens/career_menus.gd:122
+msgid "Habilidades iniciais: {name}, {keeper}{free}|escolha uma ficha pronta e ajuste cada habilidade ponto a ponto; os pontos que sobrarem ficam livres para distribuir depois"
+msgstr "初始能力：{name}，{keeper}{free}|选择一套预设方案，再逐点调整各项能力；剩余点数可稍后分配"
+
+#: scripts/screens/career_menus.gd:139
+msgid "seu jogador"
+msgstr "你的球员"
+
+#: scripts/screens/career_menus.gd:162
+msgid "Começar a carreira: escreva antes o nome do seu jogador, no primeiro item"
+msgstr "开始生涯：先在第一项填写球员名字"
+
+#: scripts/screens/career_menus.gd:164
+msgid "Começar a carreira: {name}, {pos}, {nation}"
+msgstr "开始生涯：{name}，{pos}，{nation}"
+
+#: scripts/screens/career_menus.gd:182
+msgid "Escreva antes o nome do seu jogador, no primeiro item."
+msgstr "请先在第一项填写球员名字。"
+
+#: scripts/screens/career_menus.gd:192
+msgid "{nome}, {anos} anos, {posicao} {nacao}. Ficha: {ficha}."
+msgstr "{nome}，{anos} 岁，{posicao}，{nacao}。能力：{ficha}。"
+
+#: scripts/screens/career_menus.gd:193
+msgid "{n} clube quer você."
+msgstr "{n} 家具乐部想要你。"
+
+#: scripts/screens/career_menus.gd:193
+msgid "Escolha uma proposta para começar."
+msgstr "选择一份报价开始。"
+
+#: scripts/screens/career_menus.gd:273
+msgid "Janela do meio da temporada: {propostas}"
+msgstr "赛季中期转会窗口：{propostas}"
+
+#: scripts/screens/career_menus.gd:274 scripts/screens/cup_menus.gd:175
+msgid "Próxima partida"
+msgstr "下一场比赛"
+
+#: scripts/screens/career_menus.gd:276
+msgid "Competições|as suas, os resultados, a seleção e o resto do mundo"
+msgstr "赛事|你的赛事、赛果、国家队和世界其他联赛"
+
+#: scripts/screens/career_menus.gd:277
+msgid "Minha trajetória|o histórico da carreira, os recordes e os prêmios"
+msgstr "我的历程|生涯履历、纪录和奖项"
+
+#: scripts/screens/career_menus.gd:281 scripts/screens/career_menus.gd:1042 scripts/screens/career_menus.gd:1114
+msgid "Voltar ao menu principal"
+msgstr "返回主菜单"
+
+#: scripts/screens/career_menus.gd:284
+msgid "Central da carreira: {club_name}, temporada {season_no}"
+msgstr "生涯中心：{club_name}，第 {season_no} 赛季"
+
+#: scripts/screens/career_menus.gd:292
+msgid "Seleção {my_nation}"
+msgstr "{my_nation}国家队"
+
+#: scripts/screens/career_menus.gd:293
+msgid "Competições"
+msgstr "赛事"
+
+#: scripts/screens/career_menus.gd:294
+msgid "Minhas competições: tabelas e mata-mata"
+msgstr "我的赛事：积分榜与淘汰赛"
+
+#: scripts/screens/career_menus.gd:295
+msgid "Resultados da última rodada"
+msgstr "上一轮赛果"
+
+#: scripts/screens/career_menus.gd:295 scripts/screens/tournament_menus.gd:382
+msgid "Resultados"
+msgstr "赛果"
+
+#: scripts/screens/career_menus.gd:297
+msgid "Outras competições|as ligas de fora, as copas e as seleções"
+msgstr "其他赛事|国外联赛、杯赛和国家队赛事"
+
+#: scripts/screens/career_menus.gd:298 scripts/screens/career_menus.gd:952
+msgid "Clubes e seleções do mundo"
+msgstr "世界俱乐部与国家队"
+
+#: scripts/screens/career_menus.gd:304
+msgid "Minha trajetória"
+msgstr "我的历程"
+
+#: scripts/screens/career_menus.gd:305 scripts/screens/career_menus.gd:1031 scripts/screens/career_menus.gd:1112
+msgid "Histórico da carreira"
+msgstr "生涯履历"
+
+#: scripts/screens/career_menus.gd:305 scripts/screens/career_menus.gd:1031 scripts/screens/career_menus.gd:1112
+msgid "Histórico"
+msgstr "履历"
+
+#: scripts/screens/career_menus.gd:306 scripts/screens/career_menus.gd:306 scripts/screens/career_menus.gd:1032
+msgid "Recordes e prêmios"
+msgstr "纪录与奖项"
+
+#: scripts/screens/career_menus.gd:315
+msgid "Fechar a temporada|resumo, conquistas e propostas"
+msgstr "结束赛季|总结、成就和报价"
+
+#: scripts/screens/career_menus.gd:318
+msgid "Avançar até a sua próxima partida|as rodadas sem você em campo são sorteadas"
+msgstr "推进到你的下一场比赛|你未上场的轮次将随机结算"
+
+#: scripts/screens/career_menus.gd:319
+msgid "{partida}, contra {time}"
+msgstr "{partida}，对阵{time}"
+
+#: scripts/screens/career_menus.gd:321
+msgid " pela seleção"
+msgstr " 国家队比赛"
+
+#: scripts/screens/career_menus.gd:322
+msgid "Jogar a próxima partida{nt}: {what}"
+msgstr "进行下一场比赛{nt}：{what}"
+
+#: scripts/screens/career_menus.gd:323
+msgid "Ficar no banco: {what}|o técnico não te escalou; a partida é sorteada"
+msgstr "坐在替补席：{what}|教练没有安排你上场；比赛将随机结算"
+
+#: scripts/screens/career_menus.gd:335
+msgid "Próxima partida: a temporada acabou"
+msgstr "下一场比赛：赛季已结束"
+
+#: scripts/screens/career_menus.gd:338
+msgid "Próxima partida: você não joga na próxima rodada"
+msgstr "下一场比赛：下一轮你不上场"
+
+#: scripts/screens/career_menus.gd:339
+msgid "Próxima partida: detalhes do adversário e da escalação"
+msgstr "下一场比赛：对手和首发详情"
+
+#: scripts/screens/career_menus.gd:365
+msgid "A temporada acabou. Feche a temporada, no primeiro item da central."
+msgstr "赛季结束。在生涯中心第一项结束赛季。"
+
+#: scripts/screens/career_menus.gd:369
+msgid "Você não joga na próxima rodada. O primeiro item da central sorteia as rodadas até a sua próxima partida."
+msgstr "下一轮你不上场。生涯中心第一项会随机结算到你的下一场比赛。"
+
+#: scripts/screens/career_menus.gd:373
+msgid "Adversário: {opp}"
+msgstr "对手：{opp}"
+
+#: scripts/screens/career_menus.gd:376
+msgid "Você está escalado."
+msgstr "你进入首发。"
+
+#: scripts/screens/career_menus.gd:376
+msgid "Você é reserva, mas o técnico te escalou para esta partida."
+msgstr "你是替补，但教练本场让你首发。"
+
+#: scripts/screens/career_menus.gd:385
+msgid "Metas desta partida: {goals}. Só valem jogando; cada uma paga um bônus."
+msgstr "本场目标：{goals}。只有上场才算，每项都有奖金。"
+
+#: scripts/screens/career_menus.gd:387
+msgid "Meta: {texto}, dificuldade {dif}, bônus de {bonus}"
+msgstr "目标：{texto}，难度 {dif}，奖金 {bonus}"
+
+#: scripts/screens/career_menus.gd:391
+msgid "Você está lesionado: fica fora desta partida, que vai ser sorteada."
+msgstr "你受伤了：本场缺阵，比赛将随机结算。"
+
+#: scripts/screens/career_menus.gd:393
+msgid "O técnico vai te poupar nesta partida: você está muito cansado."
+msgstr "教练本场让你休息：你太疲劳了。"
+
+#: scripts/screens/career_menus.gd:395
+msgid "O técnico te deixou no banco nesta partida. Ela vai ser sorteada."
+msgstr "教练本场把你放在替补席。比赛将随机结算。"
+
+#: scripts/screens/career_menus.gd:397
+msgid "Como o adversário vai te marcar: "
+msgstr "对手会如何盯防你： "
+
+#: scripts/screens/career_menus.gd:403
+msgid "Ver os jogadores dos dois times|esquerda e direita passam de um jogador para o outro"
+msgstr "查看两队球员|左右键切换球员"
+
+#: scripts/screens/career_menus.gd:417
+msgid "Jogadores do {short} e do {short2}. Esquerda e direita trocam de jogador, cima e baixo leem. {name}."
+msgstr "{short}和{short2}的球员。左右键切换球员，上下键朗读。{name}。"
+
+#: scripts/screens/career_menus.gd:438
+msgid "{main}, secundária {second}"
+msgstr "{main}，副位置 {second}"
+
+#: scripts/screens/career_menus.gd:439
+msgid "Você, "
+msgstr "你， "
+
+#: scripts/screens/career_menus.gd:440
+msgid ", reserva"
+msgstr "，替补"
+
+#: scripts/screens/career_menus.gd:442 scripts/screens/career_menus.gd:453
+msgid "Do {time}{seu}."
+msgstr "{time}{seu}。"
+
+#: scripts/screens/career_menus.gd:442 scripts/screens/career_menus.gd:453
+msgid ", o seu time"
+msgstr "，你的球队"
+
+#: scripts/screens/career_menus.gd:443 scripts/screens/career_menus.gd:454
+msgid "Ficha: {pontos}. {pontos2} pontos."
+msgstr "能力：{pontos}。{pontos2} 点。"
+
+#: scripts/screens/career_menus.gd:445
+msgid "Ver as habilidades de {name}"
+msgstr "查看{name}的能力"
+
+#: scripts/screens/career_menus.gd:447
+msgid "Nesta partida joga de {kind}."
+msgstr "本场踢{kind}。"
+
+#: scripts/screens/career_menus.gd:448
+msgid "Gols nesta temporada: {name}."
+msgstr "本赛季进球：{name}。"
+
+#: scripts/screens/career_menus.gd:456
+msgid "Ver as habilidades do goleiro"
+msgstr "查看门将能力"
+
+#: scripts/screens/career_menus.gd:456
+msgid "goleiro do {short}"
+msgstr "{short}的门将"
+
+#: scripts/screens/career_menus.gd:459
+msgid "Você, {name}, goleiro"
+msgstr "你，{name}，门将"
+
+#: scripts/screens/career_menus.gd:459
+msgid "Goleiro do {short}"
+msgstr "{short}的门将"
+
+#: scripts/screens/career_menus.gd:468
+msgid "Nota média na temporada: {games}, em {jogos}."
+msgstr "本赛季平均评分：{games}，共 {jogos} 场。"
+
+#: scripts/screens/career_menus.gd:468
+msgid "sem jogos"
+msgstr "没有出场"
+
+#: scripts/screens/career_menus.gd:469
+msgid "Forma: {form_text}. Nota da última partida, {last_rating}."
+msgstr "状态：{form_text}。上一场评分 {last_rating}。"
+
+#: scripts/screens/career_menus.gd:469
+msgid "ainda não jogou"
+msgstr "尚未出场"
+
+#: scripts/screens/career_menus.gd:471
+msgid "Idade: {age} anos."
+msgstr "年龄：{age} 岁。"
+
+#: scripts/screens/career_menus.gd:473
+msgid "Contrato: {salary} por mês, por mais {temporadas}, contando esta."
+msgstr "合同：月薪 {salary}，还剩 {temporadas}（含本赛季）。"
+
+#: scripts/screens/career_menus.gd:480
+msgid "Condição: {fatigue_text}"
+msgstr "身体状况：{fatigue_text}"
+
+#: scripts/screens/career_menus.gd:482
+msgid ". Lesionado: fora de {partidas}"
+msgstr "。受伤：缺阵 {partidas}"
+
+#: scripts/screens/career_menus.gd:490
+msgid "No clube você é titular: seus {all_points} pontos chegam ao nível do clube, {lvl}."
+msgstr "你在俱乐部是首发：你的 {all_points} 点达到俱乐部水平，{lvl}。"
+
+#: scripts/screens/career_menus.gd:492
+msgid "No clube você é reserva: {all_points} pontos, e o clube joga com {lvl}. O técnico decide a cada partida; chance de jogar: {play_chance} por cento."
+msgstr "你在俱乐部是替补：{all_points} 点，俱乐部水平为 {lvl}。教练每场决定；出场概率 {play_chance}%。"
+
+#: scripts/screens/career_menus.gd:510
+msgid "Amistosos da seleção"
+msgstr "国家队友谊赛"
+
+#: scripts/screens/career_menus.gd:511
+msgid "Todos os amistosos"
+msgstr "全部友谊赛"
+
+#: scripts/screens/career_menus.gd:520 scripts/screens/cup_menus.gd:180
+msgid "Artilheiros"
+msgstr "射手榜"
+
+#: scripts/screens/career_menus.gd:537
+msgid "Nenhum amistoso jogado ainda."
+msgstr "还没有踢过友谊赛。"
+
+#: scripts/screens/career_menus.gd:554
+msgid "amistosos da seleção"
+msgstr "国家队友谊赛"
+
+#: scripts/screens/career_menus.gd:561
+msgid "Nenhuma competição ainda."
+msgstr "还没有赛事。"
+
+#: scripts/screens/career_menus.gd:563
+msgid "Minhas competições. Enter abre as tabelas"
+msgstr "我的赛事。回车打开积分榜"
+
+#: scripts/screens/career_menus.gd:577
+msgid "Você está em todas as competições desta temporada."
+msgstr "你参加了本赛季的全部赛事。"
+
+#: scripts/screens/career_menus.gd:579
+msgid "Outras competições. Enter abre as tabelas"
+msgstr "其他赛事。回车打开积分榜"
+
+#: scripts/screens/career_menus.gd:587
+msgid "campeão, "
+msgstr "冠军， "
+
+#: scripts/screens/career_menus.gd:596
+msgid "líder, "
+msgstr "领头羊， "
+
+#: scripts/screens/career_menus.gd:599
+msgid "ainda não começou"
+msgstr "尚未开始"
+
+#: scripts/screens/career_menus.gd:607 scripts/screens/cup_menus.gd:438
+msgid "Nenhuma rodada jogada ainda."
+msgstr "还没有进行任何轮次。"
+
+#: scripts/screens/career_menus.gd:616
+msgid "A última rodada não teve jogos das suas competições."
+msgstr "上一轮没有你所在赛事的比赛。"
+
+#: scripts/screens/career_menus.gd:624
+msgid "Meu jogador: ficha, contrato e números"
+msgstr "我的球员：能力、合同和数据"
+
+#: scripts/screens/career_menus.gd:624
+msgid ", com {pontos}"
+msgstr "，{pontos}"
+
+#: scripts/screens/career_menus.gd:624 scripts/screens/career_menus.gd:706 scripts/ui/skill_sheet.gd:32
+msgid "{n} ponto livre"
+msgstr "{n} 点自由点数"
+
+#: scripts/screens/career_menus.gd:630 scripts/screens/career_menus.gd:1026 scripts/screens/career_menus.gd:1026
+msgid "Meu jogador"
+msgstr "我的球员"
+
+#: scripts/screens/career_menus.gd:638
+msgid "{nome}, {anos} anos, {posicao} {nacao}, {onde}"
+msgstr "{nome}，{anos} 岁，{posicao}，{nacao}，{onde}"
+
+#: scripts/screens/career_menus.gd:640
+msgid "Ficha: {pontos}. {points} pontos de no máximo {num}"
+msgstr "能力：{pontos}。{points} 点，上限 {num}"
+
+#: scripts/screens/career_menus.gd:642
+msgid ", e {livres} para distribuir"
+msgstr "，还有 {livres} 点可分配"
+
+#: scripts/screens/career_menus.gd:642
+msgid "{n} livre"
+msgstr "{n} 点自由"
+
+#: scripts/screens/career_menus.gd:645
+msgid "Posição principal: {positions_line}."
+msgstr "主位置：{positions_line}。"
+
+#: scripts/screens/career_menus.gd:647
+msgid " No {club_name}, você joga de {club}."
+msgstr " 在{club_name}，你踢{club}。"
+
+#: scripts/screens/career_menus.gd:650
+msgid "Contrato: {salary} por mês, por mais {temporadas}{phase}"
+msgstr "合同：月薪 {salary}，还剩 {temporadas}{phase}"
+
+#: scripts/screens/career_menus.gd:650
+msgid ", contando esta"
+msgstr "（含本赛季）"
+
+#: scripts/screens/career_menus.gd:652
+msgid "Contrato: acabou."
+msgstr "合同：已到期。"
+
+#: scripts/screens/career_menus.gd:654
+msgid "Dinheiro guardado: {money}. Valor de mercado: {market_value}"
+msgstr "存款：{money}。身价：{market_value}"
+
+#: scripts/screens/career_menus.gd:659
+msgid "capitão do {club_name}"
+msgstr "{club_name}队长"
+
+#: scripts/screens/career_menus.gd:661
+msgid "capitão da seleção"
+msgstr "国家队队长"
+
+#: scripts/screens/career_menus.gd:663
+msgid "Você é "
+msgstr "你是 "
+
+#: scripts/screens/career_menus.gd:664
+msgid "Reputação: {fame_text}, {p} de 100. Os adversários te marcam de acordo: {attention}"
+msgstr "声望：{fame_text}，{p}/100。对手据此盯防你：{attention}"
+
+#: scripts/screens/career_menus.gd:667
+msgid "Cláusula do contrato: {texto}, bônus de {bonus}."
+msgstr "合同条款：{texto}，奖金 {bonus}。"
+
+#: scripts/screens/career_menus.gd:669
+msgid "Metas nesta temporada: {current} de {current2} cumpridas, {current3} em bônus."
+msgstr "本赛季目标：完成 {current}/{current2}，奖金 {current3}。"
+
+#: scripts/screens/career_menus.gd:671
+msgid "Serviços: "
+msgstr "服务： "
+
+#: scripts/screens/career_menus.gd:671
+msgid "nenhum contratado"
+msgstr "未聘用任何服务"
+
+#: scripts/screens/career_menus.gd:673
+msgid "Nesta temporada: "
+msgstr "本赛季： "
+
+#: scripts/screens/career_menus.gd:675
+msgid "Na carreira: {jogos3}, "
+msgstr "生涯：{jogos3}，"
+
+#: scripts/screens/career_menus.gd:676 scripts/screens/career_menus.gd:1105
+msgid "{defesas3}"
+msgstr "{defesas3}"
+
+#: scripts/screens/career_menus.gd:676
+msgid "{gols3} e {assistencias}"
+msgstr "{gols3}，助攻 {assistencias}"
+
+#: scripts/screens/career_menus.gd:678
+msgid "; pela seleção, {jogos}"
+msgstr "；国家队 {jogos}"
+
+#: scripts/screens/career_menus.gd:680
+msgid "; {titulos}"
+msgstr "；{titulos}"
+
+#: scripts/screens/career_menus.gd:680 scripts/screens/career_menus.gd:1108
+msgid "{n} título"
+msgstr "{n} 个冠军"
+
+#: scripts/screens/career_menus.gd:681
+msgid ". Títulos: {titles}."
+msgstr "。冠军：{titles}。"
+
+#: scripts/screens/career_menus.gd:687
+msgid "{jogos}"
+msgstr "{jogos}"
+
+#: scripts/screens/career_menus.gd:689
+msgid ", {defesas}, {gols}"
+msgstr "，{defesas}，{gols}"
+
+#: scripts/screens/career_menus.gd:691
+msgid ", {gols}, {assistencias}"
+msgstr "，{gols}，助攻 {assistencias}"
+
+#: scripts/screens/career_menus.gd:693
+msgid ", nota média {season_rating}"
+msgstr "，平均评分 {season_rating}"
+
+#: scripts/screens/career_menus.gd:695 scripts/screens/career_menus.gd:1107
+msgid ", {sel_jogos} pela seleção"
+msgstr "，国家队 {sel_jogos}"
+
+#: scripts/screens/career_menus.gd:697
+msgid ", {banco} no banco"
+msgstr "，替补 {banco}"
+
+#: scripts/screens/career_menus.gd:699
+msgid ". Nota da última partida: {last_rating}"
+msgstr "。上一场评分：{last_rating}"
+
+#: scripts/screens/career_menus.gd:706
+msgid "Habilidades: distribuir {pontos}|põe os pontos com esquerda e direita e confirma no fim; o que for confirmado não sai mais"
+msgstr "能力：分配 {pontos}|用左右键加点，最后确认；已确认的点数不能撤回"
+
+#: scripts/screens/career_menus.gd:707
+msgid "Habilidades: {pontos}|os pontos já confirmados não saem mais"
+msgstr "能力：{pontos}|已确认的点数不能撤回"
+
+#: scripts/screens/career_menus.gd:738
+msgid "{habilidade} {nivel}, mais {mais}"
+msgstr "{habilidade} {nivel}，再加 {mais}"
+
+#: scripts/screens/career_menus.gd:740
+msgid "Nenhum ponto novo para confirmar. Volte e ponha pontos nas habilidades com a seta para a direita"
+msgstr "没有新点数可确认。返回后用右方向键给能力加点"
+
+#: scripts/screens/career_menus.gd:743
+msgid "Gastar {pontos} para sempre: {parts}. {left}"
+msgstr "永久消耗 {pontos}：{parts}。{left}"
+
+#: scripts/screens/career_menus.gd:743
+msgid "Ficam {n} livre."
+msgstr "剩余 {n} 点自由。"
+
+#: scripts/screens/career_menus.gd:743
+msgid "Todos os pontos serão distribuídos."
+msgstr "所有点数都会被分配。"
+
+#: scripts/screens/career_menus.gd:744
+msgid "Sim, gastar {pontos}"
+msgstr "是，消耗 {pontos}"
+
+#: scripts/screens/career_menus.gd:745
+msgid "Não, voltar às habilidades"
+msgstr "否，返回能力"
+
+#: scripts/screens/career_menus.gd:759
+msgid "{pontos} para sempre. {free}"
+msgstr "{pontos} 永久生效。{free}"
+
+#: scripts/screens/career_menus.gd:759
+msgid "{n} ponto gasto"
+msgstr "已用 {n} 点"
+
+#: scripts/screens/career_menus.gd:759
+msgid "Ficaram {n} livre."
+msgstr "剩余 {n} 点自由。"
+
+#: scripts/screens/career_menus.gd:759
+msgid "Todos os pontos distribuídos."
+msgstr "所有点数已分配。"
+
+#: scripts/screens/career_menus.gd:790
+msgid "amistosos e a {cont}, no fim da temporada"
+msgstr "友谊赛和{cont}，在赛季末"
+
+#: scripts/screens/career_menus.gd:791
+msgid "as eliminatórias para a Copa do Mundo"
+msgstr "世界杯预选赛"
+
+#: scripts/screens/career_menus.gd:791
+msgid "amistosos e a Copa do Mundo, no fim da temporada"
+msgstr "友谊赛和世界杯，在赛季末"
+
+#: scripts/screens/career_menus.gd:792
+msgid "Nesta temporada a seleção joga {cyc}."
+msgstr "本赛季国家队参加{cyc}。"
+
+#: scripts/screens/career_menus.gd:795
+msgid "Próxima Copa do Mundo: temporada {next}."
+msgstr "下一届世界杯：第 {next} 赛季。"
+
+#: scripts/screens/career_menus.gd:797
+msgid "{name} está na Copa do Mundo desta temporada."
+msgstr "{name}参加本赛季的世界杯。"
+
+#: scripts/screens/career_menus.gd:799
+msgid "{name} não se classificou para a Copa do Mundo desta temporada."
+msgstr "{name}未能晋级本赛季世界杯。"
+
+#: scripts/screens/career_menus.gd:801
+msgid "fora da lista"
+msgstr "未入名单"
+
+#: scripts/screens/career_menus.gd:802
+msgid "O técnico monta a seleção pelo esquema, posição por posição, e chama reservas para a defesa, o meio e o ataque. Hoje você seria {how}."
+msgstr "教练按阵型逐个位置挑选国家队，并为防守、中场和进攻各招替补。目前你会是{how}。"
+
+#: scripts/screens/career_menus.gd:805
+msgid "Pela seleção: {jogos} nesta temporada, {sel_jogos} na carreira, {gols}."
+msgstr "国家队：本赛季 {jogos}，生涯 {sel_jogos}，{gols}。"
+
+#: scripts/screens/career_menus.gd:813
+msgid "{nome}, {posicao}{pontos} pontos"
+msgstr "{nome}，{posicao}，{pontos} 点"
+
+#: scripts/screens/career_menus.gd:814
+msgid "O time da seleção agora: {squad}."
+msgstr "目前的国家队阵容：{squad}。"
+
+#: scripts/screens/career_menus.gd:824
+msgid "Seleções de base: nesta temporada não tem torneio. O Mundial Sub-20 é nas temporadas ímpares e as Olimpíadas, a cada 4 (2, 6, 10...)."
+msgstr "青年国家队：本赛季没有赛事。U20 世界杯在奇数赛季举行，奥运会在每 4 个赛季（第 2、6、10……）。"
+
+#: scripts/screens/career_menus.gd:828
+msgid "{name} nesta temporada, até {limit} anos: você já passou da idade."
+msgstr "本赛季{name}，限 {limit} 岁以下：你已超龄。"
+
+#: scripts/screens/career_menus.gd:831
+msgid "Na sua posição, você seria titular."
+msgstr "在你的位置上，你会是首发。"
+
+#: scripts/screens/career_menus.gd:831
+msgid "Na sua posição, você seria reserva."
+msgstr "在你的位置上，你会是替补。"
+
+#: scripts/screens/career_menus.gd:832
+msgid "Por enquanto, quem joga na sua posição é melhor que você."
+msgstr "目前踢你这个位置的球员比你强。"
+
+#: scripts/screens/career_menus.gd:833
+msgid "{name} nesta temporada, até {limit} anos: {short}, força {level}. {st}"
+msgstr "本赛季{name}，限 {limit} 岁以下：{short}，实力 {level}。{st}"
+
+#: scripts/screens/career_menus.gd:844 scripts/screens/career_menus.gd:1017
+msgid "Proposta: {texto}"
+msgstr "报价：{texto}"
+
+#: scripts/screens/career_menus.gd:845
+msgid "Proposta de {name}. {o}. {club} Se aceitar, você troca de clube agora e joga o resto da temporada por ele"
+msgstr "{name}的报价。{o}。{club} 若接受，你立即转会，本赛季剩余比赛为它效力"
+
+#: scripts/screens/career_menus.gd:846
+msgid "Aceitar e assinar agora"
+msgstr "接受并立即签约"
+
+#: scripts/screens/career_menus.gd:847 scripts/screens/career_menus.gd:1059
+msgid "Ouvir o elenco"
+msgstr "听阵容"
+
+#: scripts/screens/career_menus.gd:850
+msgid "Ficar no clube por enquanto"
+msgstr "暂时留在俱乐部"
+
+#: scripts/screens/career_menus.gd:851
+msgid "Janela do meio da temporada. As propostas valem até a rodada {valor} das ligas"
+msgstr "赛季中期转会窗口。报价有效至联赛第 {valor} 轮"
+
+#: scripts/screens/career_menus.gd:858
+msgid "Gastar o dinheiro: serviços. No banco: {money}"
+msgstr "花钱：服务。存款：{money}"
+
+#: scripts/screens/career_menus.gd:868
+msgid "Habilidade do preparador de habilidade"
+msgstr "技术教练的能力"
+
+#: scripts/screens/career_menus.gd:871
+msgid "Serviços. Enter contrata ou dispensa. Eles são pagos a cada temporada"
+msgstr "服务。回车聘用或解约。每赛季付费"
+
+#: scripts/screens/career_menus.gd:877
+msgid "{fee} por temporada"
+msgstr "每赛季 {fee}"
+
+#: scripts/screens/career_menus.gd:877
+msgid "fica com {real} por cento do salário"
+msgstr "抽取薪水的 {real}%"
+
+#: scripts/screens/career_menus.gd:878
+msgid "Contratado"
+msgstr "已聘用"
+
+#: scripts/screens/career_menus.gd:878
+msgid "Não contratado"
+msgstr "未聘用"
+
+#: scripts/screens/career_menus.gd:895
+msgid "Mais defesas numa partida: {r}."
+msgstr "单场最多扑救：{r}。"
+
+#: scripts/screens/career_menus.gd:896
+msgid "Mais jogos seguidos sem sofrer gol: {r}."
+msgstr "连续零封场次：{r}。"
+
+#: scripts/screens/career_menus.gd:903
+msgid "Mais jogos sem sofrer gol numa temporada: {best_clean}{clean_when}."
+msgstr "单赛季最多零封：{best_clean}{clean_when}。"
+
+#: scripts/screens/career_menus.gd:903 scripts/screens/career_menus.gd:914
+msgid ", na temporada {n}"
+msgstr "，第 {n} 赛季"
+
+#: scripts/screens/career_menus.gd:904
+msgid "Na carreira: {defesas} defesas e {sem_sofrer} jogos sem sofrer gol."
+msgstr "生涯：{defesas} 次扑救，{sem_sofrer} 场零封。"
+
+#: scripts/screens/career_menus.gd:906
+msgid "Mais gols numa partida: {r}."
+msgstr "单场最多进球：{r}。"
+
+#: scripts/screens/career_menus.gd:907
+msgid "Mais jogos seguidos marcando: {r}."
+msgstr "连续进球场次：{r}。"
+
+#: scripts/screens/career_menus.gd:914
+msgid "Mais gols numa temporada: {best_season}{when}."
+msgstr "单赛季最多进球：{best_season}{when}。"
+
+#: scripts/screens/career_menus.gd:915
+msgid "Melhor nota numa partida: {r}."
+msgstr "单场最高评分：{r}。"
+
+#: scripts/screens/career_menus.gd:916
+msgid "Na carreira: {jogos} jogos, {sel_jogos} pela seleção e {base_jogos} pela seleção de base."
+msgstr "生涯：{jogos} 场，国家队 {sel_jogos} 场，青年国家队 {base_jogos} 场。"
+
+#: scripts/screens/career_menus.gd:917
+msgid "Metas cumpridas na carreira: {metas}. Reputação: {fame_text}, {player} de 100."
+msgstr "生涯完成目标：{metas}。声望：{fame_text}，{player}/100。"
+
+#: scripts/screens/career_menus.gd:919
+msgid "Títulos: {titles}{is_empty}"
+msgstr "冠军：{titles}{is_empty}"
+
+#: scripts/screens/career_menus.gd:921
+msgid "Prêmios: {awards}{is_empty}"
+msgstr "奖项：{awards}{is_empty}"
+
+#: scripts/screens/career_menus.gd:943
+msgid "Clubes de outros países"
+msgstr "其他国家的俱乐部"
+
+#: scripts/screens/career_menus.gd:944
+msgid "Seleções"
+msgstr "国家队"
+
+#: scripts/screens/career_menus.gd:948
+msgid ", o seu"
+msgstr "，你的"
+
+#: scripts/screens/career_menus.gd:949 scripts/screens/tournament_menus.gd:141
+msgid "{n} time"
+msgstr "{n} 支球队"
+
+#: scripts/screens/career_menus.gd:950
+msgid ". Enter dá o elenco"
+msgstr "。回车查看阵容"
+
+#: scripts/screens/career_menus.gd:959
+msgid ", seu clube"
+msgstr "，你的俱乐部"
+
+#: scripts/screens/career_menus.gd:975
+msgid "{time}, {apelido}, {lugar}. Elenco: {elenco}. Goleiro: {goleiro}."
+msgstr "{time}，{apelido}，{lugar}。阵容：{elenco}。门将：{goleiro}。"
+
+#: scripts/screens/career_menus.gd:976 scripts/screens/cup_menus.gd:473
+msgid "sem apelido"
+msgstr "无绰号"
+
+#: scripts/screens/career_menus.gd:982
+msgid "Esta é a sua primeira temporada."
+msgstr "这是你的第一个赛季。"
+
+#: scripts/screens/career_menus.gd:985
+msgid "Temporada {temporada}, {anos} anos, {clube}, {liga}: {jogos}"
+msgstr "第 {temporada} 赛季，{anos} 岁，{clube}，{liga}：{jogos}"
+
+#: scripts/screens/career_menus.gd:988
+msgid ", {defesas3}, {h} sem sofrer gol"
+msgstr "，{defesas3}，{h} 场零封"
+
+#: scripts/screens/career_menus.gd:992
+msgid ", campeão: {titulos}"
+msgstr "，冠军：{titulos}"
+
+#: scripts/screens/career_menus.gd:995
+msgid " Nota média {nota}."
+msgstr " 平均评分 {nota}。"
+
+#: scripts/screens/career_menus.gd:997
+msgid " Pela seleção, {jogos}."
+msgstr " 国家队 {jogos}。"
+
+#: scripts/screens/career_menus.gd:999
+msgid " Pela seleção de base, {jogos}."
+msgstr " 青年国家队 {jogos}。"
+
+#: scripts/screens/career_menus.gd:1001
+msgid " Prêmios: {premios}."
+msgstr " 奖项：{premios}。"
+
+#: scripts/screens/career_menus.gd:1005
+msgid " Ganhou {pontos3}."
+msgstr " 获得 {pontos3}。"
+
+#: scripts/screens/career_menus.gd:1020
+msgid "Ficar no {club_name}: contrato de {salary} por mês, por mais {temporadas}"
+msgstr "留在{club_name}：月薪 {salary}，再签 {temporadas}"
+
+#: scripts/screens/career_menus.gd:1023
+msgid "Renovar com o {club_name}: {salary} por mês, {temporadas}, como {role}{is_empty}"
+msgstr "与{club_name}续约：月薪 {salary}，{temporadas}，身份{role}{is_empty}"
+
+#: scripts/screens/career_menus.gd:1028
+msgid "Ouvir de novo o resumo da temporada"
+msgstr "重听赛季总结"
+
+#: scripts/screens/career_menus.gd:1030
+msgid "A temporada que acabou: tabelas e campeões"
+msgstr "刚结束的赛季：积分榜与冠军"
+
+#: scripts/screens/career_menus.gd:1035
+msgid "Encerrar a carreira"
+msgstr "结束生涯"
+
+#: scripts/screens/career_menus.gd:1036
+msgid "Encerrar a carreira aos {age} anos? Não dá para voltar."
+msgstr "{age} 岁就结束生涯？无法撤销。"
+
+#: scripts/screens/career_menus.gd:1037
+msgid "Não, continuar jogando"
+msgstr "否，继续踢"
+
+#: scripts/screens/career_menus.gd:1038
+msgid "Sim, pendurar as chuteiras"
+msgstr "是，挂靴"
+
+#: scripts/screens/career_menus.gd:1040
+msgid "Você pendurou as chuteiras."
+msgstr "你挂靴了。"
+
+#: scripts/screens/career_menus.gd:1044
+msgid "Escolha o seu primeiro clube"
+msgstr "选择你的第一家具乐部"
+
+#: scripts/screens/career_menus.gd:1044
+msgid "Janela de transferências"
+msgstr "转会窗口"
+
+#: scripts/screens/career_menus.gd:1057
+msgid "Proposta de {name}{nick}. {o}. Joga no estilo {style}.{is_empty}"
+msgstr "{name}{nick}的报价。{o}。踢{style}风格。{is_empty}"
+
+#: scripts/screens/career_menus.gd:1058
+msgid "Aceitar e assinar o contrato"
+msgstr "接受并签约"
+
+#: scripts/screens/career_menus.gd:1070
+msgid "Contrato assinado com o {name}! {salary} por mês, {temporadas}. Começa a temporada {season_no}.{c}"
+msgstr "已与{name}签约！月薪 {salary}，{temporadas}。从第 {season_no} 赛季开始。{c}"
+
+#: scripts/screens/career_menus.gd:1076
+msgid "Você fica no {club_name}. Começa a temporada {season_no}.{c}"
+msgstr "你留在{club_name}。从第 {season_no} 赛季开始。{c}"
+
+#: scripts/screens/career_menus.gd:1092
+msgid " (sua)"
+msgstr "（你的）"
+
+#: scripts/screens/career_menus.gd:1095
+msgid "Temporada {season_no}. Enter abre as tabelas"
+msgstr "第 {season_no} 赛季。回车打开积分榜"
+
+#: scripts/screens/career_menus.gd:1104
+msgid "Carreira encerrada. {name} jogou {temporadas}, {partidas}, "
+msgstr "生涯结束。{name}效力 {temporadas}，出场 {partidas}，"
+
+#: scripts/screens/career_menus.gd:1105
+msgid "{gols3}"
+msgstr "{gols3}"
+
+#: scripts/screens/career_menus.gd:1108
+msgid ", {titulos} e juntou {money}."
+msgstr "，{titulos}，共赚得 {money}。"
+
+#: scripts/screens/career_menus.gd:1111
+msgid "Títulos: {titles}."
+msgstr "冠军：{titles}。"
+
+#: scripts/screens/career_menus.gd:1113
+msgid "Começar uma carreira nova"
+msgstr "开始新生涯"
+
+#: scripts/screens/training_scenarios.gd:9
+msgid "Chutar contra o goleiro"
+msgstr "对着门将射门"
+
+#: scripts/screens/training_scenarios.gd:10
+msgid "Bola a 20 metros do gol, de frente para o goleiro. Depois de gol, defesa ou bola fora, recomeça."
+msgstr "球在球门 20 米处，正对门将。进球、扑出或球出界后重新开始。"
+
+#: scripts/screens/training_scenarios.gd:11
+msgid "Assistir o goleiro defender"
+msgstr "观看门将扑救"
+
+#: scripts/screens/training_scenarios.gd:12
+msgid "Você fica ao lado da área. A cada 4 segundos sai um chute: ouça o goleiro ficar, andar de lado ou mergulhar."
+msgstr "你站在禁区旁。每 4 秒有一次射门：听门将站住、侧移或倒地。"
+
+#: scripts/screens/training_scenarios.gd:13
+msgid "Ouvir espalmadas"
+msgstr "听拨球"
+
+#: scripts/screens/training_scenarios.gd:14
+msgid "Chutes fortes perto das mãos do goleiro, a cada 4 segundos, para ouvir a espalmada e o rebote."
+msgstr "大力射门打向门将手边，每 4 秒一次，听拨出和补射。"
+
+#: scripts/screens/training_scenarios.gd:15
+msgid "Espalmadas com e sem Força"
+msgstr "有力量与没力量的拨球"
+
+#: scripts/screens/training_scenarios.gd:16
+msgid "Como Ouvir espalmadas, mas o goleiro alterna entre Força 0 e Força 3. Com 3, a bola vai bem mais longe. Eu digo qual é qual."
+msgstr "与「听拨球」相同，但门将在力量 0 和力量 3 之间交替。力量 3 时球会飞得远得多。我会说明哪个是哪个。"
+
+#: scripts/screens/training_scenarios.gd:17
+msgid "Trombar no goleiro"
+msgstr "撞上门将"
+
+#: scripts/screens/training_scenarios.gd:18
+msgid "Você começa na pequena área, de frente para o goleiro. Ande para cima e encoste nele."
+msgstr "你从小禁区出发，正对门将。向上走并撞到他。"
+
+#: scripts/screens/training_scenarios.gd:19
+msgid "Andar pelas regiões do campo"
+msgstr "在场地区域中行走"
+
+#: scripts/screens/training_scenarios.gd:20
+msgid "Você começa na defesa, no centro. Ao mudar de região, o som vai para o lado novo; o tom sobe no ataque e desce na defesa. São nove regiões: esquerda, centro e direita; defesa, meio e ataque."
+msgstr "你从中场靠后的防守位置出发。换区域时声音会移到新的方向；进攻时音调升高，防守时降低。共九个区域：左、中、右；防守、中场和进攻。"
+
+#: scripts/screens/training_scenarios.gd:21
+msgid "Ficar sem fôlego"
+msgstr "耗尽体能"
+
+#: scripts/screens/training_scenarios.gd:22
+msgid "Você começa com pouco fôlego. Segure Shift e corra até zerar: você para por 2 a 3 segundos e ouve a respiração. O coração bate a cada 10 por cento perdidos. E diz o seu fôlego."
+msgstr "出发时体能很少。按住 Shift 一直跑到耗尽：你会停住 2 到 3 秒并听到呼吸声。每失去 10% 有一次心跳。按 E 报出体能。"
+
+#: scripts/screens/training_scenarios.gd:23
+msgid "Andar pela torcida da lateral"
+msgstr "沿着边线走过观众席"
+
+#: scripts/screens/training_scenarios.gd:24
+msgid "Você começa na lateral esquerda, junto da sua torcida. Ande até a outra lateral: a sua vai baixando à esquerda e a do adversário cresce à direita."
+msgstr "你从左路边线出发，靠近你的球迷。走到另一侧边线：你的球迷声在左边减弱，对手的在右边增强。"
+
+#: scripts/screens/training_scenarios.gd:25
+msgid "Torcida que reage ao jogo"
+msgstr "观众随比赛反应"
+
+#: scripts/screens/training_scenarios.gd:26
+msgid "Seu time começa ganhando de 1 a 0: a sua torcida, à esquerda, fica mais animada. Perto do gol, anima a de quem ataca; chute rente à trave para o uuuh. Falta ganha vaia de quem sofreu; no gol, uma comemora e a outra lamenta. No segundo tempo elas trocam de lado."
+msgstr "你的球队开局 1 比 0 领先：左侧你的球迷更兴奋。靠近球门时，进攻一方的球迷更热烈；射门擦柱会有「呜」的叹息。犯规时被犯一方的球迷发出嘘声；进球时一方欢呼，另一方叹息。下半场两队交换边。"
+
+#: scripts/screens/training_scenarios.gd:27
+msgid "Resumo do fim da partida"
+msgstr "比赛结束摘要"
+
+#: scripts/screens/training_scenarios.gd:28
+msgid "Um 2 contra 2 no segundo tempo, a 25 segundos do fim. No apito, ouça o resumo: gols, trave, defesas, posse e o craque. Ele também fica nas estatísticas."
+msgstr "下半场 2 对 2，距结束 25 秒。哨响后听摘要：进球、中柱、扑救、控球和最佳球员。它也会出现在数据中。"
+
+#: scripts/screens/training_scenarios.gd:29
+msgid "Duelo devagar, com explicação"
+msgstr "慢速对抗，带讲解"
+
+#: scripts/screens/training_scenarios.gd:30
+msgid "O adversário vem devagar. Segure J para o duelo. São três bipes graves: ele dribla no segundo; no terceiro, aperte K. Depois eu digo como foi o seu tempo."
+msgstr "对手慢慢逼近。按住 J 进入对抗。有三声低音提示：他在第二声盘带；第三声时按 K。之后我会说明你的时机如何。"
+
+#: scripts/screens/training_scenarios.gd:31
+msgid "Defender o atacante"
+msgstr "防守前锋"
+
+#: scripts/screens/training_scenarios.gd:32
+msgid "O adversário vem no ritmo normal. Segure J para o duelo: no terceiro bipe, K dá o bote. Ou segure K para o carrinho, a partir de 3 metros. Mais longe, mais fôlego."
+msgstr "对手以正常节奏逼近。按住 J 进入对抗：第三声提示时按 K 上抢。或者从 3 米外按住 K 滑铲。距离越远，消耗体能越多。"
+
+#: scripts/screens/training_scenarios.gd:34
+msgid "Você tem a bola e o adversário vem desarmar. No duelo, aperte K no terceiro bipe, o mais agudo e alto. Eu digo como foi o seu tempo."
+msgstr "你控球，对手上来抢。对抗中在第三声（最高最尖）提示时按 K。我会说明你的时机如何。"
+
+#: scripts/screens/training_scenarios.gd:35
+msgid "Onze contra onze: ouvir as posições"
+msgstr "十一人对十一人：听位置"
+
+#: scripts/screens/training_scenarios.gd:37
+msgid "11 contra 11, dois tempos de 1 minuto, campo de 100 por 150 metros, os dois times no 4-4-2. Você é um centroavante. Ouça cada bot na sua região. U e I dizem onde estão os aliados."
+msgstr "11 对 11，两节各 1 分钟，球场 100 乘 150 米，双方都踢 4-4-2。你是中锋。听每个电脑球员所在区域。U 和 I 报出队友位置。"
+
+#: scripts/screens/training_scenarios.gd:38
+msgid "Partida curta"
+msgstr "短场比赛"
+
+#: scripts/screens/training_scenarios.gd:39
+msgid "Um contra um com dois tempos de 30 segundos, para ouvir o relógio, o intervalo e o fim."
+msgstr "一对一，两节各 30 秒，用来听计时、中场和终场。"
+
+#: scripts/screens/training_scenarios.gd:40
+msgid "Ouvir bolas paradas"
+msgstr "听定位球"
+
+#: scripts/screens/training_scenarios.gd:41
+msgid "A cada 7 segundos há uma bola parada, sua ou do adversário. Ouça o apito de cada uma. Você pode cobrar as suas."
+msgstr "每 7 秒有一次定位球，你的或对手的。听每种哨声。你可以主罚自己的。"
+
+#: scripts/screens/training_scenarios.gd:43
+msgid "Você e dois aliados contra três adversários que só marcam. U escolhe o aliado à frente e I o de trás. F com a bola passa; sem a bola, pede o passe."
+msgstr "你和两名队友对阵三名只盯人的对手。U 选择身前队友，I 选择身后队友。有球时 F 传球；无球时 F 要球。"
+
+#: scripts/screens/training_scenarios.gd:45
+msgid "Você tem a bola e vem um carrinho. No bipe agudo, logo antes do contato, aperte K."
+msgstr "你控球，有人滑铲而来。在尖音提示、接触前按 K。"
+
+#: scripts/screens/training_scenarios.gd:47
+msgid "Você está na marca do pênalti. Segure J para a força e solte quando a mira estiver no lugar. O goleiro escolhe um canto na hora."
+msgstr "你站在点球点。按住 J 蓄力，瞄准到位时松开。门将在射门瞬间选择一侧。"
+
+#: scripts/screens/training_scenarios.gd:48
+msgid "Cobrar falta"
+msgstr "主罚任意球"
+
+#: scripts/screens/training_scenarios.gd:51
+msgid "Você é o goleiro e o adversário cobra falta, com três na barreira. No chute, um som diz onde a bola vai passar, com três bipes: do segundo ao terceiro, J espalma; depois, agarra. Seta e J mergulha. Eu digo o resultado e as suas defesas."
+msgstr "你是门将，对手罚任意球，人墙三人。射门时会有声音说明球将经过的位置，并有三声提示：第二到第三声之间按 J 拨出；之后按 J 抱住。方向键加 J 倒地扑救。我会说明结果和你的扑救数。"
+
+#: scripts/screens/training_scenarios.gd:55
+msgid "Um aliado cruza o escanteio. Você é o único do seu time na área; os outros aliados esperam fora dela. Quando a bola sobe, um som toca onde ela vai chegar: subindo, o ponto está à frente; descendo, atrás; um bipe duplo diz que você chegou. Três bipes marcam o tempo, como no gol: depois do terceiro, J cabeceia para o gol, F escora para um aliado e K domina no peito; entre o segundo e o terceiro, sai fraco. Os zagueiros também disputam. Eu digo o resultado e as bolas que você ganhou."
+msgstr "队友开出角球。你是本方禁区内唯一球员，其他队友在禁区外等待。球升起时会有声音指示落点：上行表示落点在前方，下行表示在后方；双声提示表示你已到位。三声提示标记时机，和射门一样：第三声后按 J 头球攻门，F 摆渡给队友，K 胸部停球；第二到第三声之间触球会软弱无力。对方后卫也会争抢。我会说明结果和你争到的球。"
+
+#: scripts/screens/training_scenarios.gd:58
+msgid "Disputa de pênaltis"
+msgstr "点球大战"
+
+#: scripts/screens/training_scenarios.gd:60
+msgid "Um empate que vai direto aos pênaltis: cinco para cada time, alternados. Na sua vez, você cobra; na do adversário, ouça o seu goleiro."
+msgstr "平局直接进入点球：双方各五球，交替进行。轮到你时你主罚；轮到对手时听你的门将。"
+
+#: scripts/screens/training_scenarios.gd:61
+msgid "Defender chutes como goleiro"
+msgstr "作为门将扑救射门"
+
+#: scripts/screens/training_scenarios.gd:62
+msgid "Você é o goleiro. A cada 4 segundos sai um chute. Um som diz onde a bola vai passar, com três bipes: J do segundo ao terceiro espalma; depois do terceiro, agarra. Seta e J mergulha; no meio, só J. Um J por chute. Mergulhar gasta fôlego. E diz quanto você tem. Com a bola, J segurado chuta. Saindo da área, você joga como linha."
+msgstr "你是门将。每 4 秒有一次射门。会有声音说明球将经过的位置，并有三声提示：第二到第三声之间按 J 拨出；第三声之后按 J 抱住。方向键加 J 倒地扑救；中路只按 J。每次射门只按一次 J。倒地扑救消耗体能。按 E 报出剩余体能。手中有球时按住 J 开大脚。离开禁区你就按场上球员踢。"
+
+#: scripts/screens/training_scenarios.gd:71
+msgid "Um empate que vai direto aos pênaltis, com você no gol. Ouça o som de onde a bola vai passar e os três bipes: do segundo ao terceiro, J espalma; depois, agarra. Seta e J mergulha. Um J por cobrança. Seu time cobra com os aliados."
+msgstr "平局直接进入点球，你守门。听球将经过的位置和三声提示：第二到第三声之间按 J 拨出；之后按 J 抱住。方向键加 J 倒地。每次罚球只按一次 J。你的球队由队友主罚。"
+
+#: scripts/screens/training_scenarios.gd:78
+msgid "Um atacante vem do meio com a bola, sem chutar. Ouça os passos e o radar dele. Quando ele estiver bem perto, aperte K: você sai nos pés dele e fica com a bola. Se ele passar por você, recomeça."
+msgstr "一名前锋带球从中路过来，不会射门。听他的脚步和雷达。当他很近时按 K：你出击封堵并拿到球。若他过掉你，重新开始。"
+
+#: scripts/screens/training_scenarios.gd:80
+msgid "Treino de goleiro"
+msgstr "门将训练"
+
+#: scripts/screens/training_scenarios.gd:82
+msgid "Um atacante vem do meio com a bola. Ouça os passos e o radar. No chute, um som diz onde ela vai passar, com três bipes: do segundo ao terceiro, J espalma; depois, agarra. Seta e J mergulha; no meio, só J. Se ele entrar na área, K sai nos pés dele. Saindo da área, você joga como linha, e o gol fica aberto."
+msgstr "一名前锋带球从中路过来。听脚步和雷达。射门时会有声音说明球将经过的位置，并有三声提示：第二到第三声之间按 J 拨出；之后按 J 抱住。方向键加 J 倒地；中路只按 J。若他进入禁区，按 K 出击封堵。离开禁区你就按场上球员踢，球门会空着。"
+
+#: scripts/screens/training_scenarios.gd:428 scripts/screens/training_scenarios.gd:480
+msgid "O goleiro defendeu."
+msgstr "门将扑出了。"
+
+#: scripts/screens/training_scenarios.gd:430 scripts/screens/training_scenarios.gd:482
+msgid "Para fora."
+msgstr "偏出。"
+
+#: scripts/screens/training_scenarios.gd:432
+msgid "Na barreira."
+msgstr "打在人墙上。"
+
+#: scripts/screens/training_scenarios.gd:434
+msgid "Seu aliado dominou na área."
+msgstr "你的队友在禁区内停住了球。"
+
+#: scripts/screens/training_scenarios.gd:436
+msgid "O adversário cortou."
+msgstr "对手解围了。"
+
+#: scripts/screens/training_scenarios.gd:441
+msgid "Gol dele."
+msgstr "他进球了。"
+
+#: scripts/screens/training_scenarios.gd:443
+msgid "Defendido."
+msgstr "扑出。"
+
+#: scripts/screens/training_scenarios.gd:445
+msgid "Para fora, defendido."
+msgstr "偏出，被扑出。"
+
+#: scripts/screens/training_scenarios.gd:447
+msgid "Desarme, seu time ficou com a bola."
+msgstr "抢断，你的球队拿到球。"
+
+#: scripts/screens/training_scenarios.gd:449
+msgid "O adversário dominou a bola."
+msgstr "对手控住了球。"
+
+#: scripts/screens/training_scenarios.gd:458
+msgid "{texto} {certos} de {total} defendidos."
+msgstr "{texto} 扑出 {certos}/{total}。"
+
+#: scripts/screens/training_scenarios.gd:460
+msgid "{texto} {certos} de {total} com chance."
+msgstr "{texto} 把握住 {certos}/{total} 次机会。"
+
+#: scripts/screens/training_scenarios.gd:461
+msgid "{texto} {certos} de {total} gols."
+msgstr "{texto} 打进 {certos}/{total} 球。"
+
+#: scripts/screens/training_scenarios.gd:478
+msgid "Gol de cabeça!"
+msgstr "头球破门！"
+
+#: scripts/screens/training_scenarios.gd:486
+msgid "O goleiro saiu e pegou."
+msgstr "门将出击拿到了。"
+
+#: scripts/screens/training_scenarios.gd:486
+msgid "O goleiro saiu e socou."
+msgstr "门将出击拳击出。"
+
+#: scripts/screens/training_scenarios.gd:490
+msgid "Escorou para um aliado."
+msgstr "摆渡给队友。"
+
+#: scripts/screens/training_scenarios.gd:490
+msgid "Um aliado escorou."
+msgstr "一名队友摆渡。"
+
+#: scripts/screens/training_scenarios.gd:492
+msgid "Um aliado dominou."
+msgstr "一名队友停住了球。"
+
+#: scripts/screens/training_scenarios.gd:494
+msgid "O adversário ficou com a bola."
+msgstr "对手拿到球。"
+
+#: scripts/screens/training_scenarios.gd:496
+msgid "Sem lance."
+msgstr "没有形成攻门。"
+
+#: scripts/screens/training_scenarios.gd:503
+msgid "{texto} {certos} de {total} bolas ganhas."
+msgstr "{texto} 争到 {certos}/{total} 个球。"
+
+#: scripts/screens/training_scenarios.gd:535
+msgid "Sem lance, de novo."
+msgstr "又没有形成攻门。"
+
+#: scripts/screens/training_scenarios.gd:541
+msgid "Ele passou direto por você."
+msgstr "他直接过掉了你。"
+
+#: scripts/screens/training_scenarios.gd:568
+msgid "Força 3."
+msgstr "力量 3。"
+
+#: scripts/screens/training_scenarios.gd:568
+msgid "Força 0."
+msgstr "力量 0。"
+
+#: scripts/screens/training_screen.gd:223
+msgid "Você está assistindo à partida."
+msgstr "你正在观战。"
+
+#: scripts/screens/training_screen.gd:223
+msgid "Você voltou para a partida."
+msgstr "你回到了比赛。"
+
+#: scripts/screens/training_screen.gd:225 scripts/screens/training_screen.gd:228 scripts/screens/training_screen.gd:228
+msgid "Online."
+msgstr "联机。"
+
+#: scripts/screens/training_screen.gd:233
+msgid "Prática: {nome}."
+msgstr "训练：{nome}。"
+
+#: scripts/screens/training_screen.gd:234
+msgid "Escape pausa."
+msgstr "Escape 暂停。"
+
+#: scripts/screens/training_screen.gd:444 scripts/screens/tutorial.gd:43 scripts/screens/tutorial.gd:115
+msgid "De novo."
+msgstr "再来一次。"
+
+#: scripts/screens/training_screen.gd:489
+msgid "Sem placar no treino livre."
+msgstr "自由训练没有比分。"
+
+#: scripts/screens/training_screen.gd:517
+msgid "Cancelar a partida|não conta, e todos voltam à sala"
+msgstr "取消比赛|不计成绩，所有人回到房间"
+
+#: scripts/screens/training_screen.gd:518
+msgid "Menu, o jogo continua"
+msgstr "菜单，比赛继续"
+
+#: scripts/screens/training_screen.gd:519 scripts/screens/training_screen.gd:530
+msgid "Continuar"
+msgstr "继续"
+
+#: scripts/screens/training_screen.gd:520 scripts/screens/training_screen.gd:536 scripts/ui/help_menu.gd:241
+msgid "Ajuda: teclas"
+msgstr "帮助：按键"
+
+#: scripts/screens/training_screen.gd:532
+msgid "Repetir a instrução"
+msgstr "重读说明"
+
+#: scripts/screens/training_screen.gd:535 scripts/screens/training_screen.gd:555
+msgid "Pular esta lição"
+msgstr "跳过本课"
+
+#: scripts/screens/training_screen.gd:537
+msgid "Abandonar a partida. Não conta, e você joga de novo depois"
+msgstr "放弃比赛。不计成绩，之后可以重新开始"
+
+#: scripts/screens/training_screen.gd:539
+msgid "Tutorial, pausa"
+msgstr "教程，暂停"
+
+#: scripts/screens/training_screen.gd:553
+msgid "Ouvir os sons desta lição|escolha um som para ouvir antes de começar"
+msgstr "听本课的声音|开始前可选择试听某个声音"
+
+#: scripts/screens/training_screen.gd:554
+msgid "Entendi, começar"
+msgstr "明白了，开始"
+
+#: scripts/screens/training_screen.gd:567
+msgid "Sons desta lição. Enter toca o som"
+msgstr "本课的声音。回车播放"
+
+#: scripts/screens/training_screen.gd:575
+msgid "Valendo!"
+msgstr "开始！"
+
+#: scripts/screens/training_screen.gd:591
+msgid "Tutorial concluído"
+msgstr "教程完成"
+
+#: scripts/screens/training_screen.gd:593
+msgid "Fazer o tutorial de novo"
+msgstr "重新做教程"
+
+#: scripts/screens/tutorial.gd:20
+msgid "Andar"
+msgstr "行走"
+
+#: scripts/screens/tutorial.gd:21 scripts/ui/sound_glossary.gd:34
+msgid "Seus passos"
+msgstr "你的脚步"
+
+#: scripts/screens/tutorial.gd:22 scripts/screens/tutorial.gd:34 scripts/ui/sound_glossary.gd:38
+msgid "Limite do campo: você chegou na linha"
+msgstr "球场边界：你到了线上"
+
+#: scripts/screens/tutorial.gd:23
+msgid "Neste jogo você se guia pelo som: use fones. Use as setas para andar; cima é sempre na direção do gol que você ataca, baixo é o seu gol, e os lados são as laterais. Em qualquer hora, Escape pausa, F1 abre a ajuda e R repete a última fala. Agora ande uns 10 metros para cima."
+msgstr "这个游戏靠声音辨位：请戴耳机。用方向键移动；向上永远朝你进攻的球门，向下是你的球门，两侧是边线。任何时候 Escape 暂停，F1 打开帮助，R 重读上一句。现在向上走约 10 米。"
+
+#: scripts/screens/tutorial.gd:24
+msgid "Segure a seta para cima. C diz onde você está."
+msgstr "按住上方向键。C 报出你的位置。"
+
+#: scripts/screens/tutorial.gd:25
+msgid "Perguntar onde estão as coisas"
+msgstr "询问东西在哪里"
+
+#: scripts/screens/tutorial.gd:26
+msgid "Quando se perder, pergunte. Tab diz onde está a bola, com a direção e a distância. C diz onde você está no campo. X diz onde está o adversário mais perto, ou quem tem a bola. As perguntas não param o jogo. Agora aperte Tab, depois C e depois X."
+msgstr "迷路时就问。Tab 报出球的位置、方向和距离。C 报出你在场上的位置。X 报出最近的对手或持球人。提问不会暂停比赛。现在按 Tab，再按 C，再按 X。"
+
+#: scripts/screens/tutorial.gd:27
+msgid "Aperte Tab, C e X, uma de cada vez, e ouça a resposta."
+msgstr "依次按 Tab、C 和 X，听回答。"
+
+#: scripts/screens/tutorial.gd:28
+msgid "Achar a bola"
+msgstr "找到球"
+
+#: scripts/screens/tutorial.gd:29 scripts/ui/sound_glossary.gd:15
+msgid "Bipe da bola solta: onde ela está. Mais rápido de perto, grave atrás, mais alto à frente, agudo colada. Com alguém com a bola, toca o radar dessa pessoa. Aqui: atrás, à frente, colada"
+msgstr "散球的提示音：它在哪。越近越快，身后低，身前高，贴脚最尖。有人持球时，播放那人的雷达音。现在：后、前、贴脚"
+
+#: scripts/screens/tutorial.gd:30 scripts/ui/sound_glossary.gd:16
+msgid "Bola rolando"
+msgstr "滚动的球"
+
+#: scripts/screens/tutorial.gd:31
+msgid "Ouça o bipe da bola: quanto mais perto, mais rápido; grave quando ela está atrás de você, agudo quando está colada. Tab diz onde ela está. Vá até a bola: encostando nela, você domina."
+msgstr "听球的提示音：越近越快；球在身后为低音，贴脚为高音。Tab 报出位置。走向球：碰到它你就停住球。"
+
+#: scripts/screens/tutorial.gd:32
+msgid "Aperte Tab: eu digo a direção e a distância da bola. Vire para lá e ande até o bipe ficar bem rápido."
+msgstr "按 Tab：我会报出球的方向和距离。转向那里，走到提示音变得很急。"
+
+#: scripts/screens/tutorial.gd:33
+msgid "Levar a bola"
+msgstr "带球"
+
+#: scripts/screens/tutorial.gd:35
+msgid "Agora a bola está no seu pé, e ela vai junto quando você anda. Ande para cima, até perto da área do adversário. A uns 30 metros do gol começa a tocar a mira, um tique-taque que vai de um lado ao outro do gol: ela mostra para onde o chute vai."
+msgstr "现在球在你脚下，你走它就跟着。向上走到对方禁区附近。距球门约 30 米时开始有瞄准音，一种左右扫过球门的滴答声：它显示射门会飞向哪边。"
+
+#: scripts/screens/tutorial.gd:36
+msgid "C diz sua posição e a distância até o gol adversário."
+msgstr "C 报出你的位置和到对方球门的距离。"
+
+#: scripts/screens/tutorial.gd:37
+msgid "Correr e fôlego"
+msgstr "奔跑与体能"
+
+#: scripts/screens/tutorial.gd:38 scripts/ui/sound_glossary.gd:40
+msgid "Coração: uma batida a cada 10 por cento de fôlego perdido. Cheio é grave, no ouvido direito; quase vazio é agudo, no esquerdo. Aqui: de cheio a vazio"
+msgstr "心跳：每失去 10% 体能有一次。满体能时低沉，在右耳；快耗尽时尖锐，在左耳。现在：从满到空"
+
+#: scripts/screens/tutorial.gd:39 scripts/ui/sound_glossary.gd:41
+msgid "Respiração pesada: fôlego baixo. Os outros ouvem de onde você está"
+msgstr "沉重呼吸：体能低。其他人能听出你在哪"
+
+#: scripts/screens/tutorial.gd:40 scripts/ui/sound_glossary.gd:42
+msgid "Sem fôlego: você para de 2 a 3 segundos"
+msgstr "体能为零：你会停住 2 到 3 秒"
+
+#: scripts/screens/tutorial.gd:41
+msgid "Segure Shift enquanto anda para correr. Correr gasta fôlego: a cada 10 por cento perdidos o coração dá uma batida, e com pouco fôlego a sua respiração fica pesada. Se chegar a zero, você fica parado por alguns segundos. Andando ou parado, o fôlego volta. Corra até ouvir algumas batidas e então aperte E para saber quanto resta."
+msgstr "移动时按住 Shift 奔跑。奔跑消耗体能：每失去 10% 有一次心跳，体能低时呼吸变重。若降到零，你会停住几秒。行走或静止时体能会恢复。跑到听见几次心跳，然后按 E 看还剩多少。"
+
+#: scripts/screens/tutorial.gd:42
+msgid "Segure Shift e a seta para cima por alguns segundos. Depois aperte E."
+msgstr "按住 Shift 和上方向键几秒。然后按 E。"
+
+#: scripts/screens/tutorial.gd:44
+msgid "Chutar"
+msgstr "射门"
+
+#: scripts/screens/tutorial.gd:45 scripts/screens/tutorial.gd:159 scripts/ui/sound_glossary.gd:21
+msgid "Bipes da força do chute, cada um mais forte. Aqui: os três e o último"
+msgstr "射门力量的提示音，一声比一声强。现在：三声和最后一声"
+
+#: scripts/screens/tutorial.gd:47 scripts/ui/sound_glossary.gd:24
+msgid "Chute forte"
+msgstr "大力射门"
+
+#: scripts/screens/tutorial.gd:48 scripts/ui/sound_glossary.gd:25
+msgid "Na trave"
+msgstr "中柱"
+
+#: scripts/screens/tutorial.gd:49 scripts/screens/tutorial.gd:123 scripts/ui/sound_glossary.gd:26
+msgid "Rede: gol, ou você encostou nela"
+msgstr "球网：进球，或你碰到了网"
+
+#: scripts/screens/tutorial.gd:50
+msgid "A mira vai e volta pelo gol. O som fica agudo quando ela está dentro do gol e abafado quando o goleiro está no caminho. Segure J: cada bipe é um chute mais forte. Solte J quando a mira estiver aguda e limpa. Faça um gol."
+msgstr "瞄准音在球门范围内来回移动。在门内时声音尖锐，门将挡在前面时发闷。按住 J：每声提示代表更大的力量。当瞄准音尖锐且没有闷音时松开 J。进一个球。"
+
+#: scripts/screens/tutorial.gd:51
+msgid "Espere a mira ficar aguda sem soar abafada, e solte J nessa hora. Não segure demais: depois do bipe mais agudo o chute sai fraco."
+msgstr "等瞄准音变尖且不闷时松开 J。不要按太久：最尖的一声之后射门会无力。"
+
+#: scripts/screens/tutorial.gd:52
+msgid "Quase! De novo."
+msgstr "差一点！再来。"
+
+#: scripts/screens/tutorial.gd:53
+msgid "Desarmar"
+msgstr "抢断"
+
+#: scripts/screens/tutorial.gd:54 scripts/ui/sound_glossary.gd:59
+msgid "No duelo defendendo, três bipes graves: 2, 3 e 4. Aqui: 2 e 3"
+msgstr "防守方对抗中有三声低音提示：2、3 和 4。现在：2 和 3"
+
+#: scripts/screens/tutorial.gd:55 scripts/ui/sound_glossary.gd:60
+msgid "Hora do bote: o terceiro bipe que você ouve. Aperte K"
+msgstr "上抢时机：你听到的第三声提示。按 K"
+
+#: scripts/screens/tutorial.gd:56 scripts/ui/sound_glossary.gd:62
+msgid "Bote"
+msgstr "上抢"
+
+#: scripts/screens/tutorial.gd:57 scripts/screens/tutorial.gd:66 scripts/ui/sound_glossary.gd:63
+msgid "Tempo perfeito no duelo"
+msgstr "对抗中的完美时机"
+
+#: scripts/screens/tutorial.gd:58 scripts/screens/tutorial.gd:148 scripts/ui/sound_glossary.gd:43
+msgid "Radar do adversário: onde ele está com a bola. Mais rápido de perto"
+msgstr "对手雷达：他带球的位置。越近越快"
+
+#: scripts/screens/tutorial.gd:59
+msgid "Agora sem a bola. O adversário vem conduzindo, devagar. Segure J: você vai até ele e começa o duelo; com Shift, vai correndo. Pode soltar quando os bipes começarem. Você ouve três bipes: ele dribla no segundo. Aperte K no terceiro bipe. Ganhe a bola dele. Para um carrinho, segure K."
+msgstr "现在无球。对手慢慢带球过来。按住 J：你跑向他并开始对抗；配合 Shift 则奔跑前往。提示音开始后可以松开。你会听到三声提示：他在第二声盘带。第三声时按 K。把球抢过来。要滑铲则按住 K。"
+
+#: scripts/screens/tutorial.gd:60
+msgid "Conte: bipe, drible, e aperte K no terceiro. Depois de cada duelo eu digo como foi o seu tempo."
+msgstr "数着：提示、盘带，在第三声按 K。每次对抗后我会说明你的时机如何。"
+
+#: scripts/screens/tutorial.gd:61 scripts/screens/tutorial.gd:151
+msgid "Não foi dessa vez. De novo."
+msgstr "这次没成功。再来。"
+
+#: scripts/screens/tutorial.gd:62
+msgid "Driblar"
+msgstr "盘带"
+
+#: scripts/screens/tutorial.gd:63 scripts/ui/sound_glossary.gd:57
+msgid "No duelo com a bola, três bipes: 1, 2 e 3. Aqui: 1 e 2"
+msgstr "控球对抗中有三声提示：1、2 和 3。现在：1 和 2"
+
+#: scripts/screens/tutorial.gd:64 scripts/ui/sound_glossary.gd:58
+msgid "Hora de driblar: o terceiro bipe, mais agudo e alto. Aperte K"
+msgstr "盘带时机：第三声，最高最尖。按 K"
+
+#: scripts/screens/tutorial.gd:67
+msgid "Agora você ataca. O adversário vem desarmar. Quando o duelo começar, aperte K no terceiro bipe, o mais agudo e alto, para driblar. Passe por ele."
+msgstr "现在你进攻。对手上来抢。对抗开始后，在第三声（最高最尖）提示时按 K 盘带。过掉他。"
+
+#: scripts/screens/tutorial.gd:68
+msgid "Conte: bipe, bipe, e aí aperte K. Quem erra o tempo perde a bola."
+msgstr "数着：一声、两声，然后按 K。时机错了就会丢球。"
+
+#: scripts/screens/tutorial.gd:69
+msgid "Ele levou essa. De novo."
+msgstr "这次他赢了。再来。"
+
+#: scripts/screens/tutorial.gd:71 scripts/screens/tutorial.gd:80 scripts/ui/sound_glossary.gd:64
+msgid "Carrinho vindo"
+msgstr "滑铲来袭"
+
+#: scripts/screens/tutorial.gd:72 scripts/ui/sound_glossary.gd:67
+msgid "Aviso de carrinho: pule agora, com K"
+msgstr "滑铲警报：现在按 K 跳过"
+
+#: scripts/screens/tutorial.gd:73 scripts/ui/sound_glossary.gd:68
+msgid "Pulo do carrinho"
+msgstr "跳过滑铲"
+
+#: scripts/screens/tutorial.gd:74 scripts/screens/tutorial.gd:81 scripts/ui/sound_glossary.gd:65
+msgid "Carrinho que pegou o alvo"
+msgstr "滑铲命中目标"
+
+#: scripts/screens/tutorial.gd:75
+msgid "O adversário vai dar um carrinho em você. Você ouve o carrinho vindo e, logo antes do contato, um bipe agudo de aviso. Nessa hora, aperte K para pular."
+msgstr "对手要对你滑铲。你会听到滑铲逼近，并在接触前有一声尖音警报。这时按 K 跳过。"
+
+#: scripts/screens/tutorial.gd:76
+msgid "Não aperte no começo do carrinho: espere o bipe agudo de aviso."
+msgstr "不要在滑铲开始时按：等那声尖音警报。"
+
+#: scripts/screens/tutorial.gd:77
+msgid "Pegou você. De novo."
+msgstr "他铲到你了。再来。"
+
+#: scripts/screens/tutorial.gd:78
+msgid "Dar um carrinho"
+msgstr "实施滑铲"
+
+#: scripts/screens/tutorial.gd:79 scripts/ui/sound_glossary.gd:66
+msgid "Carrinho pronto: você segurou K o bastante"
+msgstr "滑铲就绪：你按 K 的时间够长"
+
+#: scripts/screens/tutorial.gd:82
+msgid "Há outro jeito de tomar a bola: o carrinho. Sem a bola, segure K. Depois de um bipe, o seu jogador vai sozinho até quem está com a bola e desliza; com Shift, ele vai correndo. Soltar K antes cancela. Errando, você fica no chão e depois anda devagar por um instante; e por trás pode ser falta com cartão. Agora segure K e não solte."
+msgstr "还有另一种抢球方式：滑铲。无球时按住 K。一声提示后，你的球员会自行跑向持球人并滑行；配合 Shift 则奔跑前往。提前松开 K 取消。铲空的话你会倒地，随后短暂减速；从背后铲可能犯规吃牌。现在按住 K 不要松。"
+
+#: scripts/screens/tutorial.gd:83
+msgid "Segure K sem soltar até ouvir o seu jogador deslizar."
+msgstr "按住 K 不放，直到听到你的球员滑行。"
+
+#: scripts/screens/tutorial.gd:84
+msgid "Errou o carrinho. De novo, segurando K."
+msgstr "滑铲没铲到。再来，按住 K。"
+
+#: scripts/screens/tutorial.gd:85
+msgid "Passar"
+msgstr "传球"
+
+#: scripts/screens/tutorial.gd:86 scripts/screens/tutorial.gd:153 scripts/ui/sound_glossary.gd:100
+msgid "Aliado escolhido para o passe"
+msgstr "已选定的传球队友"
+
+#: scripts/screens/tutorial.gd:87 scripts/screens/tutorial.gd:93 scripts/ui/sound_glossary.gd:49
+msgid "Radar do aliado: pulsa onde ele está quando um aliado leva a bola"
+msgstr "队友雷达：队友带球时在他位置脉动"
+
+#: scripts/screens/tutorial.gd:88 scripts/screens/tutorial.gd:154 scripts/ui/sound_glossary.gd:39
+msgid "Sino de erro: ninguém para passar, ou o goleiro segurando a bola demais"
+msgstr "错误提示音：没有人可传，或门将持球太久"
+
+#: scripts/screens/tutorial.gd:89
+msgid "Agora você tem um aliado. U escolhe entre os aliados que estão à sua frente, I entre os que estão atrás, e eu digo onde ele está. Com a bola no pé, aperte F para passar para ele."
+msgstr "现在你有一名队友。U 在身前的队友中选择，I 在身后的队友中选择，我会报出他的位置。球在脚下时按 F 传给他。"
+
+#: scripts/screens/tutorial.gd:90
+msgid "Aperte U e depois F."
+msgstr "按 U，然后按 F。"
+
+#: scripts/screens/tutorial.gd:91
+msgid "Pedir a bola"
+msgstr "要球"
+
+#: scripts/screens/tutorial.gd:92 scripts/ui/sound_glossary.gd:101
+msgid "Pedido de passe"
+msgstr "要球提示"
+
+#: scripts/screens/tutorial.gd:94
+msgid "Agora o seu aliado está com a bola. Sem a bola, aperte F para pedir o passe. Quando a bola vier, você domina sozinho."
+msgstr "现在你的队友控球。无球时按 F 要球。球过来后你会自动停球。"
+
+#: scripts/screens/tutorial.gd:95
+msgid "Só F. Se a bola passar, vá atrás dela pelo bipe."
+msgstr "只按 F。若球漏过，跟着提示音去追。"
+
+#: scripts/screens/tutorial.gd:96
+msgid "Cabecear o cruzamento"
+msgstr "头球攻门"
+
+#: scripts/screens/tutorial.gd:98
+msgid "Bola alta chegando: três bipes. Depois do terceiro, J, F ou K"
+msgstr "高球来了：三声提示。第三声后按 J、F 或 K"
+
+#: scripts/screens/tutorial.gd:101
+msgid "Agora uma bola alta. Seu aliado vai cruzar o escanteio, e você está na área. Quando a bola sobe, um som toca onde ela vai chegar: subindo, o ponto está à frente; descendo, atrás. Um bipe duplo diz que você chegou. Três bipes marcam o tempo, como no gol: depois do terceiro, J cabeceia para o gol, F escora para um aliado e K domina no peito; entre o segundo e o terceiro, sai fraco. Para você cruzar, de qualquer lugar, segure F: a mira anda pela área, e soltar F cruza."
+msgstr "现在是一个高球。队友要开角球，你在禁区内。球升起时会有声音指示落点：上行表示落点在前方，下行表示在后方。双声提示表示你已到位。三声提示标记时机，和射门一样：第三声后按 J 头球攻门，F 摆渡给队友，K 胸部停球；第二到第三声之间触球会软弱无力。想传中时，在任何位置按住 F：瞄准点会在禁区移动，松开 F 即传中。"
+
+#: scripts/screens/tutorial.gd:102
+msgid "Ande para a frente enquanto o som sobe e para trás enquanto desce. Pare no bipe duplo. Conte os bipes e aperte J logo depois do terceiro."
+msgstr "声音上行时向前走，下行时向后走。在双声提示处停住。数好提示，在第三声后立刻按 J。"
+
+#: scripts/screens/tutorial.gd:103
+msgid "Não alcançou. De novo."
+msgstr "没够到。再来。"
+
+#: scripts/screens/tutorial.gd:104
+msgid "Como é uma partida"
+msgstr "一场比赛是怎样的"
+
+#: scripts/screens/tutorial.gd:105 scripts/ui/sound_glossary.gd:80
+msgid "Apito de começo e de lateral: um"
+msgstr "开球和界外球哨声：一声"
+
+#: scripts/screens/tutorial.gd:106 scripts/ui/sound_glossary.gd:81
+msgid "Apito de escanteio: dois, subindo"
+msgstr "角球哨声：两声，上行"
+
+#: scripts/screens/tutorial.gd:107 scripts/ui/sound_glossary.gd:82
+msgid "Apito de tiro de meta: dois, descendo"
+msgstr "球门球哨声：两声，下行"
+
+#: scripts/screens/tutorial.gd:108 scripts/ui/sound_glossary.gd:83
+msgid "Apito de falta: dois iguais"
+msgstr "犯规哨声：两声同调"
+
+#: scripts/screens/tutorial.gd:109 scripts/ui/sound_glossary.gd:84
+msgid "Apito de pênalti: três iguais"
+msgstr "点球哨声：三声同调"
+
+#: scripts/screens/tutorial.gd:110 scripts/ui/sound_glossary.gd:88
+msgid "Fim do primeiro tempo: três"
+msgstr "上半场结束：三声"
+
+#: scripts/screens/tutorial.gd:111 scripts/ui/sound_glossary.gd:89
+msgid "Fim de jogo: quatro"
+msgstr "全场结束：四声"
+
+#: scripts/screens/tutorial.gd:112 scripts/ui/sound_glossary.gd:92
+msgid "Torcida: cada time tem a sua, a sua à esquerda no primeiro tempo e à direita no segundo"
+msgstr "球迷：每队都有自己的球迷，上半场你的在左，下半场在右"
+
+#: scripts/screens/tutorial.gd:113
+msgid "Para terminar, o que acontece num jogo. O apito avisa: um para saída e lateral, dois subindo para escanteio, dois descendo para tiro de meta, dois iguais para falta. Na lateral, no escanteio e na falta, pode abrir o menu Quem cobra: escolha com as setas e Enter; quem cobra chuta com J ou passa com F. Cada time tem a sua torcida, de um lado do campo. T diz o placar e o tempo. Aperte T."
+msgstr "最后讲讲比赛中会发生什么。哨声提示：一声为开球和界外球，两声上行为角球，两声下行为球门球，两声同调为犯规。界外球、角球和犯规时可能打开「谁来主罚」菜单：用方向键选择、回车确认；主罚者按 J 射门或按 F 传球。每队都有自己的球迷，各占球场一侧。T 报出比分和时间。按 T。"
+
+#: scripts/screens/tutorial.gd:114
+msgid "Aperte T."
+msgstr "按 T。"
+
+#: scripts/screens/tutorial.gd:122
+msgid "Andar no gol"
+msgstr "在门前移动"
+
+#: scripts/screens/tutorial.gd:124
+msgid "Você é o goleiro do gol de baixo. Para cima é o campo, e as setas andam. Dentro da área você é goleiro; se sair dela, joga como jogador de linha e o gol fica aberto. C diz onde você está no gol. Em qualquer hora, Escape pausa, F1 abre a ajuda e R repete a última fala. Ande para trás até encostar na rede do fundo do gol: ela faz barulho quando você encosta."
+msgstr "你是下方球门的门将。向上是球场，方向键移动。禁区内你是门将；离开禁区就按场上球员踢，球门会空着。C 报出你在门前的站位。任何时候 Escape 暂停，F1 打开帮助，R 重读上一句。向后走直到碰到球门后网：碰到时网会响。"
+
+#: scripts/screens/tutorial.gd:125
+msgid "Segure a seta para baixo. As redes dos lados também fazem barulho: é assim que você se localiza no gol."
+msgstr "按住下方向键。两侧的网也会响：这就是你在门前定位的方式。"
+
+#: scripts/screens/tutorial.gd:126
+msgid "Defender no meio"
+msgstr "中路扑救"
+
+#: scripts/screens/tutorial.gd:127 scripts/screens/tutorial.gd:135 scripts/screens/tutorial.gd:142
+msgid "No gol: um som constante de onde a bola vai passar, cada vez mais alto. Agudo vai no gol, grave vai fora"
+msgstr "门前：会有持续音指示球将经过的位置，越来越响。高音在门内，低音偏出"
+
+#: scripts/screens/tutorial.gd:128 scripts/screens/tutorial.gd:136 scripts/ui/sound_glossary.gd:77
+msgid "No gol, três bipes: o primeiro avisa; J entre o segundo e o terceiro espalma; depois do terceiro, agarra. Um J por chute"
+msgstr "门前有三声提示：第一声提醒；第二到第三声之间按 J 拨出；第三声之后按 J 抱住。每次射门只按一次 J"
+
+#: scripts/screens/tutorial.gd:129 scripts/ui/sound_glossary.gd:73
+msgid "O goleiro agarrou a bola"
+msgstr "门将抱住了球"
+
+#: scripts/screens/tutorial.gd:130 scripts/ui/sound_glossary.gd:74
+msgid "Espalmada"
+msgstr "拨出"
+
+#: scripts/screens/tutorial.gd:131
+msgid "Agora vem um chute bem no meio do gol. Um som constante toca de onde ela vai passar por você, e três bipes marcam o tempo. Do segundo ao terceiro bipe, J espalma; depois do terceiro, J encaixa. Aperte J no tempo: você defende de pé."
+msgstr "现在射门正对球门中央。会有持续音指示球经过你的位置，并有三声提示标记时机。第二到第三声之间按 J 拨出；第三声之后按 J 抱住。按准时机：你可以站立扑出。"
+
+#: scripts/screens/tutorial.gd:132
+msgid "Espere o terceiro bipe e aperte J. Só vale o primeiro J: cedo demais, antes do segundo bipe, é erro; tarde demais, a bola passa."
+msgstr "等第三声提示再按 J。只有第一次 J 有效：太早（第二声之前）算失误；太晚球就过去了。"
+
+#: scripts/screens/tutorial.gd:133 scripts/screens/tutorial.gd:140
+msgid "Passou. De novo."
+msgstr "球进了。再来。"
+
+#: scripts/screens/tutorial.gd:134
+msgid "Mergulhar"
+msgstr "倒地扑救"
+
+#: scripts/screens/tutorial.gd:137 scripts/ui/sound_glossary.gd:71
+msgid "Mergulho do goleiro. No gol, seta para o lado e depois J. Só J defende de pé, no meio"
+msgstr "门将倒地扑救。门前按侧向方向键再按 J。只有 J 是站立扑中路"
+
+#: scripts/screens/tutorial.gd:138
+msgid "Agora o chute vai num canto. O som vem do lado em que a bola vai passar. Aperte a seta para aquele lado e, depois do terceiro bipe, J: você mergulha e encaixa."
+msgstr "现在射门飞向一侧。声音来自球将经过的那一侧。按该侧方向键，然后在第三声提示后按 J：你会倒地并抱住球。"
+
+#: scripts/screens/tutorial.gd:139
+msgid "Ouça de que lado vem o som. Segure a seta desse lado e aperte J depois do terceiro bipe."
+msgstr "听声音来自哪一侧。按住该侧方向键，在第三声提示后按 J。"
+
+#: scripts/screens/tutorial.gd:141
+msgid "Bola para fora"
+msgstr "球偏出"
+
+#: scripts/screens/tutorial.gd:143
+msgid "Nem todo chute precisa de defesa. O som constante diz se vai no gol: agudo vai no gol, grave vai para fora. Agora vem um chute para fora. Ouça o som grave e deixe passar, sem apertar J."
+msgstr "不是每脚射门都需要扑救。持续音会说明是否射正：高音在门内，低音偏出。现在这一脚会偏出。听到低音就放过去，不要按 J。"
+
+#: scripts/screens/tutorial.gd:144
+msgid "Som grave: não faça nada."
+msgstr "低音：什么都不要按。"
+
+#: scripts/screens/tutorial.gd:145
+msgid "Essa ia para fora. De novo."
+msgstr "这球本来会偏出。再来。"
+
+#: scripts/screens/tutorial.gd:146
+msgid "Sair nos pés"
+msgstr "出击封堵"
+
+#: scripts/screens/tutorial.gd:147 scripts/ui/sound_glossary.gd:72
+msgid "No gol: o atacante está ao alcance. Um bipe agudo e fraco, uma vez: K sai nos pés dele"
+msgstr "门前：前锋进入范围。一声短促的尖音：按 K 出击封堵"
+
+#: scripts/screens/tutorial.gd:149
+msgid "Um atacante vem com a bola até a sua área, sem chutar. Ouça os passos e o radar dele. Quando ele estiver bem perto, a uns 2 metros, aperte K: você sai nos pés dele e fica com a bola. De longe, você cai e ele passa."
+msgstr "一名前锋带球进入你的禁区，不会射门。听他的脚步和雷达。当他很近、约 2 米时按 K：你出击封堵并拿到球。距离太远你会倒地，他则过去。"
+
+#: scripts/screens/tutorial.gd:150
+msgid "X diz onde ele está e a que distância. Espere ele chegar bem perto, a uns 2 metros, e aperte K."
+msgstr "X 报出他的位置和距离。等他靠近到约 2 米，再按 K。"
+
+#: scripts/screens/tutorial.gd:152
+msgid "Repor a bola"
+msgstr "发球"
+
+#: scripts/screens/tutorial.gd:155
+msgid "Agora a bola está na sua mão, e seus dois aliados estão à frente. U escolhe o aliado, e eu digo onde ele está. F passa para ele."
+msgstr "现在球在你手上，两名队友在前方。U 选择队友，我会报出他的位置。F 传给他。"
+
+#: scripts/screens/tutorial.gd:156
+msgid "Aperte U e depois F. Não segure a bola por mais de 10 segundos: ela sai sozinha."
+msgstr "按 U，然后按 F。不要持球超过 10 秒：球会自动发出。"
+
+#: scripts/screens/tutorial.gd:157
+msgid "Não chegou. De novo."
+msgstr "没传到。再来。"
+
+#: scripts/screens/tutorial.gd:158
+msgid "Chutar longe"
+msgstr "开大脚"
+
+#: scripts/screens/tutorial.gd:160
+msgid "Com a bola na mão você também pode chutar longe. Segure J: cada bipe manda a bola mais longe, e do terceiro em diante ela vai pelo alto. A seta puxa o chute para um lado, e eu digo qual. Solte J para chutar. Não segure demais."
+msgstr "手持球时也可以开大脚。按住 J：每声提示让球飞得更远，第三声起为高空球。方向键把球拉向一侧，我会说明是哪侧。松开 J 出球。不要按太久。"
+
+#: scripts/screens/tutorial.gd:161
+msgid "Segure J, conte dois ou três bipes e solte."
+msgstr "按住 J，数两声或三声提示后松开。"
+
+#: scripts/screens/tutorial.gd:162
+msgid "A bola saiu sozinha. De novo: segure J e solte."
+msgstr "球自动发出了。再来：按住 J 再松开。"
+
+#: scripts/screens/tutorial.gd:207
+msgid "Tutorial de goleiro: {n} lições curtas. Leia a instrução e escolha Entendi para começar. Escape pausa."
+msgstr "门将教程：{n} 节短课。读说明，选择「明白了」开始。Escape 暂停。"
+
+#: scripts/screens/tutorial.gd:208
+msgid "Tutorial de jogador de linha: {n} lições curtas. Leia a instrução e escolha Entendi para começar. Escape pausa."
+msgstr "场上球员教程：{n} 节短课。读说明，选择「明白了」开始。Escape 暂停。"
+
+#: scripts/screens/tutorial.gd:258
+msgid "Lição {n} de {total}: {nome}."
+msgstr "第 {n} 课，共 {total} 课：{nome}。"
+
+#: scripts/screens/tutorial.gd:304
+msgid "Isso!"
+msgstr "就是这样！"
+
+#: scripts/screens/tutorial.gd:304
+msgid "Muito bem!"
+msgstr "很好！"
+
+#: scripts/screens/tutorial.gd:304
+msgid "Boa!"
+msgstr "不错！"
+
+#: scripts/screens/tutorial.gd:311 scripts/screens/tutorial.gd:318
+msgid "Dica: {dica}"
+msgstr "提示：{dica}"
+
+#: scripts/screens/tutorial.gd:314
+msgid "Se preferir, aperte Escape e escolha Pular esta lição. Dá para voltar a ela depois."
+msgstr "如果愿意，按 Escape 并选择「跳过本课」。之后可以回来再练。"
+
+#: scripts/screens/tutorial.gd:337
+msgid "O goleiro pegou. Solte J quando a mira estiver aguda e sem abafar."
+msgstr "门将扑住了。等瞄准音尖锐且不闷时再松开 J。"
+
+#: scripts/screens/tutorial.gd:339
+msgid "Foi para fora. Solte J só com a mira aguda, que é dentro do gol."
+msgstr "球偏出了。只在瞄准音尖锐（即门内）时松开 J。"
+
+#: scripts/screens/tutorial.gd:343
+msgid "Você apertou J cedo demais. Espere o terceiro bipe."
+msgstr "你按 J 太早了。等第三声提示。"
+
+#: scripts/screens/tutorial.gd:345
+msgid "Você apertou J tarde demais. Aperte logo que ouvir o terceiro bipe."
+msgstr "你按 J 太晚了。听到第三声就立刻按。"
+
+#: scripts/screens/tutorial.gd:347
+msgid "Passou sem o seu J. Aperte J quando ouvir o terceiro bipe."
+msgstr "你没按 J，球过去了。听到第三声提示时按 J。"
+
+#: scripts/screens/tutorial.gd:349
+msgid "O tempo foi bom, mas não alcançou. Segure a seta do lado do som antes do J."
+msgstr "时机对了，但没够到。在按 J 之前先按住声音那侧的方向键。"
+
+#: scripts/screens/tutorial.gd:359
+msgid "Tutorial de goleiro concluído! Para treinar mais, jogue no gol ou use a Prática. F1 mostra as teclas."
+msgstr "门将教程完成！想多练可以踢门将位置或使用专项训练。F1 显示按键。"
+
+#: scripts/screens/tutorial.gd:360
+msgid "Tutorial concluído! A Prática repete cada lição. F1 mostra as teclas. No gol há outro tutorial."
+msgstr "教程完成！专项训练可以重复每一课。F1 显示按键。门将位置另有一套教程。"
+
+#: scripts/ui/controls_menu.gd:9
+msgid "Andar e correr"
+msgstr "移动与奔跑"
+
+#: scripts/ui/controls_menu.gd:10
+msgid "Jogadas|chute, drible, passe e escolha do aliado"
+msgstr "技术动作|射门、盘带、传球和选择队友"
+
+#: scripts/ui/controls_menu.gd:11
+msgid "Informações|bola, posições, fôlego, placar, repetir e ajuda"
+msgstr "信息|球、位置、体能、比分、重读和帮助"
+
+#: scripts/ui/controls_menu.gd:13
+msgid "Pausa, sala e espectador"
+msgstr "暂停、房间与观战"
+
+#: scripts/ui/controls_menu.gd:14
+msgid "Chat e mensagens"
+msgstr "聊天与消息"
+
+#: scripts/ui/controls_menu.gd:15
+msgid "Atalhos|opções, ping, tela cheia, administração, amigos e jogadores online"
+msgstr "快捷键|设置、延迟、全屏、管理、好友和在线玩家"
+
+#: scripts/ui/controls_menu.gd:25
+msgid "Configurar"
+msgstr "配置"
+
+#: scripts/ui/controls_menu.gd:32
+msgid "Botões padrão restaurados."
+msgstr "已恢复默认按钮。"
+
+#: scripts/ui/controls_menu.gd:32
+msgid "Teclas padrão restauradas."
+msgstr "已恢复默认按键。"
+
+#: scripts/ui/controls_menu.gd:33
+msgid "Restaurar os botões padrão"
+msgstr "恢复默认按钮"
+
+#: scripts/ui/controls_menu.gd:33
+msgid "Restaurar as teclas padrão"
+msgstr "恢复默认按键"
+
+#: scripts/ui/controls_menu.gd:35
+msgid "Teclas e controle. Enter numa ação troca a tecla ou o botão"
+msgstr "按键与手柄。在某项动作上按回车可更换按键或按钮"
+
+#: scripts/ui/controls_menu.gd:46
+msgid "{grupo}, no controle"
+msgstr "{grupo}（手柄）"
+
+#: scripts/ui/controls_menu.gd:46
+msgid "{grupo}, no teclado"
+msgstr "{grupo}（键盘）"
+
+#: scripts/ui/controls_menu.gd:54
+msgid "Aperte o novo botão para {acao}. Escape cancela."
+msgstr "为{acao}按下新按钮。Escape 取消。"
+
+#: scripts/ui/controls_menu.gd:56
+msgid "Aperte a nova tecla para {acao}. Escape cancela."
+msgstr "为{acao}按下新按键。Escape 取消。"
+
+#: scripts/ui/help_menu.gd:9
+msgid "Seta para cima e para baixo andam na lista, e uma letra vai ao próximo item que começa com ela. Enter escolhe. Espaço lê a descrição. Escape volta. Home e End vão ao primeiro e ao último item."
+msgstr "上下方向键在列表中移动，按字母键跳到下一个以该字母开头的项目。回车选择。空格朗读说明。Escape 返回。Home 和 End 跳到首项和末项。"
+
+#: scripts/ui/help_menu.gd:10
+msgid "Seta para a esquerda e para a direita mudam um deslizante ou um seletor. No deslizante, Home vai ao máximo e End ao mínimo. Enter marca ou desmarca uma caixa de seleção."
+msgstr "左右方向键调整滑块或选择器。在滑块上，Home 到最大，End 到最小。回车勾选或取消复选框。"
+
+#: scripts/ui/help_menu.gd:11
+msgid "R repete a última fala. F11 liga e desliga a tela cheia. F2 diz o ping do online, em milissegundos."
+msgstr "R 重读上一句。F11 开关全屏。F2 播报联机延迟，单位为毫秒。"
+
+#: scripts/ui/help_menu.gd:12
+msgid "F3 abre as Opções por cima de qualquer tela: menus, partida, pausa, sala, tutorial, campeonato e carreira. Escape, Voltar ou F3 fecham, e você volta onde estava. Contra o computador, a partida pausa enquanto isso. No online, ela segue para todos, e as suas teclas não chegam ao jogo."
+msgstr "F3 可在任何界面上层打开设置：菜单、比赛、暂停、房间、教程、锦标赛和生涯。按 Escape、返回或 F3 关闭，回到原来的位置。对阵电脑时比赛会暂停；联机时比赛照常进行，你的按键不会传入比赛。"
+
+#: scripts/ui/help_menu.gd:14 scripts/ui/help_menu.gd:218
+msgid "Campos de texto"
+msgstr "文本输入框"
+
+#: scripts/ui/help_menu.gd:15
+msgid "Nome, senha, endereço, feedback e outros textos são campos de edição. No campo, é só digitar. Seta para cima ou para baixo sai dele, e o texto fica. Enter vai ao próximo item. Escape desfaz o que você escreveu; sem mudança, volta o menu. No campo, as teclas do jogo ficam paradas. F2, F11 e o volume continuam valendo."
+msgstr "名字、密码、地址、反馈等文本都在输入框中编辑。在输入框里直接打字。上下方向键离开输入框，已输入内容保留。回车跳到下一项。Escape 撤销你输入的内容；没有改动则返回菜单。在输入框内，游戏按键不生效。F2、F11 和音量仍然可用。"
+
+#: scripts/ui/help_menu.gd:16
+msgid "Valem as teclas de sempre: setas, Home, End, Ctrl para ir por palavra, Shift para selecionar, Ctrl A seleciona tudo, Ctrl C copia, Ctrl X recorta, Ctrl V cola e Ctrl Z desfaz. Digitar não faz som."
+msgstr "通用按键照常有效：方向键、Home、End、Ctrl 按词移动、Shift 选择、Ctrl+A 全选、Ctrl+C 复制、Ctrl+X 剪切、Ctrl+V 粘贴、Ctrl+Z 撤销。打字没有声音。"
+
+#: scripts/ui/help_menu.gd:17
+msgid "O campo de senha é sempre falado pelo jogo, nunca pelo leitor de tela: a cada tecla ele diz um caractere, e quantos já tem. Não dá para copiar nem recortar. Se o seu leitor fala as teclas em qualquer lugar, desligue isso antes de digitar a senha."
+msgstr "密码框始终由游戏朗读，绝不由读屏软件朗读：每按一键读一个字符，并读出已输入几位。不能复制或剪切。如果你的读屏在任何地方都朗读按键，输入密码前请先关闭该功能。"
+
+#: scripts/ui/help_menu.gd:18
+msgid "Letra que o campo não aceita, ou texto grande demais, toca o sino de erro."
+msgstr "输入框不接受的字符，或文本过长时，会响错误提示音。"
+
+#: scripts/ui/help_menu.gd:20 scripts/ui/help_menu.gd:183 scripts/ui/help_menu.gd:218
+msgid "Movimento"
+msgstr "移动"
+
+#: scripts/ui/help_menu.gd:21
+msgid "Setas ou W A S D: andar. Para cima é sempre o gol que você ataca."
+msgstr "方向键或 W A S D：移动。向上永远是你进攻的球门。"
+
+#: scripts/ui/help_menu.gd:22
+msgid "Shift: correr. Gasta fôlego."
+msgstr "Shift：奔跑。消耗体能。"
+
+#: scripts/ui/help_menu.gd:25
+msgid "Page Up aumenta e Page Down diminui a música, em qualquer tela."
+msgstr "任何界面下 Page Up 增大、Page Down 减小音乐音量。"
+
+#: scripts/ui/help_menu.gd:27 scripts/ui/help_menu.gd:187 scripts/ui/help_menu.gd:218
+msgid "Com a bola"
+msgstr "有球时"
+
+#: scripts/ui/help_menu.gd:28
+msgid "J ou Espaço: segure para armar o chute e solte para chutar. A mira soa a até 30 metros do gol e vai de um lado ao outro: agudo é no gol, abafado é o goleiro na frente. Segurar demais dá chute fraco."
+msgstr "J 或空格：按住蓄力，松开射门。瞄准音最远到球门 30 米，并左右扫动：高音在门内，闷音是门将挡在前面。按太久会射门无力。"
+
+#: scripts/ui/help_menu.gd:29
+msgid "F: passa para o aliado escolhido. Sem escolha, vai para o aliado livre mais à frente."
+msgstr "F：传给已选队友。未选择时，传给最前方无人防守的队友。"
+
+#: scripts/ui/help_menu.gd:31
+msgid "U e I escolhem o aliado do passe. U escolhe entre os que estão à sua frente e I entre os de trás, do mais perto ao mais longe. Aperte de novo para o próximo. Quando um aliado pede a bola, o passe fica nele: F passa para quem pediu."
+msgstr "U 和 I 选择传球对象。U 在身前的队友中选择，I 在身后的队友中选择，由近到远。再按一次换下一个。有队友要球时，传球对象锁定为他：按 F 传给他。"
+
+#: scripts/ui/help_menu.gd:32
+msgid "No duelo, no terceiro bipe, o mais agudo e alto: K dribla. As setas não fazem nada: você segue em frente."
+msgstr "对抗中，第三声提示音（最高最尖）响起时按 K 盘带。方向键无效：你会继续前进。"
+
+#: scripts/ui/help_menu.gd:33 scripts/ui/help_menu.gd:192
+msgid "Os bipes do duelo dizem o seu papel: agudos, você tem a bola e estão te desarmando; graves, você defende. O bipe da hora de agir é mais alto e agudo: com a bola, o terceiro; defendendo, o quarto. O seu tempo para acertar é o mesmo em qualquer dificuldade: ela só muda os bots."
+msgstr "对抗提示音说明你的角色：高音表示你控球、对方在抢；低音表示你在防守。该行动的提示音更高更尖：控球时是第三声，防守时是第四声。你按准的时间窗口在任何难度下都一样：难度只影响电脑。"
+
+#: scripts/ui/help_menu.gd:34
+msgid "K: pula o carrinho. Aperte perto do contato, depois do bipe agudo."
+msgstr "K：跳过滑铲。在接触前、尖音提示后按下。"
+
+#: scripts/ui/help_menu.gd:37 scripts/ui/help_menu.gd:196 scripts/ui/help_menu.gd:218
+msgid "Sem a bola"
+msgstr "无球时"
+
+#: scripts/ui/help_menu.gd:38
+msgid "J: segure para ir até a bola e começar o duelo; com Shift, você vai correndo. Depois pode soltar. No terceiro bipe que você ouve, aperte K para dar o bote. Sem K não há bote."
+msgstr "J：按住跑向球并开始对抗；配合 Shift 则奔跑前往。之后可以松开。听到第三声提示音时按 K 上抢。不按 K 就不会上抢。"
+
+#: scripts/ui/help_menu.gd:39
+msgid "Sem a bola, segure K um instante: carrinho em quem está com ela, de qualquer lugar. Depois do bipe, seu jogador vai até ele e desliza a 6 metros; com Shift, vai correndo. Soltar K cancela. Se errar, você fica no chão 1,2 segundo e depois, por 2 segundos, anda na metade da velocidade, sem carrinho nem desarme. Não vale no duelo."
+msgstr "无球时短按 K：从任何位置滑铲持球人。提示音后，你的球员会跑向他并滑行 6 米；配合 Shift 则奔跑前往。松开 K 取消。若铲空，你会在草地上躺 1.2 秒，随后 2 秒内以半速移动，且无法滑铲或抢断。对抗中无效。"
+
+#: scripts/ui/help_menu.gd:40
+msgid "F: pede a bola. O aliado com a bola passa para você."
+msgstr "F：要球。控球的队友会传给你。"
+
+#: scripts/ui/help_menu.gd:43
+msgid "Para jogar no gol: Jogar, Partida única, Posição, Goleiro. Na partida, você defende o gol e os aliados são bots. No treino livre, um atacante vem para cima."
+msgstr "想当门将：开始游戏、单场比赛、位置、门将。比赛中你守门，队友是电脑。自由训练中会有一名前锋攻上来。"
+
+#: scripts/ui/help_menu.gd:44
+msgid "Setas: andar. Para cima é o lado do campo. Shift corre e gasta fôlego."
+msgstr "方向键：移动。向上是球场的一侧。Shift 奔跑并消耗体能。"
+
+#: scripts/ui/help_menu.gd:45 scripts/ui/help_menu.gd:207
+msgid "Você pode sair da área. Dentro da área do seu gol, você é goleiro. Saindo, eu digo Fora da área, e você joga como linha: chuta, passa, desarma, dribla e escolhe o aliado. O gol fica aberto e os aliados podem passar para você. Os sons de chute no gol só tocam dentro da área. Voltando, você é goleiro de novo e, se vier com a bola, ela vai para a mão. Depois de uma bola parada, você não volta sozinho para o gol."
+msgstr "你可以离开禁区。在本方禁区内你是门将。离开后我会说「出禁区」，你按场上球员踢：射门、传球、抢断、盘带和选择队友。球门会空着，队友可以传给你。射门音效只在禁区内播放。回到禁区你又成为门将，若带球回来，球会到手上。定位球之后，你不会自动回到门前。"
+
+#: scripts/ui/help_menu.gd:46
+msgid "Dá para entrar no gol. A rede faz barulho quando você encosta, do lado onde está. Os jogadores não atravessam o gol."
+msgstr "可以进入球门。碰到球网时，网会按你所在的一侧发出声音。球员不会穿过球门。"
+
+#: scripts/ui/help_menu.gd:47
+msgid "J ou Espaço, sem a bola: defende de pé a bola que vem em você."
+msgstr "J 或空格，无球时：站立扑出正面来球。"
+
+#: scripts/ui/help_menu.gd:48
+msgid "Seta para o lado, ou A ou D, e depois J: mergulha para aquele lado. Depois você fica um instante no chão."
+msgstr "侧向方向键，或 A、D，再按 J：向该侧倒地扑救。之后你会在地上停留片刻。"
+
+#: scripts/ui/help_menu.gd:49 scripts/ui/help_menu.gd:206
+msgid "São três bipes, do lado de onde vem a bola. O primeiro avisa. J entre o segundo e o terceiro espalma. J depois do terceiro, antes de a bola chegar, agarra. A defesa vale onde a bola passar pelas mãos ou pelo corpo."
+msgstr "有三声提示音，来自球飞来的一侧。第一声提醒。在第二声和第三声之间按 J 拨出。第三声之后、球到达之前按 J 抱住。扑救只在球经过手或身体的位置有效。"
+
+#: scripts/ui/help_menu.gd:50
+msgid "Um J por chute. Antes do segundo bipe é cedo, em cima da bola é tarde, e apertar sem parar não defende. Num chute no seu gol, um som constante toca de onde a bola vai passar e aumenta: agudo vai no gol, grave vai para fora. No tutorial, eu também digo o lado, e há mais tempo. A dificuldade escolhida só muda os bots."
+msgstr "每次射门只按一次 J。第二声之前太早，球到跟前太晚，连按也扑不住。对方射门时，球将经过的位置会响起持续音并逐渐增强：高音在门内，低音偏出。教程中我还会说出方向，时间也更宽裕。所选难度只影响电脑。"
+
+#: scripts/ui/help_menu.gd:51
+msgid "F sem a bola: pede a bola."
+msgstr "F，无球时：要球。"
+
+#: scripts/ui/help_menu.gd:52
+msgid "K: sai nos pés de quem tem a bola. Mais longe, menos chance. Um bipe agudo avisa quando ele entra no alcance. Se falhar, você cai e ele passa. Cada saída gasta fôlego, mesmo sem ninguém perto: sem fôlego, não dá para sair."
+msgstr "K：出击封堵持球人的脚下。距离越远成功率越低。尖音提示表示他进入范围。若失败，你会倒地，他则过去。每次出击都消耗体能，即使附近没人：没体能就无法出击。"
+
+#: scripts/ui/help_menu.gd:53
+msgid "Com a bola na mão: F passa, U escolhe o aliado à frente e I o de trás. Segure J para chutar longe: cada bipe vai mais longe, do terceiro em diante pelo alto, e a seta puxa para o lado. Depois de 10 segundos, a bola sai sozinha."
+msgstr "手持球时：F 传球，U 选择身前队友，I 选择身后队友。按住 J 长传：每声提示更远，第三声起为高空球，方向键控制左右。10 秒后球会自动发出。"
+
+#: scripts/ui/help_menu.gd:54
+msgid "C: sua posição no gol. X ou G: o adversário mais perto, ou quem tem a bola."
+msgstr "C：你在门前的站位。X 或 G：最近的对手，或持球人。"
+
+#: scripts/ui/help_menu.gd:56
+msgid "Regras e bolas paradas"
+msgstr "规则与定位球"
+
+#: scripts/ui/help_menu.gd:57
+msgid "Falta na área é pênalti: quem sofreu cobra e os outros saem da área. O goleiro escolhe um canto na hora do chute."
+msgstr "禁区内犯规判点球：由被犯规者主罚，其他人退出禁区。门将在射门瞬间选择一侧。"
+
+#: scripts/ui/help_menu.gd:59
+msgid "Lateral, escanteio e falta perigosa: abre o menu Quem cobra? para uma pessoa do time. Setas mostram os jogadores e onde estão, Enter confirma. São 12 segundos, com aviso aos 5. Sem escolha, passa para outra pessoa do time e, no fim, um bot escolhe. Com mais de uma pessoa, uma é sorteada; no online, o capitão vem primeiro. Quem cobra tem 15 segundos para chutar ou passar, com bipe aos 5 do fim; depois a bola sai sozinha. Time só de bots cobra com o mais perto. Para desligar: Configurações da partida, Escolher o cobrador."
+msgstr "界外球、角球和危险任意球：打开「谁来主罚？」菜单，由队内一人主罚。方向键浏览球员及其位置，回车确认。共 12 秒，剩 5 秒时提示。无人选择则转给队内另一人，最后由电脑选择。多人可选时随机一位；联机时队长优先。主罚者有 15 秒射门或传球，结束前 5 秒有提示音；之后球会自动发出。全电脑球队由最近者主罚。关闭方法：比赛设置、选择主罚者。"
+
+#: scripts/ui/help_menu.gd:62
+msgid "Cartões: carrinho por trás pode dar amarelo ou vermelho. Falta no duelo às vezes dá amarelo. Dois amarelos são vermelho."
+msgstr "红黄牌：背后滑铲可能出示黄牌或红牌。对抗中的犯规有时出示黄牌。两张黄牌变红牌。"
+
+#: scripts/ui/help_menu.gd:63
+msgid "Vermelho: o expulso sai por 2 minutos de jogo, ou até o fim do tempo, e o time joga com um a menos. Depois ele volta."
+msgstr "红牌：被罚下者离场 2 分钟比赛时间，或直到本节结束，球队少一人应战。之后他可以回到场上。"
+
+#: scripts/ui/help_menu.gd:64
+msgid "Empate no fim: com Disputa de pênaltis ligada, vai para os pênaltis. São cinco para cada time, e depois um de cada até alguém errar."
+msgstr "终场平局：开启「点球决胜」则进入点球大战。双方各罚五球，之后一轮一球，直到一方罚失。"
+
+#: scripts/ui/help_menu.gd:65
+msgid "No fim aparecem as estatísticas. Setas para cima e para baixo leem, esquerda e direita trocam de jogador. No final, jogar de novo ou sair."
+msgstr "终场显示数据。上下方向键朗读，左右方向键切换球员。最后可选择再踢一场或退出。"
+
+#: scripts/ui/help_menu.gd:67
+msgid "Encerramento da partida"
+msgstr "比赛结束方式"
+
+#: scripts/ui/help_menu.gd:68
+msgid "Nas configurações da partida, Encerramento da partida pode ser Por tempo ou Por gols. Abaixo, você escolhe os minutos de cada tempo, ou o número de gols, de 1 a 20."
+msgstr "在比赛设置中，「比赛结束方式」可选按时间或按进球数。下方可选择每节分钟数，或进球数（1 到 20）。"
+
+#: scripts/ui/help_menu.gd:69
+msgid "Por tempo: dois tempos, com aviso de um minuto e apitos. Empate pode ir aos pênaltis. Por gols: sem intervalo, acaba quando um time chega ao número, com quatro apitos. Não há empate. T diz o placar e o tempo jogado."
+msgstr "按时间：两节，有一分钟提示和哨声。平局可进点球。按进球数：无中场休息，一方达到设定球数即结束，有四声哨。不会平局。T 键播报比分和已进行时间。"
+
+#: scripts/ui/help_menu.gd:70
+msgid "Vale na partida única, no campeonato, na carreira e na sala online. O torneio e a Prática são sempre por tempo."
+msgstr "适用于单场比赛、锦标赛、生涯和联机房间。锦标赛和专项训练始终按时间。"
+
+#: scripts/ui/help_menu.gd:72
+msgid "Espectador e expulso"
+msgstr "观战与被罚下"
+
+#: scripts/ui/help_menu.gd:73
+msgid "Na sala online, Times escolhe o time no seletor e mostra as vagas, quem está lá e o capitão."
+msgstr "联机房间中，「球队」在选择器里选队，并显示空位、在座者和队长。"
+
+#: scripts/ui/help_menu.gd:74
+msgid "Na sala online, 1 vai para a linha, 2 para o gol e 3 para a plateia. P marca pronto. Espectador não precisa marcar. O expulso assiste até voltar."
+msgstr "联机房间中，1 到场上，2 到门将，3 到观众席。P 标记准备。观战者无需准备。被罚下者观战到可以回到场上。"
+
+#: scripts/ui/help_menu.gd:75
+msgid "Tab troca o time que você assiste. Números de 1 a 9, ou as setas, trocam o jogador. Eu digo o time, o nome e a posição."
+msgstr "Tab 切换你观战的球队。数字 1 到 9 或方向键切换球员。我会读出球队、姓名和位置。"
+
+#: scripts/ui/help_menu.gd:76
+msgid "Você ouve como o jogador que assiste ouviria, e a narração fala do time dele."
+msgstr "你听到的声音与被观战球员听到的一致，解说也按他所在的球队解说。"
+
+#: scripts/ui/help_menu.gd:77
+msgid "V troca a visão. A do jogador é a padrão. Aérea ouve de cima, na bola, olhando para o gol que o time ataca. Lateral ouve da lateral: o campo vai da esquerda para a direita, com o ataque para a direita."
+msgstr "V 切换视角。球员视角为默认。俯视视角从上方跟球，朝向该队进攻的球门。转播视角从边线听：球场从左到右，进攻朝右。"
+
+#: scripts/ui/help_menu.gd:78
+msgid "C: onde está o jogador assistido. T: placar e tempo. R: repete. Escape: menu."
+msgstr "C：被观战球员的位置。T：比分和时间。R：重读。Escape：菜单。"
+
+#: scripts/ui/help_menu.gd:80
+msgid "Servidor principal"
+msgstr "官方服务器"
+
+#: scripts/ui/help_menu.gd:81
+msgid "Servidor principal fica em Jogar online. É o servidor oficial, sempre ligado, sem digitar endereço. Lá há salas, jogadores online, chat, feedback, sua conta e informações. Para rede local, VPN ou Radmin, use Jogar local."
+msgstr "官方服务器在「联机对战」里。它是官方服务器，始终在线，无需输入地址。其中有房间、在线玩家、聊天、反馈、你的账号和信息。局域网、VPN 或 Radmin 请用「本地对战」。"
+
+#: scripts/ui/help_menu.gd:82
+msgid "Primeiro escolha como entrar: com conta, como convidado, criando uma conta ou recuperando a senha. Se este computador lembra de uma conta, há também Entrar como, com o apelido dela."
+msgstr "首先选择登录方式：用账号、以访客身份、创建账号或找回密码。如果这台电脑记住了账号，还会有「以此身份登录」，显示其昵称。"
+
+#: scripts/ui/help_menu.gd:83
+msgid "Em qualquer tela do servidor, F4 abre a administração ou a moderação, para quem tem cargo, F5 os seus amigos e F6 os jogadores online, também na sala e na partida. Escape volta para onde você estava. Estas teclas e as do chat podem ser trocadas em Opções, Teclas e controle."
+msgstr "在服务器的任何界面，F4 打开管理或版务（有权限者），F5 打开好友，F6 打开在线玩家，在房间和比赛中也可用。Escape 返回原来的位置。这些按键和聊天按键可在设置、按键与手柄中修改。"
+
+#: scripts/ui/help_menu.gd:84
+msgid "Salas: a lista mostra nome, dono, regras, vagas e se a partida já começou, e se atualiza sozinha. Sala privada mostra só o nome e que pede senha."
+msgstr "房间：列表显示名称、房主、规则、空位以及比赛是否已开始，并会自动刷新。私密房间只显示名称并提示需要密码。"
+
+#: scripts/ui/help_menu.gd:85
+msgid "Criar sala: nome, tipo, modo de jogo e regras. Você é o dono. A senha, de 4 a 8 números, só aparece na sala privada, e o torneio só no modo torneio. Dentro da sala, em Configurar sala, Senha da sala mostra, troca ou tira a senha."
+msgstr "创建房间：名称、类型、游戏模式和规则。你是房主。密码为 4 到 8 位数字，仅在私密房间出现；锦标赛选项仅在锦标赛模式出现。房间内可在「房间设置、房间密码」中显示、修改或取消密码。"
+
+#: scripts/ui/help_menu.gd:86
+msgid "Entrar: escolha a sala. Se pedir senha, digite no campo. Muitos erros travam a entrada por um tempo. Se a sala estiver cheia ou travada, eu aviso. Com a partida em andamento, você entra como espectador. Quem cai no meio volta pela lista, na mesma sala e com o mesmo nome."
+msgstr "进入：选择房间。若需要密码，在输入框中输入。错误过多会暂时禁止进入。房间已满或被锁定我会提示。比赛进行中进入则为观战。中途掉线者可从列表回到同一房间，并保留原名。"
+
+#: scripts/ui/help_menu.gd:87
+msgid "O dono começa quando todos estão prontos e fecha a sala. Em Configurar sala ele muda as regras, o chat e as pessoas da sala, em Gerenciar pessoas: mover, travar, expulsar e trancar a sala. O capitão se escolhe em Times. Se o dono sai, a sala passa para quem entrou primeiro. Sala vazia some em um minuto."
+msgstr "房主在所有人准备后开始比赛并关闭房间。在「房间设置」中可修改规则、聊天和房间成员，在「人员管理」中移动、锁定、踢出和锁定房间。队长在「球队」中选择。房主离开后，房间转给最早进入者。空房间一分钟后消失。"
+
+#: scripts/ui/help_menu.gd:88
+msgid "Sala ranqueada: ao criar a sala, escolha o modo Ranqueada. É só para quem tem conta e o dono escolhe só o tamanho dos times: são dois tempos de 4 minutos, empate vai para os pênaltis e os bots jogam no difícil. Quando todos marcam pronto há uma contagem curta, com os times travados. Quem sai e não volta em 1 minuto perde."
+msgstr "排位房间：创建房间时选择「排位」模式。仅限有账号者，房主只能选择球队人数：两节各 4 分钟，平局进点球，电脑以困难难度出战。所有人准备后有短暂倒计时，期间球队锁定。中途退出且 1 分钟内未回来者判负。"
+
+#: scripts/ui/help_menu.gd:89
+msgid "Ranking e estatísticas, no menu do servidor: seus pontos, suas estatísticas, as tabelas de linha e de goleiro e as temporadas passadas. A temporada 0 é de testes; as temporadas começam e terminam quando a administração avisa. Entre elas a ranqueada fica fechada, e pode haver uma pré-temporada, só para treinar. Para aparecer na tabela são 5 partidas. Contra um time só de bots vale pouco, no máximo 5 por dia, e há um teto. Em Como funcionam os pontos está tudo."
+msgstr "服务器菜单中的排名与统计：你的积分、你的统计、进攻与门将排行榜以及往季。第 0 赛季为测试；赛季由管理团队宣布开始和结束。赛季之间排位关闭，可能有季前赛，仅供训练。进入排行榜需踢满 5 场。对阵全电脑球队积分很少，每天最多 5 场，且有上限。「积分规则」中有全部说明。"
+
+#: scripts/ui/help_menu.gd:90
+msgid "Jogadores online: quem está no servidor e onde. Sala privada aparece sem nome."
+msgstr "在线玩家：谁在服务器上、在哪个位置。私密房间不显示名称。"
+
+#: scripts/ui/help_menu.gd:91
+msgid "Torneio no servidor: ao criar a sala, escolha Torneio. Em Torneio da sala, monte um novo, com times, jogadores, fases e desempate, ou continue um salvo. O servidor sorteia e anota os resultados. Só joga quem usa o nome cadastrado num dos dois times da partida; os outros assistem. Dentro da sala há Sobre o torneio e Tabela e prêmios."
+msgstr "服务器锦标赛：创建房间时选择「锦标赛」。在「房间锦标赛」中可新建，设置球队、球员、阶段和平局决胜，或继续已有的。服务器负责抽签并记录结果。只有使用比赛双方球队注册名的人才能上场，其他人观战。房间内有「关于锦标赛」和「积分榜与奖励」。"
+
+#: scripts/ui/help_menu.gd:92
+msgid "Para o dono: escolha a partida do torneio, espere os escalados ficarem prontos e comece. O resultado entra sozinho. Em Partidas e correções há vitória por ausência, placar à mão e anular. Times e jogadores muda o cadastro. Não dá para corrigir durante a partida. Se todos caírem, a partida espera 90 segundos; sem volta, continua por jogar. Com conta, o servidor guarda até cinco torneios; como convidado, ele some ao fechar a sala."
+msgstr "房主：选择锦标赛中的比赛，等上场球员就绪后开始。结果会自动记录。在「比赛与更正」中可判弃权胜、手动改比分和作废。球队与球员可修改报名。比赛进行中不能更正。若所有人掉线，比赛等待 90 秒；无人回来则记为未赛。有账号时服务器最多保存五个锦标赛；访客的锦标赛在关闭房间后消失。"
+
+#: scripts/ui/help_menu.gd:93
+msgid "Enviar feedback, só para quem está numa conta: escolha o tipo, Problema, Ideia, Elogio ou Dúvida, e o assunto, e escreva até 5000 letras. Os dados técnicos, versão, idioma, teclado ou controle, ping e tipo da última partida, aparecem antes de enviar e você pode desmarcar; o chat e o e-mail nunca vão. Eu confirmo com o número do feedback. Quem cuida do servidor lê."
+msgstr "发送反馈，仅限已登录账号：选择类型（问题、建议、表扬、疑问）和主题，最多写 5000 字。技术数据（版本、语言、键盘或手柄、延迟和上一场类型）会在发送前显示，可取消勾选；聊天内容和邮箱绝不会发送。我会用反馈编号确认。服务器管理员会阅读。"
+
+#: scripts/ui/help_menu.gd:94
+msgid "Convidado: sem conta, o servidor sorteia o seu nome, como Tucano 42. Se você cair e voltar com o jogo aberto, recupera o nome por alguns minutos. No jogo local vale o campo Seu nome. Num torneio, o convidado só joga se o dono cadastrar o nome sorteado."
+msgstr "访客：没有账号时服务器会随机分配名字，如「巨嘴鸟 42」。若你掉线后游戏仍开着再回来，可在几分钟内恢复该名字。本地对战中「你的名字」字段有效。锦标赛中，访客只有在房主登记其随机名后才能上场。"
+
+#: scripts/ui/help_menu.gd:95
+msgid "Minha conta é opcional. Com ela você escolhe o nome, e ninguém usa um apelido igual ou parecido. Criar conta: apelido, e-mail e senha duas vezes; envie o código, digite os 6 números e confirme. O código vale 15 minutos. Se não chegar, veja o spam ou peça outro depois de um minuto. Apelido em uso: troque e confirme com o mesmo código. Para entrar, apelido e senha. Marque Lembrar neste computador para entrar sozinho."
+msgstr "我的账号是可选的。有账号可自选名字，且不会有人使用相同或相似的昵称。创建账号：昵称、邮箱和两次密码；发送验证码，输入 6 位数字并确认。验证码 15 分钟内有效。收不到请查看垃圾邮件，或一分钟后重新获取。昵称被占用：更换后用同一验证码确认。登录需昵称和密码。勾选「记住这台电脑」可自动登录。"
+
+#: scripts/ui/help_menu.gd:96
+msgid "Esqueci a senha: digite o e-mail, envie o código e escolha a senha nova; o e-mail diz o apelido. Contas antigas sem e-mail continuam entrando: cadastre em Minha conta. Lá também se troca o e-mail e a senha, e se sai da conta."
+msgstr "忘记密码：输入邮箱，发送验证码并设置新密码；邮件中会写明昵称。没有邮箱的旧账号仍可登录：在「我的账号」中补填。那里也可以修改邮箱和密码，以及退出登录。"
+
+#: scripts/ui/help_menu.gd:97
+msgid "Apagar minha conta pede a senha e confirmação. Apaga a conta, o e-mail, a entrada automática, os torneios, o cargo no servidor, os pontos e as estatísticas, sem volta. O apelido fica livre na hora para uma conta nova. O dono do servidor só apaga depois de deixar de ser dono."
+msgstr "删除账号需要密码并确认。会删除账号、邮箱、自动登录、锦标赛、服务器职务、积分和统计，且不可恢复。昵称会立即释放，可供新账号使用。服务器所有者须先卸任才能删除。"
+
+#: scripts/ui/help_menu.gd:98
+msgid "Privacidade: o jogo não guarda nem envia a senha, só uma prova. Do e-mail, o servidor guarda só um resumo, que ninguém vê. A conexão é criptografada. Mesmo assim, não repita uma senha de outro lugar."
+msgstr "隐私：游戏不保存也不发送密码，只发送验证凭证。邮箱服务器只保存摘要，任何人不可见。连接经过加密。即便如此，请勿重复使用其他地方的密码。"
+
+#: scripts/ui/help_menu.gd:100
+msgid "Sobre o servidor: versão, pessoas online, salas, contas e o aviso do dia."
+msgstr "关于服务器：版本、在线人数、房间、账号和当日公告。"
+
+#: scripts/ui/help_menu.gd:101
+msgid "Sair da sala volta à lista. Sair do menu do servidor desconecta. Se o servidor não responder, confira a internet e tente mais tarde. Versão diferente: atualize o Lance. Erro de senha, apelido, código ou feedback toca o sino de erro."
+msgstr "离开房间返回列表。离开服务器菜单即断开连接。服务器无响应时请检查网络，稍后再试。版本不同：请更新 Lance。密码、昵称、验证码或反馈出错时会响错误提示音。"
+
+#: scripts/ui/help_menu.gd:103
+msgid "Chat de texto"
+msgstr "文字聊天"
+
+#: scripts/ui/help_menu.gd:104
+msgid "Ponto e vírgula abre a caixa de mensagem, no menu do servidor, na sala e na partida, também no jogo local. Escreva e aperte Enter para enviar. Escape fecha e apaga o que não foi enviado."
+msgstr "分号键打开消息框，在服务器菜单、房间和比赛中都可用，本地对战也可用。输入后按回车发送。Escape 关闭并清除未发送内容。"
+
+#: scripts/ui/help_menu.gd:105
+msgid "No menu do servidor, a mensagem chega só a quem está fora das salas. Na sala, só a quem está nela. Enquanto você escreve, as teclas do jogo ficam paradas, e a partida continua."
+msgstr "在服务器菜单中，消息只发给不在房间内的人。在房间中，只发给房间内的人。输入时游戏按键不生效，比赛继续进行。"
+
+#: scripts/ui/help_menu.gd:106
+msgid "Para reler sem abrir a caixa: vírgula vai para a mensagem mais antiga e ponto para a mais nova, uma por vez. Com Shift, vai direto à primeira ou à última. Na caixa, as setas andam pelo texto, como em qualquer campo, e Tab abre o histórico do chat."
+msgstr "不打开消息框重读：逗号跳到最早一条，句号跳到最新一条，每次一条。按住 Shift 直达第一条或最后一条。在消息框内，方向键在文本中移动，与其他输入框一致，Tab 打开聊天记录。"
+
+#: scripts/ui/help_menu.gd:107
+msgid "Até 1000 letras, no máximo 6 mensagens a cada 15 segundos. As mensagens das pessoas não são traduzidas."
+msgstr "最多 1000 字，每 15 秒最多 6 条消息。他人的消息不会被翻译。"
+
+#: scripts/ui/help_menu.gd:108
+msgid "O dono da sala liga e desliga o chat e silencia pessoas em Configurar sala. No servidor, quem faz isso é a administração, em Administração, Configurar chat do servidor. O moderador do servidor também silencia."
+msgstr "房主在「房间设置」中开关聊天和禁言成员。服务器中由管理团队在「管理、服务器聊天设置」中操作。服务器版主也可以禁言。"
+
+#: scripts/ui/help_menu.gd:109
+msgid "Para não ter chat nenhum, marque Desativar o chat em Opções, Online e chat. Você não recebe o chat nem as privadas e não escreve nenhum dos dois; as teclas do chat avisam. Quem tentar mandar uma privada ouve que o seu chat está desligado. Os avisos do servidor e do jogo continuam."
+msgstr "若要完全关闭聊天，请在设置、联机与聊天中勾选「关闭聊天」。你将收不到聊天和私聊，也不能发送其中任何一种；聊天按键会给出提示。别人给你发私聊时会听到你的聊天已关闭。服务器和游戏提示仍会照常播报。"
+
+#: scripts/ui/help_menu.gd:111
+msgid "Mensagens do online"
+msgstr "联机消息"
+
+#: scripts/ui/help_menu.gd:112
+msgid "As mensagens ficam em cinco categorias: Tudo, que junta as outras quatro na ordem em que chegaram; Servidor, com avisos, quem entra e sai do servidor, salas criadas, aviso do dia e avisos da administração; Sala, com quem entra e sai, pronto, times, regras e dono; Chat, com o que as pessoas escrevem; e Privadas, com o que uma pessoa manda só para você. Vale no Servidor principal e no jogo local."
+msgstr "消息分为五类：全部（按到达顺序合并其余四类）、服务器（公告、上下线、房间创建、当日公告和管理公告）、房间（进出、准备、球队、规则和房主）、聊天（玩家发言）和私聊（只发给你的消息）。适用于官方服务器和本地对战。"
+
+#: scripts/ui/help_menu.gd:113
+msgid "As duas teclas ao lado direito do P trocam de categoria: a primeira volta, a segunda avança. No teclado brasileiro são o acento agudo e o abre colchete. Eu digo o nome e quantas mensagens há. Elas não valem enquanto você escreve num campo."
+msgstr "P 键右侧的两个键切换类别：第一个后退，第二个前进。巴西键盘上是重音符和左方括号。我会读出类别名和消息数量。在输入框中输入时无效。"
+
+#: scripts/ui/help_menu.gd:114
+msgid "Vírgula lê a mensagem mais antiga e ponto a mais nova, na categoria escolhida. Segurando, a leitura continua andando. Com Shift, vai direto à primeira ou à última. O jogo começa na categoria Chat."
+msgstr "逗号朗读最早一条，句号朗读最新一条，按当前类别。按住可连续朗读。按住 Shift 直达第一条或最后一条。游戏启动时默认在「聊天」类别。"
+
+#: scripts/ui/help_menu.gd:115
+msgid "Em Opções, Online e chat, cada categoria avisa com som e leitura, só som, só leitura ou nada. Com Nada, a mensagem continua guardada."
+msgstr "在设置、联机与聊天中，每类可选择声音加朗读、仅声音、仅朗读或什么都不提示。选择「无」时消息仍会保存。"
+
+#: scripts/ui/help_menu.gd:116
+msgid "Cada categoria também tem a caixa Silenciar: sem som e sem fala até você desmarcar, e a mensagem continua guardada para ler. Fica salvo no computador. No Chat e em Privadas, a tecla M também mostra essa caixa. Lá também se desligam os sons de entrada e saída e se escolhe ouvir os avisos do servidor durante a partida; os da administração sempre tocam."
+msgstr "每一类还有「静音」复选框：不打声音也不朗读，直到你取消勾选；消息仍会保存供阅读。设置保存在本机。在「聊天」和「私聊」中，M 键也可显示该复选框。那里还能关闭进出提示音，并选择比赛中是否播报服务器公告；管理公告始终播放。"
+
+#: scripts/ui/help_menu.gd:117
+msgid "Respostas às suas ações, como erros e Você está pronto, são sempre faladas. Num servidor cheio, entradas e saídas seguidas fazem um aviso só de tempos em tempos; todas ficam guardadas."
+msgstr "对你操作的回应，如错误和「你已准备」，始终会朗读。服务器人多时，连续的进出只隔一段时间提示一次；所有消息都会保存。"
+
+#: scripts/ui/help_menu.gd:119
+msgid "Pessoas, privadas e amigos"
+msgstr "人员、私聊与好友"
+
+#: scripts/ui/help_menu.gd:120
+msgid "M abre as ações da mensagem lida no Chat ou em Privadas: responder no chat ou em privado, copiar, silenciar a pessoa do seu lado, pedir amizade e denunciar."
+msgstr "M 在「聊天」或「私聊」中打开当前消息的操作：在聊天或私聊中回复、复制、从我这边禁言该玩家、加为好友和举报。"
+
+#: scripts/ui/help_menu.gd:121
+msgid "Control C, fora de um campo de texto, copia a mensagem que está sendo lida, e eu digo Copiado."
+msgstr "在文本输入框外按 Ctrl+C 可复制正在朗读的消息，我会说「已复制」。"
+
+#: scripts/ui/help_menu.gd:122
+msgid "H diz quem está aqui: quantas pessoas há na sala e no servidor, com os nomes quando são poucas."
+msgstr "H 播报谁在这里：房间和服务器各有多少人，人数少时读出名字。"
+
+#: scripts/ui/help_menu.gd:123
+msgid "Mensagem privada: no Servidor principal, F6, escolha o nome e Mensagem privada; no jogo local, Pessoas da sala. Escreva e aperte Enter. Só essa pessoa recebe. Valem os limites do chat, e quem foi silenciado pela administração ou pelo dono não manda."
+msgstr "私聊：官方服务器中按 F6，选择名字和「私聊」；本地对战中用「房间人员」。输入后按回车。只有对方收到。聊天限制同样适用，被管理团队或房主禁言者不能发送。"
+
+#: scripts/ui/help_menu.gd:124
+msgid "Silenciar do meu lado: você deixa de receber o chat e as privadas daquela pessoa, e ela não é avisada. Contas e nomes do jogo local ficam guardados no computador; o nome de um convidado, até fechar o jogo. Para voltar a ouvir: Opções, Online e chat, Pessoas que silenciei."
+msgstr "从我这边禁言：你不再收到该玩家的聊天和私聊，对方不会被告知。账号和本地对战名字保存在本机；访客名字保存到关闭游戏为止。恢复收听：设置、联机与聊天、我禁言的人。"
+
+#: scripts/ui/help_menu.gd:125
+msgid "Amigos, no menu do servidor, é só para quem tem conta. Peça amizade pela lista de jogadores online ou pelas ações de uma mensagem. Lá você aceita ou recusa pedidos, vê quem está online e onde, manda privadas e tira amigos. Quem você recusar, tirar ou silenciar não consegue pedir de novo. Quando um amigo entra, eu aviso; dá para desligar em Online e chat."
+msgstr "好友在服务器菜单中，仅限有账号者。可通过在线玩家列表或消息操作发送好友请求。那里可以接受或拒绝请求、查看谁在线及所在位置、发送私聊和删除好友。被你拒绝、删除或禁言的人不能再发请求。好友上线时我会提示；可在联机与聊天中关闭。"
+
+#: scripts/ui/help_menu.gd:127
+msgid "Convites"
+msgstr "邀请"
+
+#: scripts/ui/help_menu.gd:128
+msgid "Para chamar alguém para a sua sala no Servidor principal, mesmo privada, escolha Convidar para a sala: na lista de jogadores online, com F6, na lista de amigos, ou com M sobre uma mensagem da pessoa."
+msgstr "要邀请他人进入你在官方服务器的房间（私密房间也可），选择「邀请到房间」：在在线玩家列表（F6）、好友列表，或对某人的消息按 M。"
+
+#: scripts/ui/help_menu.gd:129
+msgid "Quem convida é o dono da sala ou um administrador. Em Configurar sala, o dono pode marcar Todos podem convidar."
+msgstr "邀请者是房主或管理员。在「房间设置」中，房主可勾选「所有人都可邀请」。"
+
+#: scripts/ui/help_menu.gd:130
+msgid "Quem recebe ouve o convite, que fica na categoria Servidor. O item Convites recebidos aparece no menu do servidor, na lista de salas e na sala: ali se aceita, se recusa ou se deixa para depois. M sobre a mensagem do convite faz o mesmo."
+msgstr "被邀请者会听到邀请，保存在「服务器」类别。「收到的邀请」会出现在服务器菜单、房间列表和房间内：可在那里接受、拒绝或稍后处理。对邀请消息按 M 也可操作。"
+
+#: scripts/ui/help_menu.gd:131
+msgid "Aceitando, você entra sem digitar a senha. O convite serve uma vez e vale 5 minutos. Numa partida, responda quando ela acabar. Sala cheia, travada ou fechada, eu aviso. Quem convidou ouve se você aceitou ou recusou."
+msgstr "接受后无需输入密码即可进入。邀请仅一次有效，5 分钟内可用。比赛中请等比赛结束后再回应。房间已满、锁定或关闭时我会提示。邀请者会听到你接受或拒绝。"
+
+#: scripts/ui/help_menu.gd:132
+msgid "No jogo local não há convite: quem joga entra pelo endereço de quem criou a sala."
+msgstr "本地对战中无需邀请：玩家通过房主的地址进入。"
+
+#: scripts/ui/help_menu.gd:135
+msgid "Para denunciar uma mensagem, leia-a com vírgula ou ponto no Chat ou em Privadas, aperte M e escolha Denunciar a mensagem. Escreva o motivo, se quiser, e escolha Enviar a denúncia."
+msgstr "要举报一条消息，请在「聊天」或「私聊」中用逗号或句号读到它，按 M 并选择「举报消息」。可填写理由，然后选择「发送举报」。"
+
+#: scripts/ui/help_menu.gd:136
+msgid "Para denunciar uma pessoa no Servidor principal, abra os jogadores online com F6, escolha o nome e Denunciar. No jogo local, quem entrou na sala usa Pessoas da sala, e quem criou a sala ouve na hora."
+msgstr "要在官方服务器举报某人，用 F6 打开在线玩家，选择名字和「举报」。本地对战中，进入房间者使用「房间人员」，房主会立即听到。"
+
+#: scripts/ui/help_menu.gd:137
+msgid "Só numa denúncia o servidor guarda a mensagem denunciada e algumas anteriores daquela pessoa, por 30 dias, com quem denunciou, quem foi denunciado e o horário. Você pode denunciar mensagens que recebeu há até 15 minutos, no máximo 5 denúncias por hora, com 30 segundos entre uma e outra."
+msgstr "仅在举报时，服务器会保存被举报消息及该人此前若干条消息，保存 30 天，并记录举报人、被举报人和时间。你只能举报 15 分钟内收到的消息，每小时最多 5 次，间隔 30 秒。"
+
+#: scripts/ui/help_menu.gd:138
+msgid "A administração vê as denúncias em Administração, Denúncias: ouve, marca como resolvida e pode silenciar, tirar da sala, expulsar ou banir. O moderador do servidor vê as denúncias, silencia, tira da sala, bane por até um dia e sugere a resolução."
+msgstr "管理团队在「管理、举报」中查看：试听、标记为已处理，并可禁言、移出房间、踢出或封禁。服务器版主可查看举报、禁言、移出房间、封禁最长一天并提出处理建议。"
+
+#: scripts/ui/help_menu.gd:140
+msgid "Cargos e administração do servidor"
+msgstr "职务与服务器管理"
+
+#: scripts/ui/help_menu.gd:141
+msgid "No Servidor principal há três cargos, só para contas: dono do servidor, administrador e moderador do servidor. O dono é definido na configuração do servidor. Moderador do servidor não é o dono de uma sala: o dono cuida só da sala dele."
+msgstr "官方服务器有三种职务，仅限账号：服务器所有者、管理员和服务器版主。所有者由服务器配置指定。服务器版主不是房主：房主只管理自己的房间。"
+
+#: scripts/ui/help_menu.gd:142
+msgid "O administrador tem Feedbacks recebidos e Administração. Ninguém mexe num dono pelo jogo, nem um administrador em outro. O dono de uma sala não trava nem expulsa um administrador. Em Administração, Configurar chat do servidor, liga e desliga o chat e silencia ou libera pessoas."
+msgstr "管理员拥有「收到的反馈」和「管理」。任何人都不能在游戏内处置所有者，管理员之间也不能互相处置。房主不能锁定或踢出管理员。在「管理、服务器聊天设置」中可开关聊天、禁言或解除禁言。"
+
+#: scripts/ui/help_menu.gd:143
+msgid "Cargos, em Administração, mostra quem tem cargo, com o cargo ao lado do nome. Escolha uma pessoa para ver o cargo dela: o atual vem marcado, Espaço explica o que cada um pode, e toda mudança pede confirmação. Dono e administradores dão e tiram o cargo de moderador; só o dono dá e tira o de administrador. Apagar a conta ou ser banido tira o cargo."
+msgstr "「管理」中的「职务」显示有职务者，名字旁标注职务。选择某人可查看其职务：当前职务会打勾，空格解释各职务权限，任何变更都需确认。所有者和管理员可授予或撤销版主；只有所有者可授予或撤销管理员。删除账号或被封禁会失去职务。"
+
+#: scripts/ui/help_menu.gd:144
+msgid "O moderador do servidor tem Moderação e Feedbacks recebidos: vê denúncias, silencia no chat do servidor e das salas, tira pessoas de salas e bane por uma hora ou um dia. Não bane para sempre, não dá cargos, não apaga contas nem redefine senhas, não vê o registro de segurança, não apaga feedbacks, não muda o aviso do dia e não age contra administradores, donos ou outros moderadores."
+msgstr "服务器版主拥有「版务」和「收到的反馈」：查看举报，在服务器和房间聊天中禁言，将人移出房间，封禁一小时或一天。不能永久封禁、不能授予职务、不能删除账号或重置密码、不能查看安全日志、不能删除反馈、不能修改当日公告，也不能对管理员、所有者或其他版主采取行动。"
+
+#: scripts/ui/help_menu.gd:145
+msgid "Sugestões: o moderador sugere marcar uma denúncia como resolvida, ou mudar a situação, a prioridade ou juntar um feedback, com um comentário se quiser. Nada muda até um administrador aprovar. Quem administra vê em Sugestões dos moderadores, ou dentro da denúncia e do feedback, com quem sugeriu, e aprova ou recusa. O moderador acompanha em Minhas sugestões."
+msgstr "建议：版主可建议将举报标记为已处理，或修改状态、优先级、合并反馈，并可附评论。在管理员批准前不会有任何变化。管理员在「版主建议」中查看，或在举报和反馈内部查看，含建议人，并可批准或拒绝。版主可在「我的建议」中跟踪。"
+
+#: scripts/ui/help_menu.gd:146
+msgid "Pendências: ao entrar na conta, quem tem cargo ouve o que espera: denúncias abertas, sugestões esperando decisão, para quem decide, e feedbacks novos. Quando chega algo novo, um som avisa; vários seguidos só ficam guardados na categoria Servidor."
+msgstr "待办：登录时，有职务者会听到待处理事项：未结举报、等待决定的建议（面向决策者）以及新反馈。有新内容时会有提示音；连续多条只保存在「服务器」类别。"
+
+#: scripts/ui/help_menu.gd:147
+msgid "Feedbacks recebidos abre nos novos, dos mais novos aos mais antigos; os filtros de situação, tipo e assunto ficam no fim da lista. Cada um é lido começando pelo tipo, assunto e texto; quem mandou, data, versão e dados técnicos vêm no fim."
+msgstr "「收到的反馈」默认打开新反馈，从新到旧；状态、类型和主题筛选在列表末尾。每条先读类型、主题和正文；提交者、日期、版本和技术数据在最后。"
+
+#: scripts/ui/help_menu.gd:148
+msgid "Num feedback, Enter abre: ouvir, marcar como lido, situação, Novo, Em análise, Planejado, Resolvido com a versão, Recusado ou Repetido, prioridade alta, normal ou baixa, juntar a um original, que passa a contar quantas pessoas relataram, anotação interna e apagar."
+msgstr "在反馈上按回车可打开：试听、标记为已读、状态（新建、分析中、已计划、已在某版本解决、已拒绝、重复）、优先级（高、普通、低）、合并到原有反馈（此后统计有多少人反馈）、内部备注和删除。"
+
+#: scripts/ui/help_menu.gd:149
+msgid "Pessoas online: tirar da sala, expulsar, banir a conta, o endereço ou os dois, por uma hora, um dia ou para sempre, e redefinir a senha. Ali e em Conta pelo apelido também se vê e se muda o cargo. Tudo que tira algo pede confirmação, e a primeira opção é Não."
+msgstr "在线玩家：移出房间、踢出、封禁账号、地址或两者，时长一小时、一天或永久，以及重置密码。此处和「按昵称查账号」中也可查看和修改职务。所有移除类操作都需确认，第一项默认为「否」。"
+
+#: scripts/ui/help_menu.gd:150
+msgid "Salas do servidor: todas, também as privadas. Dá para entrar sem senha, tirar pessoas, avisar ou fechar a sala. Dentro dela há Administração desta sala. Banidos mostra e tira banimentos. Avisar todos fala na hora; Aviso do dia é ouvido na entrada. Registro de ações diz quem fez o quê."
+msgstr "服务器房间：全部房间，包括私密房间。可无密码进入、移出人员、公告或关闭房间。房间内有「本房间管理」。「已封禁」可查看和解除封禁。「公告所有人」立即播报；「当日公告」在进入时播报。「操作日志」记录谁做了什么。"
+
+#: scripts/ui/help_menu.gd:151
+msgid "Redefinir a senha cria uma senha temporária, soletrada só para quem pediu. A pessoa entra com ela e troca em Minha conta."
+msgstr "重置密码会生成临时密码，只向请求者逐字读出。对方用它登录后在「我的账号」中修改。"
+
+#: scripts/ui/help_menu.gd:153 scripts/ui/help_menu.gd:209 scripts/ui/help_menu.gd:218
+msgid "Informações"
+msgstr "信息"
+
+#: scripts/ui/help_menu.gd:154
+msgid "Tab: onde está a bola."
+msgstr "Tab：球在哪里。"
+
+#: scripts/ui/help_menu.gd:155
+msgid "C: sua posição."
+msgstr "C：你的位置。"
+
+#: scripts/ui/help_menu.gd:156
+msgid "X: o adversário mais perto, ou quem tem a bola."
+msgstr "X：最近的对手，或持球人。"
+
+#: scripts/ui/help_menu.gd:157
+msgid "G: o goleiro adversário."
+msgstr "G：对方门将。"
+
+#: scripts/ui/help_menu.gd:158
+msgid "E: seu fôlego, em porcentagem."
+msgstr "E：你的体能，按百分比。"
+
+#: scripts/ui/help_menu.gd:159
+msgid "Som do fôlego: uma batida do coração a cada 10 por cento perdidos, respiração pesada quando está baixo, ouvida por quem está perto, e, no zero, você fica parado de 2 a 3 segundos."
+msgstr "体能音效：每失去 10% 有一次心跳，体能低时呼吸沉重（附近的人也能听到），归零时你会停住 2 到 3 秒。"
+
+#: scripts/ui/help_menu.gd:160
+msgid "T: placar e tempo."
+msgstr "T：比分和时间。"
+
+#: scripts/ui/help_menu.gd:161
+msgid "R: repete a última fala."
+msgstr "R：重读上一句。"
+
+#: scripts/ui/help_menu.gd:162
+msgid "Nos menus, o jogo fala o nome do item. Espaço lê a descrição e Enter escolhe."
+msgstr "菜单中，游戏会读出项目名称。空格朗读说明，回车选择。"
+
+#: scripts/ui/help_menu.gd:163
+msgid "Narrador e falas, em Opções: para cada tipo de fala, escolha não ler, leitor de tela ou narrador do Windows, e ajuste voz, velocidade, volume e tom. A voz pode ser qualquer uma do idioma do jogo instalada no Windows. Se ela falhar, outra fala no lugar. Teclas de consulta e menus sempre falam."
+msgstr "设置中的「解说与朗读」：每类语音可选不读、读屏软件或 Windows 解说，并可调整音色、语速、音量和音调。音色可用 Windows 中已安装的该游戏语言的任意语音。若失败，会由另一个语音代替。查询键和菜单始终朗读。"
+
+#: scripts/ui/help_menu.gd:164
+msgid "F1: ajuda. Escape: pausa. F2: ping. F3: Opções. F11: tela cheia."
+msgstr "F1：帮助。Escape：暂停。F2：延迟。F3：设置。F11：全屏。"
+
+#: scripts/ui/help_menu.gd:165
+msgid "P: marcar pronto na sala online."
+msgstr "P：在联机房间标记准备。"
+
+#: scripts/ui/help_menu.gd:166
+msgid "Ponto e vírgula: chat do online. F6: jogadores online do servidor."
+msgstr "分号：联机聊天。F6：服务器在线玩家。"
+
+#: scripts/ui/help_menu.gd:167
+msgid "Todas as teclas podem ser trocadas em Opções, Teclas e controle. Lá, o primeiro item escolhe Teclado ou Controle, e o menu mostra só o que é dele, em grupos. Enter numa ação espera a nova tecla ou o botão; Escape cancela."
+msgstr "所有按键都可在设置、按键与手柄中修改。那里第一项选择键盘或手柄，菜单只显示对应的按键，并按组排列。在某项动作上按回车等待新按键或按钮；Escape 取消。"
+
+#: scripts/ui/help_menu.gd:170
+msgid "Bipe da bola: mais rápido de perto. Grave quando ela está atrás, agudo quando está colada."
+msgstr "球提示音：越近越快。球在身后为低音，贴脚为高音。"
+
+#: scripts/ui/help_menu.gd:171
+msgid "Passos: os seus, os dos aliados mais agudos, os dos adversários mais graves."
+msgstr "脚步：你的脚步；队友更尖，对手更低。"
+
+#: scripts/ui/help_menu.gd:172
+msgid "Radar do adversário: pulsa onde ele leva a bola. Radar do aliado: o mesmo, para um aliado."
+msgstr "对手雷达：在他带球的位置脉动。队友雷达：同理，指向队友。"
+
+#: scripts/ui/help_menu.gd:173
+msgid "Apitos: um para saída e lateral, dois subindo para escanteio, dois descendo para tiro de meta, dois iguais para falta."
+msgstr "哨声：一声为开球和界外球，两声上行是角球，两声下行是球门球，两声同调是犯规。"
+
+#: scripts/ui/help_menu.gd:174
+msgid "Ao abrir o jogo toca o logo da Karkarah Studios: um carcará passa da esquerda para a direita, depois o chute. Enter, Espaço ou Escape pulam. Para desligar: Opções, Menus. O volume é o das vinhetas."
+msgstr "启动时播放 Karkarah Studios 标志：一只红头卡拉鹰从左飞到右，然后是射门。回车、空格或 Escape 跳过。关闭方法：设置、菜单。音量用过场音效音量。"
+
+#: scripts/ui/help_menu.gd:180
+msgid "Direcional ou analógico esquerdo andam na lista. A escolhe e B volta. Para a esquerda e para a direita mudam um deslizante ou um seletor."
+msgstr "十字键或左摇杆在列表中移动。A 选择，B 返回。左右调整滑块或选择器。"
+
+#: scripts/ui/help_menu.gd:181
+msgid "Num campo de texto, A lê o que está escrito; para escrever, use o teclado."
+msgstr "在输入框中，A 朗读已输入内容；输入请用键盘。"
+
+#: scripts/ui/help_menu.gd:184
+msgid "Analógico esquerdo ou direcional: andar. Para cima é sempre o gol que você ataca."
+msgstr "左摇杆或十字键：移动。向上永远是你进攻的球门。"
+
+#: scripts/ui/help_menu.gd:185
+msgid "Gatilho direito: correr. Gasta fôlego."
+msgstr "右扳机：奔跑。消耗体能。"
+
+#: scripts/ui/help_menu.gd:188
+msgid "A: segure para armar o chute e solte para chutar. A mira soa a até 30 metros do gol e vai de um lado ao outro: agudo é no gol, abafado é o goleiro na frente. Segurar demais dá chute fraco."
+msgstr "A：按住蓄力，松开射门。瞄准音最远到球门 30 米并左右扫动：高音在门内，闷音是门将挡在前面。按太久会射门无力。"
+
+#: scripts/ui/help_menu.gd:189
+msgid "X: passa para o aliado escolhido. Sem escolha, vai para o aliado livre mais à frente. RB escolhe entre os que estão à sua frente e LB entre os de trás."
+msgstr "X：传给已选队友。未选择时传给最前方无人防守的队友。RB 在身前队友中选择，LB 在身后队友中选择。"
+
+#: scripts/ui/help_menu.gd:191
+msgid "No duelo, no terceiro bipe, o mais agudo e alto: B dribla. O direcional não faz nada: você segue em frente."
+msgstr "对抗中，第三声提示音（最高最尖）时按 B 盘带。方向键无效：你会继续前进。"
+
+#: scripts/ui/help_menu.gd:193
+msgid "B: pula o carrinho. Aperte perto do contato, depois do bipe agudo."
+msgstr "B：跳过滑铲。在接触前、尖音提示后按下。"
+
+#: scripts/ui/help_menu.gd:197
+msgid "A: segure para ir até a bola e começar o duelo; com o gatilho direito, você vai correndo. Depois pode soltar. No terceiro bipe que você ouve, aperte B para dar o bote. Sem B não há bote."
+msgstr "A：按住跑向球开始对抗；配合右扳机则奔跑前往。之后可松开。听到第三声提示音时按 B 上抢。不按 B 就不会上抢。"
+
+#: scripts/ui/help_menu.gd:198
+msgid "Segure B um instante: carrinho em quem está com a bola, de qualquer lugar; com o gatilho direito, você vai correndo. Soltar B cancela. Não vale no duelo."
+msgstr "短按 B：从任何位置滑铲持球人；配合右扳机则奔跑前往。松开 B 取消。对抗中无效。"
+
+#: scripts/ui/help_menu.gd:199
+msgid "X: pede a bola. O aliado com a bola passa para você."
+msgstr "X：要球。控球队友会传给你。"
+
+#: scripts/ui/help_menu.gd:202
+msgid "A, sem a bola: defende de pé a bola que vem em você."
+msgstr "A，无球时：站立扑出正面来球。"
+
+#: scripts/ui/help_menu.gd:203
+msgid "Analógico ou direcional para o lado, e depois A: mergulha para aquele lado."
+msgstr "摇杆或十字键向侧，再按 A：向该侧倒地扑救。"
+
+#: scripts/ui/help_menu.gd:204
+msgid "B: sai nos pés de quem tem a bola. X: pede a bola."
+msgstr "B：出击封堵持球人脚下。X：要球。"
+
+#: scripts/ui/help_menu.gd:205
+msgid "Com a bola na mão: X passa, RB escolhe o aliado à frente e LB o de trás. Segure A para chutar longe."
+msgstr "手持球时：X 传球，RB 选择身前队友，LB 选择身后队友。按住 A 长传。"
+
+#: scripts/ui/help_menu.gd:210
+msgid "Apertar o analógico esquerdo: onde está a bola. Apertar o direito: sua posição."
+msgstr "按下左摇杆：球在哪里。按下右摇杆：你的位置。"
+
+#: scripts/ui/help_menu.gd:211
+msgid "Y: o adversário mais perto, ou quem tem a bola. Gatilho esquerdo: placar e tempo."
+msgstr "Y：最近的对手或持球人。左扳机：比分和时间。"
+
+#: scripts/ui/help_menu.gd:212
+msgid "Start: pausa. Back: ajuda, durante a partida."
+msgstr "Start：暂停。Back：比赛中打开帮助。"
+
+#: scripts/ui/help_menu.gd:213
+msgid "Nas outras partes da ajuda, onde se lê J, no controle é A; K é B; F é X."
+msgstr "帮助的其他部分中，写 J 的地方手柄为 A；K 为 B；F 为 X。"
+
+#: scripts/ui/help_menu.gd:214
+msgid "Os botões podem ser trocados em Opções, Teclas e controle."
+msgstr "按钮可在设置、按键与手柄中修改。"
+
+#: scripts/ui/help_menu.gd:238
+msgid "Glossário de sons"
+msgstr "声音图鉴"
+
+#: scripts/ui/skill_sheet.gd:32
+msgid "sem pontos livres"
+msgstr "没有自由点数"
+
+#: scripts/ui/skill_sheet.gd:40
+msgid "Habilidades de {quem}. Você tem {livres} de {total}"
+msgstr "{quem}的能力。你有 {livres}/{total}"
+
+#: scripts/ui/skill_sheet.gd:41
+msgid "Habilidades de {quem}, posição {posicao}. Você tem {livres} de {total}"
+msgstr "{quem}的能力，位置{posicao}。你有 {livres}/{total}"
+
+#: scripts/ui/skill_sheet.gd:51
+msgid "nível {n} de {max}"
+msgstr "等级 {n}/{max}"
+
+#: scripts/ui/skill_sheet.gd:54
+msgid ", travado"
+msgstr "，已锁定"
+
+#: scripts/ui/skill_sheet.gd:56
+msgid ", {n} travado"
+msgstr "，锁定 {n} 点"
+
+#: scripts/ui/skill_sheet.gd:98
+msgid "Usar ficha pronta"
+msgstr "使用预设方案"
+
+#: scripts/ui/skill_sheet.gd:103
+msgid "Confirmar: nenhum ponto novo"
+msgstr "确认：没有新点数"
+
+#: scripts/ui/skill_sheet.gd:103
+msgid "Confirmar: gastar {n} ponto para sempre"
+msgstr "确认：永久消耗 {n} 点"
+
+#: scripts/ui/skill_sheet.gd:121
+msgid "Ficha escolhida: {nome}."
+msgstr "已选择方案：{nome}。"
+
+#: scripts/ui/skill_sheet.gd:123
+msgid "Fichas prontas: escolha uma e ajuste se quiser. Pontos: {n}"
+msgstr "预设方案：选择一套，也可调整。点数：{n}"
+
+#: scripts/ui/skills_menu.gd:19
+msgid "Habilidades: na linha, {linha}; no gol, {gol}"
+msgstr "能力：场上 {linha}；门前 {gol}"
+
+#: scripts/ui/skills_menu.gd:32
+msgid "personalizada"
+msgstr "自定义"
+
+#: scripts/ui/skills_menu.gd:36
+msgid "Habilidades. Cada ficha tem {pontos} pontos, até {max} por habilidade. Bots têm 4 no fácil, 6 no normal e 8 no difícil"
+msgstr "能力。每套方案有 {pontos} 点，单项上限 {max}。电脑在简单为 4、普通为 6、困难为 8"
+
+#: scripts/ui/skills_menu.gd:38
+msgid "Jogador de linha: {ficha}. {pontos}"
+msgstr "场上球员：{ficha}。{pontos}"
+
+#: scripts/ui/skills_menu.gd:40
+msgid "Goleiro: {ficha}. {pontos}"
+msgstr "门将：{ficha}。{pontos}"
+
+#: scripts/ui/skills_menu.gd:47
+msgid "Zerar a ficha"
+msgstr "清空方案"
+
+#: scripts/ui/skills_menu.gd:53
+msgid "Ficha zerada. {n} pontos livres."
+msgstr "方案已清空。{n} 点自由。"
