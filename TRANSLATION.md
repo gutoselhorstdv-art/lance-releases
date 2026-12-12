@@ -18,6 +18,12 @@ Brazilian Portuguese pronunciation of "Lance" ([ˈlɐ̃.si]). The English spelli
 "Lance" is not kept in the Chinese text, and the same two characters are used in
 every string where the game refers to itself.
 
+## Reference
+
+Keys and entry order follow `modelo.pot` (3,870 entries). `en.po`, `es.po` and
+`tr.po` are the full structural references. `pt.po` is a 421-entry partial pack,
+so it was not used as the entry-count baseline.
+
 ## Coverage
 
 All 3,870 strings are translated, every module of `modelo.pot`:
@@ -56,8 +62,8 @@ Every entry was compared with the source for:
   (`data/torneio_notas.txt`, `--admins`) and brand names (Windows, Steam Audio,
   HRTF, Karkarah Studios, Radmin, VPN, Markdown, VS Code).
 
-A script re-checks placeholders, bars and length on every build; the current
-build reports 0 problems across 3,870 entries.
+`msgfmt -c` exits 0. A script re-checks placeholders, bars and line breaks on
+every build; the current build reports 0 problems across 3,870 entries.
 
 ## Terminology
 
