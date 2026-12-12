@@ -43,7 +43,9 @@ Every entry was compared with the source for:
 
 - identical set of `{...}` placeholders;
 - identical number of `|` separators (name|description);
-- identical leading and trailing spaces and `\n` line breaks;
+- identical `\n` line breaks and blank lines;
+- Chinese punctuation at fragment boundaries where the source splits a sentence
+  with spaces;
 - no leftover Portuguese or English words, except key names (Shift, Ctrl, Enter,
   Page Up, F5, F6 — the labels printed on Chinese keyboards), file names
   (`data/torneio_notas.txt`, `--admins`) and brand names (Windows, Steam Audio,
