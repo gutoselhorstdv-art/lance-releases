@@ -6343,7 +6343,7 @@ msgstr "哪些比赛计分"
 
 #: scripts/net/lobby_ranking.gd:473
 msgid "Contam as partidas de Entrar na ranqueada. Há dois rankings, um de linha e um de goleiro, e as partidas de todos os tamanhos de time contam neles. Todos começam com {n} pontos."
-msgstr "“加入排位赛”中的比赛计入榜单。榜单分场上和门将两个，各队人数的比赛都计入。所有人从 {n} 分开始。"
+msgstr "通过“加入排位赛”开始的比赛才计入榜单。榜单分场上和门将两个，各队人数的比赛都计入。所有人从 {n} 分开始。"
 
 #: scripts/net/lobby_ranking.gd:474
 msgid "Vitória e derrota"
@@ -7887,7 +7887,7 @@ msgstr " 还没有选择比赛。"
 
 #: scripts/net/online_lobby.gd:591
 msgid "Ranqueada, tamanho a definir, dois tempos de {m} minutos, bots no difícil"
-msgstr "排位赛，人数待定，两半场各 {m} 分钟，电脑球员为困难"
+msgstr "排位赛，人数待定，两半场各 {m} 分钟，电脑为困难"
 
 #: scripts/net/online_lobby.gd:592
 msgid "Ranqueada, {n} contra {n}, dois tempos de {m} minutos, bots no difícil"
@@ -12629,7 +12629,7 @@ msgstr "{nome} 正在等待一场排位赛。"
 
 #: scripts/server/room_manager.gd:651
 msgid "A sala ranqueada é só para quem tem conta. Crie uma ou entre numa, em Minha conta."
-msgstr "排位房间仅限已登录账号。请在“我的账号”中创建或登录账号。"
+msgstr "排位房间仅限有账号的玩家。请在“我的账号”中创建或登录账号。"
 
 #: scripts/server/room_manager.gd:654
 msgid "Agora não há temporada: a ranqueada está fechada."
@@ -13740,7 +13740,7 @@ msgstr "房主在所有人准备后开始比赛并关闭房间。在「房间设
 
 #: scripts/ui/help_menu.gd:89
 msgid "Ranqueada, no menu do servidor, em Entrar na ranqueada: escolha a posição, a ficha, o tamanho (ou Todos) e se quer bots. É só para quem tem conta. Você entra numa fila sem dono, com quem escolheu o mesmo. Com bots, depois de 45 segundos eles completam as vagas; sem bots, a linha é só de pessoas, e o gol sem goleiro humano fica com um bot depois desses 45 segundos. São dois tempos de 4 minutos, empate vai para os pênaltis e os bots jogam no difícil. Quem sai e não volta em 1 minuto perde."
-msgstr "排位赛在服务器菜单的“加入排位赛”中：选择位置、方案、人数（或“全部”）以及是否要电脑球员。仅限有账号的玩家。你会进入一个无房主的队列，与做出相同选择的人一起等待。有电脑球员时，45 秒后由它们补满空位；无电脑球员时，场上位置只由真人占据，45 秒后若仍无真人门将，则由一名电脑球员守门。两半场各 4 分钟，平局进入点球，电脑球员为困难。中途离开且 1 分钟内不返回判负。"
+msgstr "排位赛在服务器菜单的“加入排位赛”中：选择位置、方案、人数（或“全部”）以及是否要电脑球员。仅限有账号的玩家。你会进入一个没有房主的队列，和做了相同选择的人一起等。勾选电脑球员时，45 秒后由它们补满空位；不勾选时，场上位置只由真人占据，45 秒后若仍无真人门将，则由一名电脑球员守门。两半场各 4 分钟，平局进入点球，电脑为困难。中途离开且 1 分钟内不返回判负。"
 
 #: scripts/ui/help_menu.gd:90
 msgid "Também em Ranqueada: seus pontos, suas estatísticas, as tabelas de linha e de goleiro e as temporadas passadas. A temporada 0 é de testes; as temporadas começam e terminam quando a administração avisa. Entre elas a ranqueada fica fechada, e pode haver uma pré-temporada, só para treinar. Para aparecer na tabela são 5 partidas. Contra um time só de bots vale pouco e há um teto. Em Como funcionam os pontos está tudo."
