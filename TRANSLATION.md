@@ -20,32 +20,34 @@ every string where the game refers to itself.
 
 ## Reference
 
-Keys and entry order follow `modelo.pot` (3,870 entries). `en.po`, `es.po` and
-`tr.po` are the full structural references. `pt.po` is a 421-entry partial pack,
+Keys and entry order follow `modelo.pot` (3,882 entries). `en.po`, `es.po` and
+`tr.po` are the full structural references. `pt.po` is a 409-entry partial pack,
 so it was not used as the entry-count baseline.
 
 ## Coverage
 
-All 3,870 strings are translated, every module of `modelo.pot`:
+All 3,882 strings are translated, every module of `modelo.pot`:
 
 | Module | Strings |
 | --- | --- |
 | Main menu, settings, updates | 149 |
-| Controls, gamepad and help | 265 |
-| Guided tutorial (outfield and goalkeeper) | 222 |
-| Career and skills | 527 |
-| Competitions, cups, league tables | 374 |
-| Match, referee calls, replays | 470 |
+| Interface, controls and help, sound glossary | 332 |
+| Career, competitions and tutorial core | 587 |
+| Career, cup, result and tutorial screens | 697 |
+| Match, referee calls, replays | 399 |
 | Data tables (tactics, positions, countries) | 184 |
-| Settings, accessibility, sound glossary | 163 |
-| Online rooms, accounts, ranking, chat | 1,068 |
-| Server administration, feedback triage | 403 |
+| Online lobby, ranked play and chat | 1,074 |
+| Server rooms and administration | 407 |
 | Commentary categories | 23 |
-| Misc messages | 22 |
+| Scene descriptions | 30 |
 
 The pack also follows the current template structure: 77 entries use
 `msgid_plural` with one Chinese `msgstr[0]` (`nplurals=1`), and the seven
 league-table headers carry `msgctxt "tabela"`.
+
+The 1.1.1 template added 50 entries, all translated here: ranked queue (join,
+waiting, leaving, queue list), format size options and formation choice, and the
+leave-tutorial prompt.
 
 ## Checks
 
@@ -63,7 +65,7 @@ Every entry was compared with the source for:
   HRTF, Karkarah Studios, Radmin, VPN, Markdown, VS Code).
 
 `msgfmt -c` exits 0. A script re-checks placeholders, bars and line breaks on
-every build; the current build reports 0 problems across 3,870 entries.
+every build; the current build reports 0 problems across 3,882 entries.
 
 ## Terminology
 
@@ -72,7 +74,8 @@ media 总评, volante 后腰, meia 前腰, ponta 边前卫, centroavante 中锋,
 zagueiro 中后卫, lateral 边后卫, guia da porteria 球门引导,
 mata-mata 淘汰赛, pontos corridos 循环积分赛, tiro de meta 球门球,
 pênaltis 点球, escanteio 角球, falta 任意球, drible 过人,
-desarme 抢断, carrinho 铲球, fôlego 体力.
+desarme 抢断, carrinho 铲球, fôlego 体力, ranqueada 排位赛,
+turno único 单循环, turno e returno 双循环, ficha 方案.
 
 Keys are spoken by their labels: J 射门, F 传球, K 抢断, X 传中, U/I 选择队友.
 
