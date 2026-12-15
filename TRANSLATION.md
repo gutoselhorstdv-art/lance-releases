@@ -63,6 +63,10 @@ Turkish as well, so this is not a missing entry. The `.po` already carries all
 34 of those texts, so once the data layer passes them through `tr()` the Chinese
 appears with no further work.
 
+A few strings built in code are not in the template at all and also stay in
+Portuguese in every language: the preset name `Coringa`, the condition word
+`descansado`, the fame word `desconhecido` and the `Language. Idioma.` title.
+
 ## Checks
 
 Every entry was compared with the source for:
