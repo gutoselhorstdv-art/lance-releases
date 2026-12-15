@@ -20,13 +20,13 @@ every string where the game refers to itself.
 
 ## Reference
 
-Keys and entry order follow `modelo.pot` (3,882 entries). `en.po`, `es.po` and
+Keys and entry order follow `modelo.pot` (3,897 entries). `en.po`, `es.po` and
 `tr.po` are the full structural references. `pt.po` is a 409-entry partial pack,
 so it was not used as the entry-count baseline.
 
 ## Coverage
 
-All 3,882 strings are translated, every module of `modelo.pot`:
+All 3,897 strings are translated, every module of `modelo.pot`:
 
 | Module | Strings |
 | --- | --- |
@@ -49,6 +49,20 @@ The 1.1.1 template added 50 entries, all translated here: ranked queue (join,
 waiting, leaving, queue list), format size options and formation choice, and the
 leave-tutorial prompt.
 
+The 1.1.2 template added 17 entries and removed 2, and the file is rebuilt on
+that template: room notices ("Avisos da sala"), the ranked split between current
+season and all seasons, the new disconnect messages, "Na sala, {mensagem}",
+"Na trave" calls and the half-time full-time calls.
+
+## Data files
+
+Strings stored in `data/*.txt` are never translated at runtime. Match goals and
+contract clauses (`data/metas.txt`) keep their Portuguese text even when the
+interface around them is Chinese — and they stay Portuguese in Spanish and
+Turkish as well, so this is not a missing entry. The `.po` already carries all
+34 of those texts, so once the data layer passes them through `tr()` the Chinese
+appears with no further work.
+
 ## Checks
 
 Every entry was compared with the source for:
@@ -65,7 +79,7 @@ Every entry was compared with the source for:
   HRTF, Karkarah Studios, Radmin, VPN, Markdown, VS Code).
 
 `msgfmt -c` exits 0. A script re-checks placeholders, bars and line breaks on
-every build; the current build reports 0 problems across 3,882 entries.
+every build; the current build reports 0 problems across 3,897 entries.
 
 ## Terminology
 

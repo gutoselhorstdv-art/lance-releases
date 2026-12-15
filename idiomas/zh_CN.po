@@ -254,11 +254,11 @@ msgstr "百万雷亚尔"
 msgid "milhões"
 msgstr "百万雷亚尔"
 
-#: scripts/core/career.gd:336 scripts/net/lobby_ranking.gd:82 scripts/net/lobby_room.gd:119
+#: scripts/core/career.gd:336 scripts/net/lobby_ranking.gd:83 scripts/net/lobby_room.gd:119
 msgid "goleiro"
 msgstr "门将"
 
-#: scripts/core/career.gd:336 scripts/screens/career_menus.gd:436 scripts/server/server_room_queue.gd:42
+#: scripts/core/career.gd:336 scripts/screens/career_menus.gd:436 scripts/server/server_room_queue.gd:54
 msgid "jogador de linha"
 msgstr "场上球员"
 
@@ -413,7 +413,7 @@ msgstr "成就：{lista}。"
 msgid "Você ganhou {pontos} de habilidade para distribuir."
 msgstr "你获得 {pontos} 点能力值可分配。"
 
-#: scripts/core/career_close.gd:83 scripts/core/tournament.gd:823 scripts/net/lobby_ranking.gd:86
+#: scripts/core/career_close.gd:83 scripts/core/tournament.gd:823 scripts/net/lobby_ranking.gd:87
 msgid "{n} ponto"
 msgid_plural "{n} pontos"
 msgstr[0] "{n} 点"
@@ -1229,7 +1229,7 @@ msgstr "重读上一句"
 msgid "Ajuda"
 msgstr "帮助"
 
-#: scripts/core/controls.gd:32 scripts/screens/training_screen.gd:541
+#: scripts/core/controls.gd:32 scripts/screens/training_screen.gd:543
 msgid "Pausa"
 msgstr "暂停"
 
@@ -2461,343 +2461,347 @@ msgstr "下载的文件有损坏。请重试。"
 msgid "Não consegui preparar a instalação."
 msgstr "无法准备安装。"
 
-#: scripts/main.gd:60
+#: scripts/main.gd:29
+msgid "O Lance já está aberto."
+msgstr "兰西已经在运行了。"
+
+#: scripts/main.gd:65
 msgid "{n} por cento."
 msgstr "{n}%。"
 
-#: scripts/main.gd:67
+#: scripts/main.gd:72
 msgid "Pronto. O Lance vai fechar e abrir na versão nova."
 msgstr "好了。兰西将关闭，并以新版本重新打开。"
 
-#: scripts/main.gd:169 scripts/screens/training_screen.gd:702
+#: scripts/main.gd:181 scripts/screens/training_screen.gd:704
 msgid "Continuando."
 msgstr "继续。"
 
-#: scripts/main.gd:171
+#: scripts/main.gd:183
 msgid "Ajuda fechada."
 msgstr "帮助已关闭。"
 
-#: scripts/main.gd:171
+#: scripts/main.gd:183
 msgid "Opções fechadas."
 msgstr "设置已关闭。"
 
-#: scripts/main.gd:204
+#: scripts/main.gd:216
 msgid "Tela cheia."
 msgstr "全屏。"
 
-#: scripts/main.gd:204
+#: scripts/main.gd:216
 msgid "Janela."
 msgstr "窗口。"
 
-#: scripts/main.gd:227
+#: scripts/main.gd:239
 msgid "É a sua primeira vez no Lance. Quer fazer o tutorial? Ele ensina pelos sons, passo a passo"
 msgstr "这是你第一次玩兰西。要做教程吗？它会用声音一步步教你"
 
-#: scripts/main.gd:228
+#: scripts/main.gd:240
 msgid "Sim, como jogador de linha|andar, achar a bola, chutar, o duelo e o passe"
 msgstr "是，以场上球员身份|移动、找球、射门、对抗和传球"
 
-#: scripts/main.gd:229
+#: scripts/main.gd:241
 msgid "Sim, como goleiro|andar no gol, defender, mergulhar e repor a bola"
 msgstr "是，以门将身份|在门前移动、扑救、倒地扑球和发球"
 
-#: scripts/main.gd:230
+#: scripts/main.gd:242
 msgid "Agora não|o tutorial fica no menu principal, para fazer quando quiser"
 msgstr "现在不做|教程在主菜单里，随时可以做"
 
-#: scripts/main.gd:242
+#: scripts/main.gd:254
 msgid "Menu principal"
 msgstr "主菜单"
 
-#: scripts/main.gd:243
+#: scripts/main.gd:255
 msgid "Jogar|partida única, campeonato e carreira"
 msgstr "开始游戏|单场比赛、锦标赛和生涯"
 
-#: scripts/main.gd:244 scripts/net/online_lobby.gd:208
+#: scripts/main.gd:256 scripts/net/online_lobby.gd:213
 msgid "Jogar online"
 msgstr "联机对战"
 
-#: scripts/main.gd:245
+#: scripts/main.gd:257
 msgid "Aprender|tutorial, prática e ajuda"
 msgstr "学习|教程、专项训练和帮助"
 
-#: scripts/main.gd:246 scripts/main_options.gd:16
+#: scripts/main.gd:258 scripts/main_options.gd:16
 msgid "Opções"
 msgstr "设置"
 
-#: scripts/main.gd:247 scripts/screens/screen_results.gd:296 scripts/screens/training_screen.gd:539
+#: scripts/main.gd:259 scripts/screens/screen_results.gd:297 scripts/screens/training_screen.gd:541
 msgid "Sair"
 msgstr "退出"
 
-#: scripts/main.gd:255
+#: scripts/main.gd:267
 msgid "Jogar"
 msgstr "开始游戏"
 
-#: scripts/main.gd:256
+#: scripts/main.gd:268
 msgid "Partida única|um jogo com as suas regras"
 msgstr "单场比赛|按你设定的规则踢一场"
 
-#: scripts/main.gd:257
+#: scripts/main.gd:269
 msgid "Campeonato|uma copa com vários times"
 msgstr "锦标赛|多支球队参加的杯赛"
 
-#: scripts/main.gd:258
+#: scripts/main.gd:270
 msgid "Carreira|a vida de um jogador, temporada por temporada"
 msgstr "生涯|一名球员的职业生涯，逐赛季推进"
 
-#: scripts/main.gd:259 scripts/screens/screen_results.gd:105 scripts/screens/tournament_menus.gd:394
+#: scripts/main.gd:271 scripts/screens/screen_results.gd:105 scripts/screens/tournament_menus.gd:394
 msgid "Voltar"
 msgstr "返回"
 
-#: scripts/main.gd:265
+#: scripts/main.gd:277
 msgid "Aprender"
 msgstr "学习"
 
-#: scripts/main.gd:266
+#: scripts/main.gd:278
 msgid "Tutorial guiado|lições passo a passo, na linha e no gol"
 msgstr "引导教程|场上与门将的分步课程"
 
-#: scripts/main.gd:267
+#: scripts/main.gd:279
 msgid "Prática|uma ação por vez, sons e situações"
 msgstr "专项训练|每次练一个动作，含声音与场景"
 
-#: scripts/main.gd:268
+#: scripts/main.gd:280
 msgid "Ajuda: teclas e sons"
 msgstr "帮助：按键与声音"
 
-#: scripts/main.gd:274
+#: scripts/main.gd:286
 msgid "Partida única"
 msgstr "单场比赛"
 
-#: scripts/main.gd:276
+#: scripts/main.gd:288
 msgid "Modo"
 msgstr "模式"
 
-#: scripts/main.gd:276
+#: scripts/main.gd:288
 msgid "Treino livre"
 msgstr "自由训练"
 
-#: scripts/main.gd:276 scripts/net/feedback_info.gd:28
+#: scripts/main.gd:288 scripts/net/feedback_info.gd:28
 msgid "Partida"
 msgstr "比赛"
 
-#: scripts/main.gd:279 scripts/net/lobby_ranking.gd:229 scripts/net/lobby_ranking.gd:404
+#: scripts/main.gd:291 scripts/net/lobby_ranking.gd:235 scripts/net/lobby_ranking.gd:418
 msgid "Posição"
 msgstr "位置"
 
-#: scripts/main.gd:279 scripts/net/lobby_ranking.gd:229 scripts/screens/career_menus.gd:72
+#: scripts/main.gd:291 scripts/net/lobby_ranking.gd:235 scripts/screens/career_menus.gd:72
 msgid "Jogador de linha"
 msgstr "场上球员"
 
-#: scripts/main.gd:279 scripts/match/training_narrator.gd:958 scripts/net/lobby_ranking.gd:229
+#: scripts/main.gd:291 scripts/match/training_narrator.gd:960 scripts/net/lobby_ranking.gd:235
 msgid "Goleiro"
 msgstr "门将"
 
-#: scripts/main.gd:282 scripts/main.gd:315 scripts/net/lobby_room.gd:210
+#: scripts/main.gd:294 scripts/main.gd:327 scripts/net/lobby_room.gd:210
 msgid "Configurações da partida"
 msgstr "比赛设置"
 
-#: scripts/main.gd:301
+#: scripts/main.gd:313
 msgid "você no gol"
 msgstr "你守门"
 
-#: scripts/main.gd:301
+#: scripts/main.gd:313
 msgid "você na linha"
 msgstr "你在场上"
 
-#: scripts/main.gd:303
+#: scripts/main.gd:315
 msgid "Começar: treino livre, {onde}"
 msgstr "开始：自由训练，{onde}"
 
-#: scripts/main.gd:306
+#: scripts/main.gd:318
 msgid "você de {posicao}"
 msgstr "你担任{posicao}"
 
-#: scripts/main.gd:307
+#: scripts/main.gd:319
 msgid "Começar: partida, {tamanho}, {onde}, {fim}"
 msgstr "开始：比赛，{tamanho}，{onde}，{fim}"
 
-#: scripts/main.gd:324 scripts/net/lobby_ranking.gd:233 scripts/net/lobby_room.gd:459
+#: scripts/main.gd:336 scripts/net/lobby_ranking.gd:239 scripts/net/lobby_room.gd:459
 msgid "Jogadores de linha por time"
 msgstr "每队场上球员人数"
 
-#: scripts/main.gd:329
+#: scripts/main.gd:341
 msgid "Sua posição|o técnico te escala nela, ou na mais parecida"
 msgstr "你的位置|教练会让你踢这个位置，或最接近的位置"
 
-#: scripts/main.gd:338 scripts/net/lobby_room.gd:464
+#: scripts/main.gd:350 scripts/net/lobby_room.gd:464
 msgid "Dificuldade dos bots"
 msgstr "电脑难度"
 
-#: scripts/main.gd:338 scripts/net/lobby_room.gd:464 scripts/screens/career_menus.gd:81
+#: scripts/main.gd:350 scripts/net/lobby_room.gd:464 scripts/screens/career_menus.gd:81
 msgid "Fácil"
 msgstr "简单"
 
-#: scripts/main.gd:338 scripts/net/feedback_info.gd:30 scripts/net/lobby_room.gd:464
+#: scripts/main.gd:350 scripts/net/feedback_info.gd:30 scripts/net/lobby_room.gd:464
 msgid "Normal"
 msgstr "普通"
 
-#: scripts/main.gd:338 scripts/net/lobby_room.gd:464 scripts/screens/career_menus.gd:81
+#: scripts/main.gd:350 scripts/net/lobby_room.gd:464 scripts/screens/career_menus.gd:81
 msgid "Difícil"
 msgstr "困难"
 
-#: scripts/main.gd:341
+#: scripts/main.gd:353
 msgid "Estilo do adversário"
 msgstr "对手风格"
 
-#: scripts/main.gd:342
+#: scripts/main.gd:354
 msgid "Sorteado a cada partida"
 msgstr "每场随机"
 
-#: scripts/main.gd:345 scripts/screens/cup_menus.gd:79
+#: scripts/main.gd:357 scripts/screens/cup_menus.gd:79
 msgid "Estilo dos aliados"
 msgstr "队友风格"
 
-#: scripts/main.gd:349 scripts/main.gd:365
+#: scripts/main.gd:361 scripts/main.gd:377
 msgid "Disputa de pênaltis|empate no fim vai para os pênaltis"
 msgstr "点球决胜|终场平局进入点球大战"
 
-#: scripts/main.gd:352
+#: scripts/main.gd:364
 msgid "Bots com nomes|desligado, são Aliado 1, Adversário 2"
 msgstr "电脑球员用名字|关闭时显示为队友 1、对手 2"
 
-#: scripts/main.gd:355 scripts/main.gd:367
+#: scripts/main.gd:367 scripts/main.gd:379
 msgid "Escolher o cobrador|vale para lateral, escanteio e falta perigosa. Desligado, cobra quem estiver mais perto"
 msgstr "选择主罚者|适用于界外球、角球和危险任意球。关闭时由最近的人主罚"
 
-#: scripts/main.gd:358
+#: scripts/main.gd:370
 msgid "Goleiro no treino livre"
 msgstr "自由训练中的门将"
 
-#: scripts/main.gd:375
+#: scripts/main.gd:387
 msgid "Chutar pro gol"
 msgstr "射门"
 
-#: scripts/main.gd:376 scripts/screens/training_scenarios.gd:42
+#: scripts/main.gd:388 scripts/screens/training_scenarios.gd:42
 msgid "Passar e pedir a bola"
 msgstr "传球与要球"
 
-#: scripts/main.gd:377 scripts/screens/training_scenarios.gd:33
+#: scripts/main.gd:389 scripts/screens/training_scenarios.gd:33
 msgid "Driblar o defensor"
 msgstr "盘带过人"
 
-#: scripts/main.gd:378
+#: scripts/main.gd:390
 msgid "Desarmar: bote ou carrinho"
 msgstr "抢断：上抢或滑铲"
 
-#: scripts/main.gd:379
+#: scripts/main.gd:391
 msgid "Desarmar devagar, com o tempo explicado"
 msgstr "慢速抢断，并讲解时机"
 
-#: scripts/main.gd:380 scripts/screens/training_scenarios.gd:44 scripts/screens/tutorial.gd:70
+#: scripts/main.gd:392 scripts/screens/training_scenarios.gd:44 scripts/screens/tutorial.gd:70
 msgid "Pular o carrinho"
 msgstr "跳过滑铲"
 
-#: scripts/main.gd:381 scripts/screens/training_scenarios.gd:46
+#: scripts/main.gd:393 scripts/screens/training_scenarios.gd:46
 msgid "Cobrar pênalti"
 msgstr "主罚点球"
 
-#: scripts/main.gd:382
+#: scripts/main.gd:394
 msgid "Cobrar falta de vários lugares"
 msgstr "从多个位置罚任意球"
 
-#: scripts/main.gd:383 scripts/screens/training_scenarios.gd:52
+#: scripts/main.gd:395 scripts/screens/training_scenarios.gd:52
 msgid "Cobrar escanteio"
 msgstr "主罚角球"
 
-#: scripts/main.gd:384 scripts/screens/training_scenarios.gd:54
+#: scripts/main.gd:396 scripts/screens/training_scenarios.gd:54
 msgid "Cabecear escanteio"
 msgstr "角球头球"
 
-#: scripts/main.gd:385 scripts/screens/training_scenarios.gd:56
+#: scripts/main.gd:397 scripts/screens/training_scenarios.gd:56
 msgid "Defender escanteio"
 msgstr "防守角球"
 
-#: scripts/main.gd:386
+#: scripts/main.gd:398
 msgid "Disputa de pênaltis, cobrando"
 msgstr "点球大战：主罚"
 
-#: scripts/main.gd:389
+#: scripts/main.gd:401
 msgid "Defender chutes"
 msgstr "扑救射门"
 
-#: scripts/main.gd:390 scripts/screens/training_scenarios.gd:76
+#: scripts/main.gd:402 scripts/screens/training_scenarios.gd:76
 msgid "Sair nos pés do atacante"
 msgstr "出击封堵脚下"
 
-#: scripts/main.gd:391 scripts/screens/training_scenarios.gd:50
+#: scripts/main.gd:403 scripts/screens/training_scenarios.gd:50
 msgid "Defender falta"
 msgstr "防守任意球"
 
-#: scripts/main.gd:392 scripts/screens/training_scenarios.gd:69
+#: scripts/main.gd:404 scripts/screens/training_scenarios.gd:69
 msgid "Disputa de pênaltis, no gol"
 msgstr "点球大战：守门"
 
-#: scripts/main.gd:398
+#: scripts/main.gd:410
 msgid "Prática: escolha a ação"
 msgstr "专项训练：选择动作"
 
-#: scripts/main.gd:399
+#: scripts/main.gd:411
 msgid "Jogador de linha|chute, passe, drible, desarme e bolas paradas"
 msgstr "场上球员|射门、传球、盘带、抢断和定位球"
 
-#: scripts/main.gd:400
+#: scripts/main.gd:412
 msgid "Goleiro|defesas, saída nos pés e pênaltis"
 msgstr "门将|扑救、出击封堵和点球"
 
-#: scripts/main.gd:407
+#: scripts/main.gd:419
 msgid "Prática de goleiro"
 msgstr "门将专项训练"
 
-#: scripts/main.gd:407
+#: scripts/main.gd:419
 msgid "Prática de jogador de linha"
 msgstr "场上球员专项训练"
 
-#: scripts/main.gd:447 scripts/main.gd:476
+#: scripts/main.gd:459 scripts/main.gd:488
 msgid "Partida abandonada. Não conta: jogue de novo quando quiser."
 msgstr "比赛已放弃，不计成绩：随时可以重新开始。"
 
-#: scripts/main.gd:482
+#: scripts/main.gd:494
 msgid "Tutorial guiado: qual você quer?"
 msgstr "引导教程：你想学哪个？"
 
-#: scripts/main.gd:483
+#: scripts/main.gd:495
 msgid "Jogador de linha, {n} lições|andar, perguntar, bola, fôlego, chute, duelo, carrinho, passe e a partida"
 msgstr "场上球员，{n} 课|移动、要球、找球、体能、射门、对抗、滑铲、传球和比赛"
 
-#: scripts/main.gd:485
+#: scripts/main.gd:497
 msgid "Goleiro, {n} lições|andar no gol, defesa, mergulho, bola para fora, saída, reposição e chute"
 msgstr "门将，{n} 课|门前移动、扑救、倒地、扑出底线、出击、发球和开球"
 
-#: scripts/main.gd:494
+#: scripts/main.gd:506
 msgid "Começar do início"
 msgstr "从头开始"
 
-#: scripts/main.gd:497
+#: scripts/main.gd:509
 msgid "Lição {n}: {nome}"
 msgstr "第 {n} 课：{nome}"
 
-#: scripts/main.gd:500
+#: scripts/main.gd:512
 msgid "Tutorial de goleiro: escolha a lição"
 msgstr "门将教程：选择课程"
 
-#: scripts/main.gd:500
+#: scripts/main.gd:512
 msgid "Tutorial de jogador de linha: escolha a lição"
 msgstr "场上球员教程：选择课程"
 
-#: scripts/main.gd:566
+#: scripts/main.gd:578
 msgid "Sair do Lance?"
 msgstr "退出兰西？"
 
-#: scripts/main.gd:567
+#: scripts/main.gd:579
 msgid "Não"
 msgstr "否"
 
-#: scripts/main.gd:568 scripts/net/lobby_server.gd:496
+#: scripts/main.gd:580 scripts/net/lobby_server.gd:496
 msgid "Sim, sair"
 msgstr "是，退出"
 
-#: scripts/main.gd:573
+#: scripts/main.gd:585
 msgid "Até logo."
 msgstr "回头见。"
 
@@ -3133,23 +3137,23 @@ msgstr "不在你的位置上：表现更低"
 msgid "{n} contra {n}"
 msgstr "{n} 对 {n}"
 
-#: scripts/match/formations.gd:269 scripts/net/lobby_ranking.gd:234 scripts/net/lobby_room.gd:460
+#: scripts/match/formations.gd:269 scripts/net/lobby_ranking.gd:240 scripts/net/lobby_room.gd:460
 msgid "1, um contra um"
 msgstr "1 人，一对一"
 
-#: scripts/match/formations.gd:269 scripts/net/lobby_ranking.gd:234 scripts/net/lobby_room.gd:460
+#: scripts/match/formations.gd:269 scripts/net/lobby_ranking.gd:240 scripts/net/lobby_room.gd:460
 msgid "2, dois contra dois"
 msgstr "2 人，二对二"
 
-#: scripts/match/formations.gd:269 scripts/net/lobby_ranking.gd:234 scripts/net/lobby_room.gd:460
+#: scripts/match/formations.gd:269 scripts/net/lobby_ranking.gd:240 scripts/net/lobby_room.gd:460
 msgid "3, três contra três"
 msgstr "3 人，三对三"
 
-#: scripts/match/formations.gd:269 scripts/net/lobby_ranking.gd:234 scripts/net/lobby_room.gd:460
+#: scripts/match/formations.gd:269 scripts/net/lobby_ranking.gd:240 scripts/net/lobby_room.gd:460
 msgid "4, quatro contra quatro"
 msgstr "4 人，四对四"
 
-#: scripts/match/formations.gd:270 scripts/net/lobby_ranking.gd:234 scripts/net/lobby_room.gd:460
+#: scripts/match/formations.gd:270 scripts/net/lobby_ranking.gd:240 scripts/net/lobby_room.gd:460
 msgid "5, cinco contra cinco"
 msgstr "5 人，五对五"
 
@@ -3157,23 +3161,23 @@ msgstr "5 人，五对五"
 msgid "11 contra 11: o futebol de campo, dez na linha e o goleiro, campo de 100 por 150 metros"
 msgstr "11 对 11：室外足球，10 名场上球员加门将，球场 100 米乘 150 米"
 
-#: scripts/match/goalkeeper.gd:691
+#: scripts/match/goalkeeper.gd:713
 msgid "linha do gol"
 msgstr "球门线"
 
-#: scripts/match/goalkeeper.gd:693
+#: scripts/match/goalkeeper.gd:715
 msgid "fim da área"
 msgstr "禁区线"
 
-#: scripts/match/goalkeeper.gd:694
+#: scripts/match/goalkeeper.gd:716
 msgid "lado direito da área"
 msgstr "禁区右侧"
 
-#: scripts/match/goalkeeper.gd:694
+#: scripts/match/goalkeeper.gd:716
 msgid "lado esquerdo da área"
 msgstr "禁区左侧"
 
-#: scripts/match/match_clock.gd:96 scripts/match/match_stats.gd:522 scripts/match/training_narrator.gd:1149
+#: scripts/match/match_clock.gd:96 scripts/match/match_stats.gd:522 scripts/match/training_narrator.gd:1151
 msgid "{n} segundo"
 msgid_plural "{n} segundos"
 msgstr[0] "{n} 秒"
@@ -3219,15 +3223,15 @@ msgstr "抢断：{desarmes}，过人：{dribles}，铲球：{carrinhos}"
 msgid "Faltas: {feitas} cometidas, {sofridas} sofridas"
 msgstr "犯规：{feitas} 次，被犯 {sofridas} 次"
 
-#: scripts/match/match_stats.gd:382 scripts/net/lobby_ranking.gd:358
+#: scripts/match/match_stats.gd:382 scripts/net/lobby_ranking.gd:372
 msgid "Gols: {n}"
 msgstr "进球：{n}"
 
-#: scripts/match/match_stats.gd:383 scripts/net/lobby_ranking.gd:359
+#: scripts/match/match_stats.gd:383 scripts/net/lobby_ranking.gd:373
 msgid "Assistências: {n}"
 msgstr "助攻：{n}"
 
-#: scripts/match/match_stats.gd:386 scripts/net/lobby_ranking.gd:363
+#: scripts/match/match_stats.gd:386 scripts/net/lobby_ranking.gd:377
 msgid "Desarmes: {n}"
 msgstr "抢断：{n}"
 
@@ -3235,7 +3239,7 @@ msgstr "抢断：{n}"
 msgid "Chutes bloqueados: {chutes}, passes cortados: {passes}"
 msgstr "被封堵射门：{chutes}，被断传球：{passes}"
 
-#: scripts/match/match_stats.gd:389 scripts/net/lobby_ranking.gd:362
+#: scripts/match/match_stats.gd:389 scripts/net/lobby_ranking.gd:376
 msgid "Dribles: {n}"
 msgstr "过人：{n}"
 
@@ -3417,11 +3421,11 @@ msgstr "均衡"
 msgid "faz um pouco de tudo, sem exagero"
 msgstr "各项都能做，但不突出"
 
-#: scripts/match/training_narrator.gd:52 scripts/match/training_narrator.gd:80 scripts/match/training_narrator.gd:651
+#: scripts/match/training_narrator.gd:52 scripts/match/training_narrator.gd:80 scripts/match/training_narrator.gd:653
 msgid "você"
 msgstr "你"
 
-#: scripts/match/training_narrator.gd:55 scripts/match/training_narrator.gd:85 scripts/net/online_lobby.gd:369
+#: scripts/match/training_narrator.gd:55 scripts/match/training_narrator.gd:85 scripts/net/online_lobby.gd:374
 msgid "alguém"
 msgstr "有人"
 
@@ -3433,7 +3437,7 @@ msgstr "对手的 {nome}"
 msgid "ele"
 msgstr "他"
 
-#: scripts/match/training_narrator.gd:123 scripts/screens/screen_results.gd:221
+#: scripts/match/training_narrator.gd:123 scripts/screens/screen_results.gd:222
 msgid "o goleiro do {time}"
 msgstr "{time} 的门将"
 
@@ -3497,15 +3501,15 @@ msgstr "你的传球被断。"
 msgid "Chute do seu time bloqueado."
 msgstr "你球队的射门被封堵。"
 
-#: scripts/match/training_narrator.gd:187 scripts/match/training_narrator.gd:1041
+#: scripts/match/training_narrator.gd:187 scripts/match/training_narrator.gd:1043
 msgid "Gol contra!"
 msgstr "乌龙球！"
 
-#: scripts/match/training_narrator.gd:188 scripts/match/training_narrator.gd:705 scripts/screens/training_scenarios.gd:426
+#: scripts/match/training_narrator.gd:188 scripts/match/training_narrator.gd:707 scripts/screens/training_scenarios.gd:431
 msgid "Gol!"
 msgstr "进球！"
 
-#: scripts/match/training_narrator.gd:188 scripts/match/training_narrator.gd:865
+#: scripts/match/training_narrator.gd:188 scripts/match/training_narrator.gd:867
 msgid "Gol do adversário!"
 msgstr "对手进球！"
 
@@ -3517,11 +3521,11 @@ msgstr "打中横梁！"
 msgid "Na trave!"
 msgstr "打中门柱！"
 
-#: scripts/match/training_narrator.gd:197 scripts/match/training_narrator.gd:1048
+#: scripts/match/training_narrator.gd:197 scripts/match/training_narrator.gd:1050
 msgid "Saiu pela lateral direita."
 msgstr "从右侧边线出界。"
 
-#: scripts/match/training_narrator.gd:197 scripts/match/training_narrator.gd:1048
+#: scripts/match/training_narrator.gd:197 scripts/match/training_narrator.gd:1050
 msgid "Saiu pela lateral esquerda."
 msgstr "从左侧边线出界。"
 
@@ -3549,7 +3553,7 @@ msgstr "停球太久，射门无力。"
 msgid "Chute dele!"
 msgstr "他射门！"
 
-#: scripts/match/training_narrator.gd:215 scripts/match/training_narrator.gd:216 scripts/match/training_narrator.gd:1059
+#: scripts/match/training_narrator.gd:215 scripts/match/training_narrator.gd:216 scripts/match/training_narrator.gd:1061
 msgid "Chute de {nome}!"
 msgstr "{nome} 射门！"
 
@@ -3585,7 +3589,7 @@ msgstr "蹭给 {nome}。"
 msgid "Escorou para você!"
 msgstr "蹭给你！"
 
-#: scripts/match/training_narrator.gd:234 scripts/screens/training_scenarios.gd:492
+#: scripts/match/training_narrator.gd:234 scripts/screens/training_scenarios.gd:504
 msgid "Dominou no peito."
 msgstr "胸部停球。"
 
@@ -3601,7 +3605,7 @@ msgstr "头球解围！"
 msgid "Seu time afastou."
 msgstr "你的球队解围。"
 
-#: scripts/match/training_narrator.gd:239 scripts/screens/training_scenarios.gd:484
+#: scripts/match/training_narrator.gd:239 scripts/screens/training_scenarios.gd:496
 msgid "A defesa afastou."
 msgstr "防守方解围。"
 
@@ -3621,7 +3625,7 @@ msgstr "门将出击接住！"
 msgid "O goleiro saiu e socou!"
 msgstr "门将出击击出！"
 
-#: scripts/match/training_narrator.gd:245 scripts/screens/training_scenarios.gd:488
+#: scripts/match/training_narrator.gd:245 scripts/screens/training_scenarios.gd:500
 msgid "Ninguém alcançou."
 msgstr "没人碰到。"
 
@@ -3701,7 +3705,7 @@ msgstr "传球给你！"
 msgid "Passe para {nome}."
 msgstr "传给 {nome}。"
 
-#: scripts/match/training_narrator.gd:288 scripts/match/training_narrator.gd:1069
+#: scripts/match/training_narrator.gd:288 scripts/match/training_narrator.gd:1071
 msgid "{de} passa para {para}."
 msgstr "{de} 传给 {para}。"
 
@@ -3847,7 +3851,7 @@ msgstr "你，门将，在这里"
 msgid "Você, aqui"
 msgstr "你，在这里"
 
-#: scripts/match/training_narrator.gd:394 scripts/screens/screen_results.gd:242
+#: scripts/match/training_narrator.gd:394 scripts/screens/screen_results.gd:243
 msgid "{nome}, goleiro"
 msgstr "{nome}，门将"
 
@@ -3855,7 +3859,7 @@ msgstr "{nome}，门将"
 msgid "{nome}, {direcao}, a {distancia}"
 msgstr "{nome}，{direcao}，{distancia}"
 
-#: scripts/match/training_narrator.gd:400 scripts/match/training_narrator.gd:1077
+#: scripts/match/training_narrator.gd:400 scripts/match/training_narrator.gd:1079
 msgid "Bola parada"
 msgstr "定位球"
 
@@ -3891,7 +3895,7 @@ msgstr "你主罚。"
 msgid "Bola sua, pode cobrar."
 msgstr "球是你的，可以主罚。"
 
-#: scripts/match/training_narrator.gd:427 scripts/match/training_narrator.gd:684 scripts/match/training_narrator.gd:1087
+#: scripts/match/training_narrator.gd:427 scripts/match/training_narrator.gd:686 scripts/match/training_narrator.gd:1089
 msgid "{nome} cobra."
 msgstr "{nome} 主罚。"
 
@@ -4078,588 +4082,596 @@ msgid "{fim}, {tempo} de jogo."
 msgstr "{fim}，比赛时间 {tempo}。"
 
 #: scripts/match/training_narrator.gd:597
+msgid "Primeiro tempo, tempo esgotado."
+msgstr "上半场时间到。"
+
+#: scripts/match/training_narrator.gd:597
+msgid "Segundo tempo, tempo esgotado."
+msgstr "下半场时间到。"
+
+#: scripts/match/training_narrator.gd:599
 msgid "Primeiro tempo, acréscimo, faltam {tempo}."
 msgstr "上半场补时，还剩 {tempo}。"
 
-#: scripts/match/training_narrator.gd:597
+#: scripts/match/training_narrator.gd:599
 msgid "Segundo tempo, acréscimo, faltam {tempo}."
 msgstr "下半场补时，还剩 {tempo}。"
 
-#: scripts/match/training_narrator.gd:599
+#: scripts/match/training_narrator.gd:601
 msgid "Primeiro tempo, faltam {tempo}."
 msgstr "上半场，还剩 {tempo}。"
 
-#: scripts/match/training_narrator.gd:599
+#: scripts/match/training_narrator.gd:601
 msgid "Segundo tempo, faltam {tempo}."
 msgstr "下半场，还剩 {tempo}。"
 
-#: scripts/match/training_narrator.gd:607
+#: scripts/match/training_narrator.gd:609
 msgid "Lateral para você."
 msgstr "你的界外球。"
 
-#: scripts/match/training_narrator.gd:607
+#: scripts/match/training_narrator.gd:609
 msgid "Lateral para o adversário."
 msgstr "对手的界外球。"
 
-#: scripts/match/training_narrator.gd:609
+#: scripts/match/training_narrator.gd:611
 msgid "Escanteio para você."
 msgstr "你的角球。"
 
-#: scripts/match/training_narrator.gd:609
+#: scripts/match/training_narrator.gd:611
 msgid "Escanteio para o adversário."
 msgstr "对手的角球。"
 
-#: scripts/match/training_narrator.gd:611
+#: scripts/match/training_narrator.gd:613
 msgid "Tiro de meta do seu goleiro."
 msgstr "你的门将开球门球。"
 
-#: scripts/match/training_narrator.gd:611
+#: scripts/match/training_narrator.gd:613
 msgid "Tiro de meta do goleiro adversário."
 msgstr "对方门将开球门球。"
 
-#: scripts/match/training_narrator.gd:617
+#: scripts/match/training_narrator.gd:619
 msgid "Intervalo."
 msgstr "中场休息。"
 
-#: scripts/match/training_narrator.gd:628 scripts/match/training_narrator.gd:1119
+#: scripts/match/training_narrator.gd:630 scripts/match/training_narrator.gd:1121
 msgid "Fim de jogo! Empate, {a} a {b}."
 msgstr "比赛结束！平局，{a} 比 {b}。"
 
-#: scripts/match/training_narrator.gd:630
+#: scripts/match/training_narrator.gd:632
 msgid "Fim de jogo! Você venceu, {a} a {b}."
 msgstr "比赛结束！你赢了，{a} 比 {b}。"
 
-#: scripts/match/training_narrator.gd:632
+#: scripts/match/training_narrator.gd:634
 msgid "Fim de jogo! Você perdeu, {a} a {b}."
 msgstr "比赛结束！你输了，{a} 比 {b}。"
 
-#: scripts/match/training_narrator.gd:639
+#: scripts/match/training_narrator.gd:641
 msgid "Seu time venceu nos pênaltis, {a} a {b}."
 msgstr "你的球队点球获胜，{a} 比 {b}。"
 
-#: scripts/match/training_narrator.gd:639
+#: scripts/match/training_narrator.gd:641
 msgid "Seu time perdeu nos pênaltis, {a} a {b}."
 msgstr "你的球队点球落败，{a} 比 {b}。"
 
-#: scripts/match/training_narrator.gd:653
+#: scripts/match/training_narrator.gd:655
 msgid "Cartão amarelo para {nome}!"
 msgstr "{nome} 得到黄牌！"
 
-#: scripts/match/training_narrator.gd:655
+#: scripts/match/training_narrator.gd:657
 msgid "Segundo amarelo! Cartão vermelho para {nome}."
 msgstr "第二张黄牌！{nome} 被红牌罚下。"
 
-#: scripts/match/training_narrator.gd:656
+#: scripts/match/training_narrator.gd:658
 msgid "Cartão vermelho direto para {nome}!"
 msgstr "{nome} 直接被红牌罚下！"
 
-#: scripts/match/training_narrator.gd:661
+#: scripts/match/training_narrator.gd:663
 msgid "Você está fora por {tempo}. Seu time joga com um a menos."
 msgstr "你被罚下 {tempo}。你的球队少一人。"
 
-#: scripts/match/training_narrator.gd:663
+#: scripts/match/training_narrator.gd:665
 msgid "{nome} fica fora por {tempo}. Seu time joga com um a menos."
 msgstr "{nome} 被罚下 {tempo}。你的球队少一人。"
 
-#: scripts/match/training_narrator.gd:664
+#: scripts/match/training_narrator.gd:666
 msgid "O adversário joga com um a menos por {tempo}."
 msgstr "对手少一人，持续 {tempo}。"
 
-#: scripts/match/training_narrator.gd:667 scripts/screens/screen_spectator.gd:80
+#: scripts/match/training_narrator.gd:669 scripts/screens/screen_spectator.gd:80
 msgid "Você voltou ao campo!"
 msgstr "你回到场上了！"
 
-#: scripts/match/training_narrator.gd:668 scripts/match/training_narrator.gd:1083
+#: scripts/match/training_narrator.gd:670 scripts/match/training_narrator.gd:1085
 msgid "{nome} voltou ao campo."
 msgstr "{nome} 回到场上。"
 
-#: scripts/match/training_narrator.gd:668
+#: scripts/match/training_narrator.gd:670
 msgid "O adversário voltou a ter todos em campo."
 msgstr "对手恢复满员。"
 
-#: scripts/match/training_narrator.gd:672
+#: scripts/match/training_narrator.gd:674
 msgid "Falta perigosa, a {metros} metros do gol, {barreira}."
 msgstr "危险任意球，距球门 {metros} 米，{barreira}。"
 
-#: scripts/match/training_narrator.gd:677
+#: scripts/match/training_narrator.gd:679
 msgid "Falta perigosa para o adversário, a {metros} metros do seu gol, {barreira}."
 msgstr "对手的危险任意球，距你的球门 {metros} 米，{barreira}。"
 
-#: scripts/match/training_narrator.gd:679
+#: scripts/match/training_narrator.gd:681
 msgid "Na barreira!"
 msgstr "打在人墙上！"
 
-#: scripts/match/training_narrator.gd:683
+#: scripts/match/training_narrator.gd:685
 msgid "Pênalti! Você cobra. A mira passa pelo gol: solte J onde quiser."
 msgstr "点球！你主罚。准星扫过球门：在想要的位置松开 J。"
 
-#: scripts/match/training_narrator.gd:684
+#: scripts/match/training_narrator.gd:686
 msgid "Pênalti para o seu time!"
 msgstr "你的球队获得点球！"
 
-#: scripts/match/training_narrator.gd:685
+#: scripts/match/training_narrator.gd:687
 msgid "Pênalti para o adversário!"
 msgstr "对手获得点球！"
 
-#: scripts/match/training_narrator.gd:687
+#: scripts/match/training_narrator.gd:689
 msgid "Fim do tempo normal, empate no placar somado."
 msgstr "常规时间结束，两回合总比分打平。"
 
-#: scripts/match/training_narrator.gd:687
+#: scripts/match/training_narrator.gd:689
 msgid "Fim do tempo normal, empate."
 msgstr "常规时间结束，平局。"
 
-#: scripts/match/training_narrator.gd:690 scripts/match/training_narrator.gd:1090
+#: scripts/match/training_narrator.gd:692 scripts/match/training_narrator.gd:1092
 msgid "Disputa de pênaltis! Cinco para cada time, alternados, depois um de cada até alguém errar."
 msgstr "点球大战！每队五轮，交替进行，之后每队一轮，直到一方罚失。"
 
-#: scripts/match/training_narrator.gd:691
+#: scripts/match/training_narrator.gd:693
 msgid "Seu time começa."
 msgstr "你的球队先罚。"
 
-#: scripts/match/training_narrator.gd:691
+#: scripts/match/training_narrator.gd:693
 msgid "O adversário começa."
 msgstr "对手先罚。"
 
-#: scripts/match/training_narrator.gd:695
+#: scripts/match/training_narrator.gd:697
 msgid "Cobrança {n}. Sua vez: a mira passa pelo gol, solte J onde quiser."
 msgstr "第 {n} 轮。轮到你：准星扫过球门，在想要的位置松开 J。"
 
-#: scripts/match/training_narrator.gd:697
+#: scripts/match/training_narrator.gd:699
 msgid "Cobrança {n} do seu time: {nome}."
 msgstr "你的球队第 {n} 轮：{nome}。"
 
-#: scripts/match/training_narrator.gd:698
+#: scripts/match/training_narrator.gd:700
 msgid "Cobrança {n} do adversário."
 msgstr "对手第 {n} 轮。"
 
-#: scripts/match/training_narrator.gd:705
+#: scripts/match/training_narrator.gd:707
 msgid "Gol do adversário."
 msgstr "对手进球。"
 
-#: scripts/match/training_narrator.gd:707
+#: scripts/match/training_narrator.gd:709
 msgid "Perdeu!"
 msgstr "没进！"
 
-#: scripts/match/training_narrator.gd:707
+#: scripts/match/training_narrator.gd:709
 msgid "O adversário perdeu!"
 msgstr "对手没进！"
 
-#: scripts/match/training_narrator.gd:708
+#: scripts/match/training_narrator.gd:710
 msgid "Pênaltis: seu time {a}, adversário {b}."
 msgstr "点球：你的球队 {a}，对手 {b}。"
 
-#: scripts/match/training_narrator.gd:716
+#: scripts/match/training_narrator.gd:718
 msgid "{n} jogador na barreira"
 msgid_plural "barreira com {n}"
 msgstr[0] "{n} 名球员排人墙"
 
-#: scripts/match/training_narrator.gd:721
+#: scripts/match/training_narrator.gd:723
 msgid "Placar: {placar}."
 msgstr "比分：{placar}。"
 
-#: scripts/match/training_narrator.gd:731
+#: scripts/match/training_narrator.gd:733
 msgid "Placar somado dos dois jogos: {placar}."
 msgstr "两回合总比分：{placar}。"
 
-#: scripts/match/training_narrator.gd:740
+#: scripts/match/training_narrator.gd:742
 msgid "seu time {a}, adversário {b}"
 msgstr "你的球队 {a}，对手 {b}"
 
-#: scripts/match/training_narrator.gd:740
+#: scripts/match/training_narrator.gd:742
 msgid "você {a}, adversário {b}"
 msgstr "你 {a}，对手 {b}"
 
-#: scripts/match/training_narrator.gd:748
+#: scripts/match/training_narrator.gd:750
 msgid "A bola está com você."
 msgstr "球在你脚下。"
 
-#: scripts/match/training_narrator.gd:751
+#: scripts/match/training_narrator.gd:753
 msgid "A bola está com {nome}, {direcao}, {distancia}."
 msgstr "球在 {nome} 处，{direcao}，{distancia}。"
 
-#: scripts/match/training_narrator.gd:754
+#: scripts/match/training_narrator.gd:756
 msgid "A bola está com o adversário, {direcao}, {distancia}."
 msgstr "球在对手处，{direcao}，{distancia}。"
 
-#: scripts/match/training_narrator.gd:759
+#: scripts/match/training_narrator.gd:761
 msgid "A bola está colada em você."
 msgstr "球紧贴着你。"
 
-#: scripts/match/training_narrator.gd:760
+#: scripts/match/training_narrator.gd:762
 msgid "Bola a {distancia}, {direcao}."
 msgstr "球在 {distancia}，{direcao}。"
 
-#: scripts/match/training_narrator.gd:767
+#: scripts/match/training_narrator.gd:769
 msgid "{nome} está {regiao}, a {distancia} do gol que ataca."
 msgstr "{nome} 在 {regiao}，距其进攻球门 {distancia}。"
 
-#: scripts/match/training_narrator.gd:770
+#: scripts/match/training_narrator.gd:772
 msgid "Você está {regiao}, a {distancia} do gol adversário."
 msgstr "你在 {regiao}，距对方球门 {distancia}。"
 
-#: scripts/match/training_narrator.gd:774 scripts/match/training_narrator.gd:939
+#: scripts/match/training_narrator.gd:776 scripts/match/training_narrator.gd:941
 msgid "{n} metro"
 msgid_plural "{n} metros"
 msgstr[0] "{n} 米"
 
-#: scripts/match/training_narrator.gd:780
+#: scripts/match/training_narrator.gd:782
 msgid "à frente"
 msgstr "前方"
 
-#: scripts/match/training_narrator.gd:780
+#: scripts/match/training_narrator.gd:782
 msgid "à frente e à direita"
 msgstr "右前方"
 
-#: scripts/match/training_narrator.gd:780
+#: scripts/match/training_narrator.gd:782
 msgid "à direita"
 msgstr "右方"
 
-#: scripts/match/training_narrator.gd:780
+#: scripts/match/training_narrator.gd:782
 msgid "atrás e à direita"
 msgstr "右后方"
 
-#: scripts/match/training_narrator.gd:781
+#: scripts/match/training_narrator.gd:783
 msgid "atrás"
 msgstr "后方"
 
-#: scripts/match/training_narrator.gd:781
+#: scripts/match/training_narrator.gd:783
 msgid "atrás e à esquerda"
 msgstr "左后方"
 
-#: scripts/match/training_narrator.gd:781
+#: scripts/match/training_narrator.gd:783
 msgid "à esquerda"
 msgstr "左方"
 
-#: scripts/match/training_narrator.gd:781
+#: scripts/match/training_narrator.gd:783
 msgid "à frente e à esquerda"
 msgstr "左前方"
 
-#: scripts/match/training_narrator.gd:790 scripts/match/training_narrator.gd:859
+#: scripts/match/training_narrator.gd:792 scripts/match/training_narrator.gd:861
 msgid "Espalmou!"
 msgstr "托出！"
 
-#: scripts/match/training_narrator.gd:791
+#: scripts/match/training_narrator.gd:793
 msgid "Espalmou, pulou um pouco cedo."
 msgstr "托出，起跳稍早。"
 
-#: scripts/match/training_narrator.gd:792
+#: scripts/match/training_narrator.gd:794
 msgid "Espalmou, chegou um pouco atrasado."
 msgstr "托出，到位稍晚。"
 
-#: scripts/match/training_narrator.gd:793
+#: scripts/match/training_narrator.gd:795
 msgid "Espalmou já caído, pulou cedo."
 msgstr "倒地后托出，起跳过早。"
 
-#: scripts/match/training_narrator.gd:794
+#: scripts/match/training_narrator.gd:796
 msgid "Espalmou com a ponta dos dedos."
 msgstr "指尖托出。"
 
-#: scripts/match/training_narrator.gd:795
+#: scripts/match/training_narrator.gd:797
 msgid "Espalmou, chute forte demais para segurar."
 msgstr "托出，射门太大力，抱不住。"
 
-#: scripts/match/training_narrator.gd:796
+#: scripts/match/training_narrator.gd:798
 msgid "Bateu em você e voltou!"
 msgstr "打在你身上弹回来了！"
 
-#: scripts/match/training_narrator.gd:797
+#: scripts/match/training_narrator.gd:799
 msgid "Espalmou! Para encaixar, espere o terceiro bipe."
 msgstr "托出！想稳稳抱住，等第三声提示音。"
 
-#: scripts/match/training_narrator.gd:802
+#: scripts/match/training_narrator.gd:804
 msgid "Você foi para o lado errado."
 msgstr "你扑错了方向。"
 
-#: scripts/match/training_narrator.gd:803
+#: scripts/match/training_narrator.gd:805
 msgid "Você pulou cedo demais."
 msgstr "你起跳太早。"
 
-#: scripts/match/training_narrator.gd:804
+#: scripts/match/training_narrator.gd:806
 msgid "Você pulou tarde."
 msgstr "你起跳太晚。"
 
-#: scripts/match/training_narrator.gd:805
+#: scripts/match/training_narrator.gd:807
 msgid "A bola passou longe do seu alcance."
 msgstr "球从你够不到的地方飞过。"
 
-#: scripts/match/training_narrator.gd:806
+#: scripts/match/training_narrator.gd:808
 msgid "Você não pulou."
 msgstr "你没有起跳。"
 
-#: scripts/match/training_narrator.gd:807
+#: scripts/match/training_narrator.gd:809
 msgid "Foi alta, por cima de você."
 msgstr "球偏高，越过你头顶。"
 
-#: scripts/match/training_narrator.gd:841
+#: scripts/match/training_narrator.gd:843
 msgid "Para fora!"
 msgstr "偏出！"
 
-#: scripts/match/training_narrator.gd:843
+#: scripts/match/training_narrator.gd:845
 msgid "No meio!"
 msgstr "中路！"
 
-#: scripts/match/training_narrator.gd:844
+#: scripts/match/training_narrator.gd:846
 msgid "Direita!"
 msgstr "右路！"
 
-#: scripts/match/training_narrator.gd:844
+#: scripts/match/training_narrator.gd:846
 msgid "Esquerda!"
 msgstr "左路！"
 
-#: scripts/match/training_narrator.gd:850
+#: scripts/match/training_narrator.gd:852
 msgid "Cedo demais!"
 msgstr "太早了！"
 
-#: scripts/match/training_narrator.gd:852
+#: scripts/match/training_narrator.gd:854
 msgid "Tarde demais!"
 msgstr "太晚了！"
 
-#: scripts/match/training_narrator.gd:858
+#: scripts/match/training_narrator.gd:860
 msgid "Encaixou!"
 msgstr "抱住了！"
 
-#: scripts/match/training_narrator.gd:870
+#: scripts/match/training_narrator.gd:872
 msgid "Bola na sua mão."
 msgstr "球在你手里。"
 
-#: scripts/match/training_narrator.gd:872
+#: scripts/match/training_narrator.gd:874
 msgid "Você pegou a bola nos pés dele!"
 msgstr "你从他脚下把球拿走了！"
 
-#: scripts/match/training_narrator.gd:872
+#: scripts/match/training_narrator.gd:874
 msgid "Você pegou a bola nos pés de {nome}!"
 msgstr "你从 {nome} 脚下把球拿走了！"
 
-#: scripts/match/training_narrator.gd:878
+#: scripts/match/training_narrator.gd:880
 msgid "Saiu nos pés! A bola é sua."
 msgstr "出击脚下球！球是你的。"
 
-#: scripts/match/training_narrator.gd:880
+#: scripts/match/training_narrator.gd:882
 msgid "Saiu e não pegou!"
 msgstr "出击没拿到！"
 
-#: scripts/match/training_narrator.gd:881
+#: scripts/match/training_narrator.gd:883
 msgid "Longe demais para sair, você caiu."
 msgstr "距离太远，你倒地了。"
 
-#: scripts/match/training_narrator.gd:886
+#: scripts/match/training_narrator.gd:888
 msgid "Demorou demais, a bola saiu sozinha."
 msgstr "拖得太久，球自己出去了。"
 
-#: scripts/match/training_narrator.gd:889
+#: scripts/match/training_narrator.gd:891
 msgid "Chute fraco."
 msgstr "射门无力。"
 
-#: scripts/match/training_narrator.gd:891
+#: scripts/match/training_narrator.gd:893
 msgid "Chute para a direita."
 msgstr "射向右路。"
 
-#: scripts/match/training_narrator.gd:891
+#: scripts/match/training_narrator.gd:893
 msgid "Chute para a esquerda."
 msgstr "射向左路。"
 
-#: scripts/match/training_narrator.gd:894
+#: scripts/match/training_narrator.gd:896
 msgid "Solte a bola: F passa, J chuta."
 msgstr "松开球：F 传球，J 射门。"
 
-#: scripts/match/training_narrator.gd:897
+#: scripts/match/training_narrator.gd:899
 msgid "Tiro de meta, a bola é sua. F passa, J chuta."
 msgstr "球门球，球是你的。F 传球，J 射门。"
 
-#: scripts/match/training_narrator.gd:910
+#: scripts/match/training_narrator.gd:912
 msgid "{tamanho}, você é o goleiro."
 msgstr "{tamanho}，你是门将。"
 
-#: scripts/match/training_narrator.gd:913
+#: scripts/match/training_narrator.gd:915
 msgid "Para cima é o campo."
 msgstr "上方是球场。"
 
-#: scripts/match/training_narrator.gd:924
+#: scripts/match/training_narrator.gd:926
 msgid "no centro do gol"
 msgstr "球门中央"
 
-#: scripts/match/training_narrator.gd:927
+#: scripts/match/training_narrator.gd:929
 msgid "{distancia} à direita do centro do gol"
 msgstr "球门中央右侧 {distancia}"
 
-#: scripts/match/training_narrator.gd:927
+#: scripts/match/training_narrator.gd:929
 msgid "{distancia} à esquerda do centro do gol"
 msgstr "球门中央左侧 {distancia}"
 
-#: scripts/match/training_narrator.gd:928
+#: scripts/match/training_narrator.gd:930
 msgid "em cima da linha do gol"
 msgstr "在球门线上"
 
-#: scripts/match/training_narrator.gd:928
+#: scripts/match/training_narrator.gd:930
 msgid "a {distancia} da linha do gol"
 msgstr "距球门线 {distancia}"
 
-#: scripts/match/training_narrator.gd:929
+#: scripts/match/training_narrator.gd:931
 msgid "Você está {onde}."
 msgstr "你在 {onde}。"
 
-#: scripts/match/training_narrator.gd:930
+#: scripts/match/training_narrator.gd:932
 msgid "Com a bola na mão."
 msgstr "手里拿着球。"
 
-#: scripts/match/training_narrator.gd:937
+#: scripts/match/training_narrator.gd:939
 msgid "meio metro"
 msgstr "半米"
 
-#: scripts/match/training_narrator.gd:941
+#: scripts/match/training_narrator.gd:943
 msgid "1,5 metro"
 msgstr "1.5 米"
 
-#: scripts/match/training_narrator.gd:942
+#: scripts/match/training_narrator.gd:944
 msgid "{n} metros"
 msgstr "{n} 米"
 
-#: scripts/match/training_narrator.gd:962 scripts/screens/career_menus.gd:973 scripts/screens/cup_menus.gd:501
+#: scripts/match/training_narrator.gd:964 scripts/screens/career_menus.gd:973 scripts/screens/cup_menus.gd:501
 msgid "Você"
 msgstr "你"
 
-#: scripts/match/training_narrator.gd:964
+#: scripts/match/training_narrator.gd:966
 msgid "Time azul"
 msgstr "蓝队"
 
-#: scripts/match/training_narrator.gd:966
+#: scripts/match/training_narrator.gd:968
 msgid "Time vermelho"
 msgstr "红队"
 
-#: scripts/match/training_narrator.gd:975
+#: scripts/match/training_narrator.gd:977
 msgid "Aliado {n}"
 msgstr "队友 {n}"
 
-#: scripts/match/training_narrator.gd:977
+#: scripts/match/training_narrator.gd:979
 msgid "Adversário {n}"
 msgstr "对手 {n}"
 
-#: scripts/match/training_narrator.gd:979
+#: scripts/match/training_narrator.gd:981
 msgid "Time {n}"
 msgstr "{n} 队"
 
-#: scripts/match/training_narrator.gd:981
+#: scripts/match/training_narrator.gd:983
 msgid "Jogador {n}"
 msgstr "{n} 号球员"
 
-#: scripts/match/training_narrator.gd:1004
+#: scripts/match/training_narrator.gd:1006
 msgid "time {nome}"
 msgstr "{nome} 队"
 
-#: scripts/match/training_narrator.gd:1018
+#: scripts/match/training_narrator.gd:1020
 msgid "Lateral para o {time}."
 msgstr "{time} 的界外球。"
 
-#: scripts/match/training_narrator.gd:1020
+#: scripts/match/training_narrator.gd:1022
 msgid "Escanteio para o {time}."
 msgstr "{time} 的角球。"
 
-#: scripts/match/training_narrator.gd:1022
+#: scripts/match/training_narrator.gd:1024
 msgid "Tiro de meta do goleiro do {time}."
 msgstr "{time} 的门将开球门球。"
 
-#: scripts/match/training_narrator.gd:1035
+#: scripts/match/training_narrator.gd:1037
 msgid "Chute bloqueado!"
 msgstr "射门被封堵！"
 
-#: scripts/match/training_narrator.gd:1037
+#: scripts/match/training_narrator.gd:1039
 msgid "Passe cortado."
 msgstr "传球被断。"
 
-#: scripts/match/training_narrator.gd:1043 scripts/match/training_narrator.gd:1097
+#: scripts/match/training_narrator.gd:1045 scripts/match/training_narrator.gd:1099
 msgid "Gol do {time}!"
 msgstr "{time} 进球！"
 
-#: scripts/match/training_narrator.gd:1052
+#: scripts/match/training_narrator.gd:1054
 msgid "Linha de fundo, no gol do {time}."
 msgstr "底线，{time} 的球门处。"
 
-#: scripts/match/training_narrator.gd:1063
+#: scripts/match/training_narrator.gd:1065
 msgid "Defesa do goleiro do {time}!"
 msgstr "{time} 门将扑救！"
 
-#: scripts/match/training_narrator.gd:1063
+#: scripts/match/training_narrator.gd:1065
 msgid "O goleiro do {time} espalmou!"
 msgstr "{time} 门将托出！"
 
-#: scripts/match/training_narrator.gd:1065
+#: scripts/match/training_narrator.gd:1067
 msgid "O goleiro do {time} ficou com a bola."
 msgstr "{time} 门将拿到球。"
 
-#: scripts/match/training_narrator.gd:1067
+#: scripts/match/training_narrator.gd:1069
 msgid "A bola é de {nome}, {time}."
 msgstr "球是 {nome} 的，{time}。"
 
-#: scripts/match/training_narrator.gd:1071
+#: scripts/match/training_narrator.gd:1073
 msgid "Falta de {nome} em {outro}! Bola para o {time}."
 msgstr "{nome} 对 {outro} 犯规！球归 {time}。"
 
-#: scripts/match/training_narrator.gd:1074
+#: scripts/match/training_narrator.gd:1076
 msgid "O goleiro do {time} cobra o tiro de meta."
 msgstr "{time} 的门将开球门球。"
 
-#: scripts/match/training_narrator.gd:1078
+#: scripts/match/training_narrator.gd:1080
 msgid "{lance} para o {time}. O {time} escolhe quem cobra."
 msgstr "{lance}，{time}。{time} 选择主罚者。"
 
-#: scripts/match/training_narrator.gd:1081
+#: scripts/match/training_narrator.gd:1083
 msgid "{nome} fica fora por {tempo}. O {time} joga com um a menos."
 msgstr "{nome} 被罚下 {tempo}。{time} 少一人。"
 
-#: scripts/match/training_narrator.gd:1085
+#: scripts/match/training_narrator.gd:1087
 msgid "Falta perigosa para o {time}, a {metros} metros do gol, {barreira}."
 msgstr "{time} 的危险任意球，距球门 {metros} 米，{barreira}。"
 
-#: scripts/match/training_narrator.gd:1087
+#: scripts/match/training_narrator.gd:1089
 msgid "Pênalti para o {time}!"
 msgstr "{time} 获得点球！"
 
-#: scripts/match/training_narrator.gd:1090
+#: scripts/match/training_narrator.gd:1092
 msgid "O {time} começa."
 msgstr "{time} 先罚。"
 
-#: scripts/match/training_narrator.gd:1092
+#: scripts/match/training_narrator.gd:1094
 msgid "Cobrança {n} do {time}: {nome}."
 msgstr "{time} 第 {n} 轮：{nome}。"
 
-#: scripts/match/training_narrator.gd:1097
+#: scripts/match/training_narrator.gd:1099
 msgid "O {time} perdeu!"
 msgstr "{time} 没进！"
 
-#: scripts/match/training_narrator.gd:1098
+#: scripts/match/training_narrator.gd:1100
 msgid "Pênaltis: {placar}."
 msgstr "点球：{placar}。"
 
-#: scripts/match/training_narrator.gd:1107
+#: scripts/match/training_narrator.gd:1109
 msgid "Bola solta, a {distancia} de {nome}, {direcao}."
 msgstr "球无人控制，距 {nome} {distancia}，{direcao}。"
 
-#: scripts/match/training_narrator.gd:1109
+#: scripts/match/training_narrator.gd:1111
 msgid "A bola está com {nome}."
 msgstr "球在 {nome} 处。"
 
-#: scripts/match/training_narrator.gd:1112
+#: scripts/match/training_narrator.gd:1114
 msgid "A bola está com {outro}, {direcao} de {nome}, a {distancia}."
 msgstr "球在 {outro} 处，位于 {nome} 的 {direcao}，{distancia}。"
 
-#: scripts/match/training_narrator.gd:1119
+#: scripts/match/training_narrator.gd:1121
 msgid "Fim de jogo! {nome} venceu, {a} a {b}."
 msgstr "比赛结束！{nome} 获胜，{a} 比 {b}。"
 
-#: scripts/match/training_narrator.gd:1123
+#: scripts/match/training_narrator.gd:1125
 msgid "{nome} venceu nos pênaltis, {a} a {b}."
 msgstr "{nome} 点球获胜，{a} 比 {b}。"
 
-#: scripts/match/training_narrator.gd:1129
+#: scripts/match/training_narrator.gd:1131
 msgid "Assistindo. Tab troca o time; números e setas trocam o jogador; V troca a visão."
 msgstr "观战中。Tab 换球队；数字键和方向键换球员；V 换视角。"
 
-#: scripts/match/training_narrator.gd:1138
+#: scripts/match/training_narrator.gd:1140
 msgid "{time}, {nome}, no gol."
 msgstr "{time}，{nome}，守门。"
 
-#: scripts/match/training_narrator.gd:1138
+#: scripts/match/training_narrator.gd:1140
 msgid "{time}, {nome}, na linha."
 msgstr "{time}，{nome}，场上。"
 
@@ -4971,7 +4983,7 @@ msgstr "语言 {idioma}"
 msgid "ping {tempo}"
 msgstr "延迟 {tempo}"
 
-#: scripts/net/feedback_info.gd:70 scripts/net/online_lobby.gd:436
+#: scripts/net/feedback_info.gd:70 scripts/net/online_lobby.gd:451
 msgid "{n} milissegundo"
 msgid_plural "{n} milissegundos"
 msgstr[0] "{n} 毫秒"
@@ -5086,7 +5098,7 @@ msgid "{n} feedback seu"
 msgid_plural "{n} feedbacks seus"
 msgstr[0] "你的 {n} 条反馈"
 
-#: scripts/net/feedback_menus.gd:159 scripts/net/lobby_cup.gd:200 scripts/net/lobby_ranking.gd:286
+#: scripts/net/feedback_menus.gd:159 scripts/net/lobby_cup.gd:200 scripts/net/lobby_ranking.gd:293
 msgid "Carregando"
 msgstr "正在加载"
 
@@ -5158,7 +5170,7 @@ msgstr "更新一页|返回上一页，查看更新的反馈"
 msgid "Esta é a primeira página."
 msgstr "已是第一页。"
 
-#: scripts/net/feedback_menus.gd:282 scripts/net/lobby_ranking.gd:234
+#: scripts/net/feedback_menus.gd:282 scripts/net/lobby_ranking.gd:240
 msgid "Todos"
 msgstr "全部"
 
@@ -5643,7 +5655,7 @@ msgstr "结果未保存。{err}"
 msgid "Resultado guardado: {i}."
 msgstr "结果已保存：{i}。"
 
-#: scripts/net/lobby_cup.gd:148 scripts/net/online_lobby.gd:576 scripts/screens/tournament_menus.gd:396
+#: scripts/net/lobby_cup.gd:148 scripts/net/online_lobby.gd:589 scripts/screens/tournament_menus.gd:396
 msgid "Torneio {titulo}."
 msgstr "赛事 {titulo}。"
 
@@ -5751,7 +5763,7 @@ msgstr "决胜顺序与缺席判胜"
 msgid "Espectador não precisa marcar pronto."
 msgstr "观战者无需标记就绪。"
 
-#: scripts/net/lobby_hosting.gd:44 scripts/net/online_lobby.gd:818
+#: scripts/net/lobby_hosting.gd:44 scripts/net/online_lobby.gd:831
 msgid "Você está travado pelo anfitrião."
 msgstr "你被房主锁定。"
 
@@ -5835,7 +5847,7 @@ msgstr "还有人未标记就绪：{waiting}。就绪按钮在房间中，或使
 msgid "O {team} tem mais pessoas que vagas. Aumente os jogadores por time ou troque alguém de time."
 msgstr "{team} 的人数超过空位。请增加每队人数，或把某人换到另一队。"
 
-#: scripts/net/lobby_hosting.gd:300 scripts/net/lobby_hosting.gd:329 scripts/net/online_lobby.gd:988
+#: scripts/net/lobby_hosting.gd:300 scripts/net/lobby_hosting.gd:329 scripts/net/online_lobby.gd:999
 msgid "De volta à sala."
 msgstr "已回到房间。"
 
@@ -5987,453 +5999,461 @@ msgstr "房主将你移出了房间。"
 msgid "{name} foi expulso da sala."
 msgstr "{name} 已被移出房间。"
 
-#: scripts/net/lobby_ranking.gd:8 scripts/net/lobby_ranking.gd:210
-msgid "Ranqueada"
-msgstr "排位赛"
+#: scripts/net/lobby_ranking.gd:8
+msgid "Ranqueada, todas as temporadas"
+msgstr "排位，全部赛季"
 
 #: scripts/net/lobby_ranking.gd:8
 msgid "Torneios"
 msgstr "锦标赛"
 
-#: scripts/net/lobby_ranking.gd:47
+#: scripts/net/lobby_ranking.gd:48
 msgid "Sem temporada agora. A próxima é a temporada {n}"
 msgstr "当前没有赛季。下一个是第 {n} 赛季"
 
-#: scripts/net/lobby_ranking.gd:49
+#: scripts/net/lobby_ranking.gd:50
 msgid "Pré-temporada da temporada {n}, só para treinar"
 msgstr "第 {n} 赛季季前赛，仅供练习"
 
-#: scripts/net/lobby_ranking.gd:51
+#: scripts/net/lobby_ranking.gd:52
 msgid "Temporada 0, de testes (beta)"
 msgstr "第 0 赛季，测试版"
 
-#: scripts/net/lobby_ranking.gd:52
+#: scripts/net/lobby_ranking.gd:53
 msgid "Temporada {n}"
 msgstr "第 {n} 赛季"
 
-#: scripts/net/lobby_ranking.gd:69
+#: scripts/net/lobby_ranking.gd:70
 msgid "Agora não há temporada. Abre quando a próxima começar; as anteriores estão em Temporadas passadas."
 msgstr "当前没有赛季。下个赛季开始后开放；往季在“往季”中。"
 
-#: scripts/net/lobby_ranking.gd:78
+#: scripts/net/lobby_ranking.gd:79
 msgid "Temporada de testes: quando a temporada 1 começar, os pontos e estas estatísticas começam do zero."
 msgstr "测试赛季：第 1 赛季开始后，积分和这些统计将从零开始。"
 
-#: scripts/net/lobby_ranking.gd:82 scripts/net/lobby_room.gd:119
+#: scripts/net/lobby_ranking.gd:83 scripts/net/lobby_room.gd:119
 msgid "linha"
 msgstr "场上"
 
-#: scripts/net/lobby_ranking.gd:90 scripts/screens/cup_menus.gd:401 scripts/screens/tournament_menus.gd:444
+#: scripts/net/lobby_ranking.gd:92 scripts/screens/cup_menus.gd:401 scripts/screens/tournament_menus.gd:444
 msgid "{n} vitória"
 msgid_plural "{n} vitórias"
 msgstr[0] "{n} 胜"
 
-#: scripts/net/lobby_ranking.gd:91 scripts/screens/cup_menus.gd:401 scripts/screens/tournament_menus.gd:444
+#: scripts/net/lobby_ranking.gd:94 scripts/screens/cup_menus.gd:401 scripts/screens/tournament_menus.gd:444
 msgid "{n} empate"
 msgid_plural "{n} empates"
 msgstr[0] "{n} 平"
 
-#: scripts/net/lobby_ranking.gd:91 scripts/screens/cup_menus.gd:402 scripts/screens/tournament_menus.gd:445
+#: scripts/net/lobby_ranking.gd:95 scripts/screens/cup_menus.gd:402 scripts/screens/tournament_menus.gd:445
 msgid "{n} derrota"
 msgid_plural "{n} derrotas"
 msgstr[0] "{n} 负"
 
-#: scripts/net/lobby_ranking.gd:95
+#: scripts/net/lobby_ranking.gd:100
 msgid "conta apagada"
 msgstr "账号已删除"
 
-#: scripts/net/lobby_ranking.gd:100
+#: scripts/net/lobby_ranking.gd:105
 msgid "falta {n} partida para aparecer no ranking"
 msgid_plural "faltam {n} partidas para aparecer no ranking"
 msgstr[0] "还需 {n} 场才能上榜"
 
-#: scripts/net/lobby_ranking.gd:110
+#: scripts/net/lobby_ranking.gd:115
 msgid "vitória"
 msgstr "胜"
 
-#: scripts/net/lobby_ranking.gd:110
+#: scripts/net/lobby_ranking.gd:115
 msgid "empate"
 msgstr "平"
 
-#: scripts/net/lobby_ranking.gd:110
+#: scripts/net/lobby_ranking.gd:115
 msgid "derrota"
 msgstr "负"
 
-#: scripts/net/lobby_ranking.gd:110
+#: scripts/net/lobby_ranking.gd:115
 msgid "derrota por abandono"
 msgstr "弃权判负"
 
-#: scripts/net/lobby_ranking.gd:112
+#: scripts/net/lobby_ranking.gd:117
 msgid "Partida ranqueada que você não ouviu, {onde}: {resultado}."
 msgstr "你未收听的一场排位赛，{onde}：{resultado}。"
 
-#: scripts/net/lobby_ranking.gd:113
+#: scripts/net/lobby_ranking.gd:118
 msgid "Ranqueada, {onde}: {resultado}."
 msgstr "排位赛，{onde}：{resultado}。"
 
-#: scripts/net/lobby_ranking.gd:115
+#: scripts/net/lobby_ranking.gd:120
 msgid "Você ganhou {pontos} e agora tem {total}."
 msgstr "你获得 {pontos} 分，现在共 {total} 分。"
 
-#: scripts/net/lobby_ranking.gd:117
+#: scripts/net/lobby_ranking.gd:122
 msgid "Você perdeu {pontos} e agora tem {total}."
 msgstr "你失去 {pontos} 分，现在共 {total} 分。"
 
-#: scripts/net/lobby_ranking.gd:119
+#: scripts/net/lobby_ranking.gd:124
 msgid "Os seus pontos não mudaram: {total}."
 msgstr "你的积分没有变化：{total}。"
 
-#: scripts/net/lobby_ranking.gd:122
+#: scripts/net/lobby_ranking.gd:127
 msgid "você saiu e não voltou a tempo"
 msgstr "你离开后未及时回来"
 
-#: scripts/net/lobby_ranking.gd:125
+#: scripts/net/lobby_ranking.gd:130
 msgid "o time adversário era mais forte"
 msgstr "对手球队更强"
 
-#: scripts/net/lobby_ranking.gd:127
+#: scripts/net/lobby_ranking.gd:132
 msgid "o time adversário era mais fraco"
 msgstr "对手球队更弱"
 
-#: scripts/net/lobby_ranking.gd:129
+#: scripts/net/lobby_ranking.gd:134
 msgid "os times tinham força parecida"
 msgstr "双方实力接近"
 
-#: scripts/net/lobby_ranking.gd:133
+#: scripts/net/lobby_ranking.gd:138
 msgid "só pessoas dos dois lados: vale 100 por cento"
 msgstr "双方都是真人：按 100% 计算"
 
-#: scripts/net/lobby_ranking.gd:135
+#: scripts/net/lobby_ranking.gd:140
 msgid "havia bots: vale {n} por cento"
 msgstr "有电脑球员：按 {n}% 计算"
 
-#: scripts/net/lobby_ranking.gd:137
+#: scripts/net/lobby_ranking.gd:142
 msgid "um time só de bots: vale {n} por cento"
 msgstr "对手全为电脑球员：按 {n}% 计算"
 
-#: scripts/net/lobby_ranking.gd:139
+#: scripts/net/lobby_ranking.gd:144
 msgid "você já enfrentou essas pessoas hoje: vale {n} por cento disso"
 msgstr "你今天已与这些人交手：按其中的 {n}% 计算"
 
-#: scripts/net/lobby_ranking.gd:141
+#: scripts/net/lobby_ranking.gd:146
 msgid "vencendo só bots, ninguém passa de {n} pontos"
 msgstr "只战胜电脑球员时，积分最高 {n} 分"
 
-#: scripts/net/lobby_ranking.gd:142
+#: scripts/net/lobby_ranking.gd:147
 msgid "Por quê: {motivos}."
 msgstr "原因：{motivos}。"
 
-#: scripts/net/lobby_ranking.gd:144
+#: scripts/net/lobby_ranking.gd:149
 msgid "É a pré-temporada: vale só para treinar, e a tabela zera quando a temporada começar."
 msgstr "这是季前赛：仅供练习，赛季开始时榜单清零。"
 
-#: scripts/net/lobby_ranking.gd:146
+#: scripts/net/lobby_ranking.gd:151
 msgid "É a temporada 0, de testes (beta): não vale para as temporadas oficiais."
 msgstr "这是第 0 赛季，测试版：不计入正式赛季。"
 
-#: scripts/net/lobby_ranking.gd:172
+#: scripts/net/lobby_ranking.gd:177
 msgid "Meus pontos chegaram."
 msgstr "我的积分已到账。"
 
-#: scripts/net/lobby_ranking.gd:173
+#: scripts/net/lobby_ranking.gd:178
 msgid "Estatísticas carregadas."
 msgstr "统计已加载。"
 
-#: scripts/net/lobby_ranking.gd:181
+#: scripts/net/lobby_ranking.gd:186
 msgid "Ninguém classificado ainda."
 msgstr "还没有人上榜。"
 
-#: scripts/net/lobby_ranking.gd:181
+#: scripts/net/lobby_ranking.gd:186
 msgid "{n} pessoa na tabela"
 msgid_plural "{n} pessoas na tabela"
 msgstr[0] "榜上 {n} 人"
 
-#: scripts/net/lobby_ranking.gd:187 scripts/net/lobby_ranking.gd:292
+#: scripts/net/lobby_ranking.gd:193 scripts/net/lobby_ranking.gd:299
 msgid "Ainda não jogou ranqueadas nesta temporada."
 msgstr "本赛季还没有打过排位赛。"
 
-#: scripts/net/lobby_ranking.gd:187
+#: scripts/net/lobby_ranking.gd:193
 msgid "Ranking carregado."
 msgstr "排位榜已加载。"
 
-#: scripts/net/lobby_ranking.gd:191 scripts/net/lobby_ranking.gd:446
+#: scripts/net/lobby_ranking.gd:197 scripts/net/lobby_ranking.gd:469
 msgid "Nenhuma temporada encerrada ainda."
 msgstr "还没有已结束的赛季。"
 
-#: scripts/net/lobby_ranking.gd:191
+#: scripts/net/lobby_ranking.gd:197
 msgid "{n} temporada encerrada"
 msgid_plural "{n} temporadas encerradas"
 msgstr[0] "{n} 个已结束的赛季"
 
-#: scripts/net/lobby_ranking.gd:214
+#: scripts/net/lobby_ranking.gd:216
+msgid "Ranqueada"
+msgstr "排位赛"
+
+#: scripts/net/lobby_ranking.gd:220
 msgid "Entrar na ranqueada|escolha a posição, a ficha, o tamanho e se quer bots"
 msgstr "加入排位赛|选择位置、方案、人数以及是否要电脑球员"
 
-#: scripts/net/lobby_ranking.gd:215
+#: scripts/net/lobby_ranking.gd:221
 msgid "Meus pontos|a sua posição e os seus pontos nesta temporada"
 msgstr "我的积分|本赛季你的名次和积分"
 
-#: scripts/net/lobby_ranking.gd:216
-msgid "Minhas estatísticas|a sua carreira: ranqueada, amistosos e torneios"
-msgstr "我的统计|你的生涯：排位、友谊赛和锦标赛"
+#: scripts/net/lobby_ranking.gd:222
+msgid "Minhas estatísticas|a ranqueada desta temporada e a sua carreira: ranqueada, amistosos e torneios"
+msgstr "我的统计|本赛季排位和你的生涯：排位、友谊赛和锦标赛"
 
-#: scripts/net/lobby_ranking.gd:217
+#: scripts/net/lobby_ranking.gd:223
 msgid "Tabela da temporada|a classificação de linha e de goleiro"
 msgstr "赛季榜单|场上和门将排名"
 
-#: scripts/net/lobby_ranking.gd:218
+#: scripts/net/lobby_ranking.gd:224
 msgid "Temporadas passadas|os campeões e as tabelas de antes"
 msgstr "往季|历届冠军和榜单"
 
-#: scripts/net/lobby_ranking.gd:219 scripts/net/lobby_ranking.gd:495
+#: scripts/net/lobby_ranking.gd:225 scripts/net/lobby_ranking.gd:518
 msgid "Como funcionam os pontos"
 msgstr "积分规则"
 
-#: scripts/net/lobby_ranking.gd:227
+#: scripts/net/lobby_ranking.gd:233
 msgid "A ranqueada é só para quem tem conta. Crie uma ou entre numa, em Minha conta."
 msgstr "排位赛仅限有账号的玩家。请在“我的账号”中创建或登录账号。"
 
-#: scripts/net/lobby_ranking.gd:228
+#: scripts/net/lobby_ranking.gd:234
 msgid "Entrar na ranqueada"
 msgstr "加入排位赛"
 
-#: scripts/net/lobby_ranking.gd:232
+#: scripts/net/lobby_ranking.gd:238
 msgid "Sua ficha: {ficha}|a da posição escolhida"
 msgstr "你的方案：{ficha}|所选位置的方案"
 
-#: scripts/net/lobby_ranking.gd:236
+#: scripts/net/lobby_ranking.gd:242
 msgid "Cada time tem também um goleiro. Com Todos, você entra em qualquer tamanho"
 msgstr "每队还有一名门将。选择“全部”可加入任何人数"
 
-#: scripts/net/lobby_ranking.gd:237
+#: scripts/net/lobby_ranking.gd:243
 msgid "Jogar com bots|marcada, depois de {n} segundos os bots completam as vagas. Desmarcada, a linha é só de pessoas, e só o goleiro pode ser um bot"
 msgstr "与电脑球员同场|勾选后，{n} 秒后由电脑球员补满空位。不勾选时，场上位置只由真人占据，只有门将可以是电脑球员"
 
-#: scripts/net/lobby_ranking.gd:239
+#: scripts/net/lobby_ranking.gd:245
 msgid "Procurar partida"
 msgstr "寻找比赛"
 
-#: scripts/net/lobby_ranking.gd:262 scripts/server/server_ranking.gd:196
+#: scripts/net/lobby_ranking.gd:268 scripts/server/server_ranking.gd:196
 msgid "Seus pontos e estatísticas são de quem tem conta. Crie uma ou entre numa, em Minha conta."
 msgstr "积分和统计仅限已登录账号。请在“我的账号”中创建或登录账号。"
 
-#: scripts/net/lobby_ranking.gd:270
+#: scripts/net/lobby_ranking.gd:276
 msgid "Meus pontos"
 msgstr "我的积分"
 
-#: scripts/net/lobby_ranking.gd:279
+#: scripts/net/lobby_ranking.gd:286
 msgid "Ranking de {nome}"
 msgstr "{nome} 的排位"
 
-#: scripts/net/lobby_ranking.gd:300
+#: scripts/net/lobby_ranking.gd:312
 msgid "{pos}º de {total}"
 msgstr "第 {pos} 名，共 {total} 人"
 
-#: scripts/net/lobby_ranking.gd:314
+#: scripts/net/lobby_ranking.gd:326
 msgid "Você ainda não jogou ranqueadas nesta temporada. Use Entrar na ranqueada."
 msgstr "本赛季你还没打过排位赛。请使用“加入排位赛”。"
 
-#: scripts/net/lobby_ranking.gd:326
+#: scripts/net/lobby_ranking.gd:338
 msgid "Minhas estatísticas"
 msgstr "我的统计"
 
-#: scripts/net/lobby_ranking.gd:343
+#: scripts/net/lobby_ranking.gd:350
+msgid "Ranqueada, temporada atual"
+msgstr "排位，本赛季"
+
+#: scripts/net/lobby_ranking.gd:360
 msgid "{grupo}: nenhuma partida."
 msgstr "{grupo}：没有比赛。"
 
-#: scripts/net/lobby_ranking.gd:345
+#: scripts/net/lobby_ranking.gd:361
 msgid "{grupo}: {resumo}|Enter abre todos os números"
 msgstr "{grupo}：{resumo}|回车展开全部数据"
 
-#: scripts/net/lobby_ranking.gd:354
+#: scripts/net/lobby_ranking.gd:368
 msgid "Abandonos: {n}"
 msgstr "弃权：{n}"
 
-#: scripts/net/lobby_ranking.gd:355
+#: scripts/net/lobby_ranking.gd:369
 msgid "Partidas na linha: {linha}. No gol: {gol}"
 msgstr "场上比赛：{linha}。门将比赛：{gol}"
 
-#: scripts/net/lobby_ranking.gd:356
+#: scripts/net/lobby_ranking.gd:370
 msgid "Minutos em campo: {n}"
 msgstr "在场时间：{n} 分钟"
 
-#: scripts/net/lobby_ranking.gd:357
+#: scripts/net/lobby_ranking.gd:371
 msgid "Gols do seu time: {pro}. Gols sofridos pelo time: {contra}"
 msgstr "你的球队进球：{pro}。球队失球：{contra}"
 
-#: scripts/net/lobby_ranking.gd:360
+#: scripts/net/lobby_ranking.gd:374
 msgid "Chutes: {n}, no gol: {gol}"
 msgstr "射门：{n}，射正：{gol}"
 
-#: scripts/net/lobby_ranking.gd:361
+#: scripts/net/lobby_ranking.gd:375
 msgid "Passes: {n}, certos: {certos}"
 msgstr "传球：{n}，成功：{certos}"
 
-#: scripts/net/lobby_ranking.gd:364
+#: scripts/net/lobby_ranking.gd:378
 msgid "Faltas cometidas: {n}"
 msgstr "犯规：{n}"
 
-#: scripts/net/lobby_ranking.gd:366
+#: scripts/net/lobby_ranking.gd:380
 msgid "Defesas no gol: {n}"
 msgstr "门将扑救：{n}"
 
-#: scripts/net/lobby_ranking.gd:367
+#: scripts/net/lobby_ranking.gd:381
 msgid "Gols sofridos no gol: {n}"
 msgstr "门将失球：{n}"
 
-#: scripts/net/lobby_ranking.gd:368
+#: scripts/net/lobby_ranking.gd:382
 msgid "Jogos sem sofrer gol: {n}"
 msgstr "零封场次：{n}"
 
-#: scripts/net/lobby_ranking.gd:385
+#: scripts/net/lobby_ranking.gd:399
 msgid "Tabela da temporada de agora. Escolha a posição"
 msgstr "本赛季榜单。请选择位置"
 
-#: scripts/net/lobby_ranking.gd:386
+#: scripts/net/lobby_ranking.gd:400
 msgid "Tabela. {nome}. Escolha a posição"
 msgstr "榜单。{nome}。请选择位置"
 
-#: scripts/net/lobby_ranking.gd:414
+#: scripts/net/lobby_ranking.gd:428
 msgid "Ninguém classificado ainda. Para aparecer, são precisas {n} partidas."
 msgstr "还没有人上榜。需要打满 {n} 场才能上榜。"
 
-#: scripts/net/lobby_ranking.gd:417
+#: scripts/net/lobby_ranking.gd:431
 msgid "Você: {linha}"
 msgstr "你：{linha}"
 
-#: scripts/net/lobby_ranking.gd:423
+#: scripts/net/lobby_ranking.gd:446
 msgid "{pos}º, {nome}, {pontos}. {partidas}."
 msgstr "第 {pos} 名，{nome}，{pontos} 分。{partidas}。"
 
-#: scripts/net/lobby_ranking.gd:430
+#: scripts/net/lobby_ranking.gd:453
 msgid "Temporadas passadas"
 msgstr "往季"
 
-#: scripts/net/lobby_ranking.gd:439
+#: scripts/net/lobby_ranking.gd:462
 msgid "Agora: {nome}."
 msgstr "当前：{nome}。"
 
-#: scripts/net/lobby_ranking.gd:442
+#: scripts/net/lobby_ranking.gd:465
 msgid "{nome}|primeiros lugares e tabelas dos testes, sem valer título"
 msgstr "{nome}|测试期的榜首和榜单，不计冠军"
 
-#: scripts/net/lobby_ranking.gd:443
+#: scripts/net/lobby_ranking.gd:466
 msgid "{nome}|campeões e tabelas"
 msgstr "{nome}|冠军和榜单"
 
-#: scripts/net/lobby_ranking.gd:461
+#: scripts/net/lobby_ranking.gd:484
 msgid "Primeiro nos testes, {onde}: {nome}, com {pontos}. Não conta como título."
 msgstr "测试期第一，{onde}：{nome}，{pontos} 分。不计冠军。"
 
-#: scripts/net/lobby_ranking.gd:462
+#: scripts/net/lobby_ranking.gd:485
 msgid "Campeão, {onde}: {nome}, com {pontos}."
 msgstr "冠军，{onde}：{nome}，{pontos} 分。"
 
-#: scripts/net/lobby_ranking.gd:465
+#: scripts/net/lobby_ranking.gd:488
 msgid "Ninguém se classificou nesta temporada."
 msgstr "本赛季无人上榜。"
 
-#: scripts/net/lobby_ranking.gd:466
+#: scripts/net/lobby_ranking.gd:489
 msgid "Tabelas desta temporada"
 msgstr "本赛季榜单"
 
-#: scripts/net/lobby_ranking.gd:473
+#: scripts/net/lobby_ranking.gd:496
 msgid "Quais partidas contam"
 msgstr "哪些比赛计分"
 
-#: scripts/net/lobby_ranking.gd:473
+#: scripts/net/lobby_ranking.gd:496
 msgid "Contam as partidas de Entrar na ranqueada. Há dois rankings, um de linha e um de goleiro, e as partidas de todos os tamanhos de time contam neles. Todos começam com {n} pontos."
 msgstr "通过“加入排位赛”开始的比赛才计入榜单。榜单分场上和门将两个，各队人数的比赛都计入。所有人从 {n} 分开始。"
 
-#: scripts/net/lobby_ranking.gd:474
+#: scripts/net/lobby_ranking.gd:497
 msgid "Vitória e derrota"
 msgstr "胜负"
 
-#: scripts/net/lobby_ranking.gd:474
+#: scripts/net/lobby_ranking.gd:497
 msgid "Vencer um time mais forte vale mais; perder para um mais fraco tira mais. Na ranqueada, o empate é decidido nos pênaltis."
 msgstr "战胜更强的球队得分更多；输给更弱的球队扣分更多。排位赛中，平局由点球决出。"
 
-#: scripts/net/lobby_ranking.gd:475
+#: scripts/net/lobby_ranking.gd:498
 msgid "Pessoas e bots"
 msgstr "真人与电脑"
 
-#: scripts/net/lobby_ranking.gd:475
+#: scripts/net/lobby_ranking.gd:498
 msgid "Só pessoas dos dois lados: a partida vale 100 por cento. Com alguns bots: de 40 a 90 por cento, conforme quantas pessoas há. Contra um time só de bots: 10 por cento."
 msgstr "双方都是真人：按 100% 计。有电脑球员：按 40% 到 90% 计，视真人数而定。对全电脑球队：10%。"
 
-#: scripts/net/lobby_ranking.gd:476
+#: scripts/net/lobby_ranking.gd:499
 msgid "Só contra bots"
 msgstr "只对电脑"
 
-#: scripts/net/lobby_ranking.gd:476
+#: scripts/net/lobby_ranking.gd:499
 msgid "Vencendo um time só de bots, ninguém passa de {teto} pontos."
 msgstr "战胜纯电脑球队时，积分不会超过 {teto} 分。"
 
-#: scripts/net/lobby_ranking.gd:477
+#: scripts/net/lobby_ranking.gd:500
 msgid "A mesma pessoa"
 msgstr "同一对手"
 
-#: scripts/net/lobby_ranking.gd:477
+#: scripts/net/lobby_ranking.gd:500
 msgid "Enfrentar a mesma pessoa várias vezes no mesmo dia vale cada vez menos."
 msgstr "同一天多次对阵同一人，每次计分递减。"
 
-#: scripts/net/lobby_ranking.gd:478
+#: scripts/net/lobby_ranking.gd:501
 msgid "Quem sai"
 msgstr "中途离开"
 
-#: scripts/net/lobby_ranking.gd:478
+#: scripts/net/lobby_ranking.gd:501
 msgid "Quem sai e não volta em 1 minuto perde, e um bot joga no lugar."
 msgstr "离开后 1 分钟内不回来判负，由电脑球员顶替。"
 
-#: scripts/net/lobby_ranking.gd:479
+#: scripts/net/lobby_ranking.gd:502
 msgid "A tabela"
 msgstr "榜单"
 
-#: scripts/net/lobby_ranking.gd:479
+#: scripts/net/lobby_ranking.gd:502
 msgid "Só aparece na tabela quem jogou pelo menos {n} partidas na temporada."
 msgstr "本赛季至少打满 {n} 场才会上榜。"
 
-#: scripts/net/lobby_ranking.gd:480
+#: scripts/net/lobby_ranking.gd:503
 msgid "As temporadas"
 msgstr "赛季"
 
-#: scripts/net/lobby_ranking.gd:480
+#: scripts/net/lobby_ranking.gd:503
 msgid "As temporadas começam e terminam quando a administração avisa. Na virada todos recomeçam; as tabelas e os campeões ficam guardados, e as suas estatísticas não zeram."
 msgstr "赛季由管理组通知开始和结束。换季时所有人重新开始；榜单和冠军会保留，你的统计不会清零。"
 
-#: scripts/net/lobby_ranking.gd:481
+#: scripts/net/lobby_ranking.gd:504
 msgid "Entre temporadas"
 msgstr "赛季之间"
 
-#: scripts/net/lobby_ranking.gd:481
+#: scripts/net/lobby_ranking.gd:504
 msgid "Entre uma temporada e outra a ranqueada fica fechada. Antes de uma temporada pode haver a pré-temporada: a ranqueada vale só para treinar, não entra nas estatísticas, e a tabela zera quando a temporada começa."
 msgstr "两个赛季之间排位赛关闭。赛季前可能有季前赛：排位赛仅供练习，不计入统计，赛季开始时榜单清零。"
 
-#: scripts/net/lobby_ranking.gd:484 scripts/net/lobby_ranking.gd:488 scripts/net/lobby_ranking.gd:490
+#: scripts/net/lobby_ranking.gd:507 scripts/net/lobby_ranking.gd:511 scripts/net/lobby_ranking.gd:513
 msgid "Agora"
 msgstr "当前"
 
-#: scripts/net/lobby_ranking.gd:484
+#: scripts/net/lobby_ranking.gd:507
 msgid "Agora é a temporada 0, de testes (beta). Depois dela vêm a pré-temporada e a temporada 1, quando os pontos e as estatísticas começam do zero. A tabela dos testes fica nas temporadas passadas, sem valer título."
 msgstr "当前是第 0 赛季，测试版。之后是季前赛和第 1 赛季，届时积分和统计从零开始。测试期榜单留在往季中，不计冠军。"
 
-#: scripts/net/lobby_ranking.gd:484
+#: scripts/net/lobby_ranking.gd:507
 msgid "Quando a temporada 1 começar, os pontos e as estatísticas dos testes começam do zero. A tabela dos testes fica nas temporadas passadas, sem valer título."
 msgstr "第 1 赛季开始时，测试期的积分和统计从零开始。测试期榜单留在往季中，不计冠军。"
 
-#: scripts/net/lobby_ranking.gd:486
+#: scripts/net/lobby_ranking.gd:509
 msgid "Temporada 0"
 msgstr "第 0 赛季"
 
-#: scripts/net/lobby_ranking.gd:486
+#: scripts/net/lobby_ranking.gd:509
 msgid "A temporada 0 foi de testes (beta): não vale título e não entra nas estatísticas."
 msgstr "第 0 赛季为测试版：不计冠军，也不计入统计。"
 
-#: scripts/net/lobby_ranking.gd:488
+#: scripts/net/lobby_ranking.gd:511
 msgid "Agora não há temporada: a ranqueada está fechada. A próxima é a temporada {n}."
 msgstr "当前没有赛季：排位赛已关闭。下一个是第 {n} 赛季。"
 
-#: scripts/net/lobby_ranking.gd:490
+#: scripts/net/lobby_ranking.gd:513
 msgid "Agora é a pré-temporada da temporada {n}: a ranqueada vale só para treinar, e a tabela zera quando ela começar."
 msgstr "当前是第 {n} 赛季的季前赛：排位赛仅供练习，赛季开始时榜单清零。"
 
@@ -6562,15 +6582,15 @@ msgstr "离开房间|房主权限转给最先进入的人；房间继续开放"
 msgid "Fechar a sala|todos voltam à lista de salas do servidor"
 msgstr "关闭房间|所有人返回服务器的房间列表"
 
-#: scripts/net/lobby_room.gd:181 scripts/net/online_lobby.gd:224
+#: scripts/net/lobby_room.gd:181 scripts/net/online_lobby.gd:229
 msgid "Meu endereço"
 msgstr "我的地址"
 
-#: scripts/net/lobby_room.gd:182 scripts/screens/screen_results.gd:293
+#: scripts/net/lobby_room.gd:182 scripts/screens/screen_results.gd:294
 msgid "Fechar a sala"
 msgstr "关闭房间"
 
-#: scripts/net/lobby_room.gd:184 scripts/screens/screen_results.gd:296
+#: scripts/net/lobby_room.gd:184 scripts/screens/screen_results.gd:297
 msgid "Sair da sala"
 msgstr "离开房间"
 
@@ -7517,8 +7537,8 @@ msgid "Servidor"
 msgstr "服务器"
 
 #: scripts/net/message_buffers.gd:19
-msgid "Sala"
-msgstr "房间"
+msgid "Avisos da sala"
+msgstr "房间通知"
 
 #: scripts/net/message_buffers.gd:19
 msgid "Chat"
@@ -7545,79 +7565,79 @@ msgstr "聊天已关闭"
 msgid "categoria silenciada"
 msgstr "分类已禁言"
 
-#: scripts/net/message_buffers.gd:223
+#: scripts/net/message_buffers.gd:220
 msgid "Silenciar a categoria {nome}"
 msgstr "禁言分类 {nome}"
 
-#: scripts/net/message_buffers.gd:224
+#: scripts/net/message_buffers.gd:221
 msgid "Marcada, esta categoria não tem som nem fala. As mensagens continuam guardadas para ler com vírgula e ponto"
 msgstr "勾选后，此分类不发声也不朗读。消息仍会保留，可用逗号和句号读取"
 
-#: scripts/net/message_buffers.gd:228
+#: scripts/net/message_buffers.gd:225
 msgid "Som e leitura"
 msgstr "声音与朗读"
 
-#: scripts/net/message_buffers.gd:228
+#: scripts/net/message_buffers.gd:225
 msgid "Só som"
 msgstr "仅声音"
 
-#: scripts/net/message_buffers.gd:228
+#: scripts/net/message_buffers.gd:225
 msgid "Só leitura"
 msgstr "仅朗读"
 
-#: scripts/net/message_buffers.gd:228
+#: scripts/net/message_buffers.gd:225
 msgid "Nada"
 msgstr "无"
 
-#: scripts/net/message_buffers.gd:230
+#: scripts/net/message_buffers.gd:227
 msgid "Avisos do servidor, quem entra e sai dele, salas criadas, aviso do dia e avisos da administração"
 msgstr "服务器通知、人员进出、房间创建、当日通知和管理通知"
 
-#: scripts/net/message_buffers.gd:231
+#: scripts/net/message_buffers.gd:228
 msgid "Quem entra e sai da sala, pronto, times, regras e dono"
 msgstr "房间人员进出、就绪、球队、规则和房主"
 
-#: scripts/net/message_buffers.gd:232
+#: scripts/net/message_buffers.gd:229
 msgid "As mensagens escritas pelas pessoas, no servidor e na sala"
 msgstr "人们在服务器和房间中发送的文字消息"
 
-#: scripts/net/message_buffers.gd:233
+#: scripts/net/message_buffers.gd:230
 msgid "As mensagens que uma pessoa manda só para você"
 msgstr "某人只发给你的消息"
 
-#: scripts/net/message_buffers.gd:238
+#: scripts/net/message_buffers.gd:235
 msgid "Mensagens: {nome}"
 msgstr "消息：{nome}"
 
-#: scripts/net/message_buffers.gd:240
+#: scripts/net/message_buffers.gd:237
 msgid "Com Nada, a mensagem não avisa, mas fica guardada"
 msgstr "设为“无”时，消息不提示，但仍会保留"
 
-#: scripts/net/message_buffers.gd:242
+#: scripts/net/message_buffers.gd:239
 msgid "Desativar o chat"
 msgstr "关闭聊天"
 
-#: scripts/net/message_buffers.gd:243
+#: scripts/net/message_buffers.gd:240
 msgid "Marcada, você não recebe o chat nem as mensagens privadas e não escreve nenhum dos dois. Quem tentar mandar uma privada ouve que o seu chat está desligado. Os avisos do servidor e do jogo continuam"
 msgstr "勾选后，你不接收聊天和私信，也不能发送这两类消息。尝试给你发私信的人会听到你的聊天已关闭。服务器和游戏通知仍会播报"
 
-#: scripts/net/message_buffers.gd:244
+#: scripts/net/message_buffers.gd:241
 msgid "Sons de entrada e saída|desligado, quem entra e sai não tem som próprio"
 msgstr "进出音效|关闭后，人员进出没有专属音效"
 
-#: scripts/net/message_buffers.gd:246
+#: scripts/net/message_buffers.gd:243
 msgid "Avisos do servidor durante a partida|desligado, na partida eles só ficam guardados. Os avisos da administração sempre tocam"
 msgstr "比赛中的服务器通知|关闭后，比赛中只保留不播报。管理通知始终播报"
 
-#: scripts/net/message_buffers.gd:248
+#: scripts/net/message_buffers.gd:245
 msgid "Avisar quando um amigo entra|desligado, o aviso só fica guardado na categoria Servidor"
 msgstr "好友进入时提示|关闭后，提示只保留在“服务器”分类中"
 
-#: scripts/net/message_buffers.gd:250
+#: scripts/net/message_buffers.gd:247
 msgid "Pessoas que silenciei|as pessoas cujas mensagens você não recebe: aqui se volta a ouvir"
 msgstr "我已禁言的人|你不接收其消息的人：可在此恢复"
 
-#: scripts/net/message_buffers.gd:252
+#: scripts/net/message_buffers.gd:249
 msgid "Online e chat"
 msgstr "联机与聊天"
 
@@ -7645,35 +7665,59 @@ msgstr "你没有禁言任何人。"
 msgid "A versão do jogo é diferente da da sala. Atualize o Lance para entrar."
 msgstr "游戏版本与房间不同。请更新兰西后再进入。"
 
-#: scripts/net/net_link.gd:58
+#: scripts/net/net_link.gd:29
+msgid "Você foi desconectado: mensagens demais em pouco tempo."
+msgstr "你已被断开：短时间内消息发得太多。"
+
+#: scripts/net/net_link.gd:30
+msgid "Você foi desconectado: chegaram dados inválidos do seu jogo."
+msgstr "你已被断开：你的游戏发来了无效数据。"
+
+#: scripts/net/net_link.gd:31
+msgid "Você foi desconectado: o seu jogo demorou demais para se apresentar."
+msgstr "你已被断开：你的游戏迟迟没有完成连接。"
+
+#: scripts/net/net_link.gd:32
+msgid "Você foi desconectado: senhas erradas demais."
+msgstr "你已被断开：密码错误次数太多。"
+
+#: scripts/net/net_link.gd:33
+msgid "Há conexões demais do seu endereço."
+msgstr "你的网络地址连接数过多。"
+
+#: scripts/net/net_link.gd:34
+msgid "Você foi desconectado: você entrou de novo por outra ligação."
+msgstr "你已被断开：你从另一个连接重新进入了。"
+
+#: scripts/net/net_link.gd:65
 msgid "Não deu para criar a sala na porta {port}. Talvez outro programa esteja usando."
 msgstr "无法在端口 {port} 创建房间。可能被其他程序占用。"
 
-#: scripts/net/net_link.gd:63
+#: scripts/net/net_link.gd:70
 msgid "Não deu para ligar a criptografia do servidor."
 msgstr "无法启用服务器加密。"
 
-#: scripts/net/net_link.gd:83
+#: scripts/net/net_link.gd:90
 msgid "Endereço inválido: {address}."
 msgstr "地址无效：{address}。"
 
-#: scripts/net/net_link.gd:88
+#: scripts/net/net_link.gd:95
 msgid "Não deu para ligar a criptografia da conexão."
 msgstr "无法启用连接加密。"
 
-#: scripts/net/net_link.gd:228
+#: scripts/net/net_link.gd:243
 msgid "pacotes inválidos demais"
 msgstr "无效数据包过多"
 
-#: scripts/net/net_link.gd:259
+#: scripts/net/net_link.gd:274
 msgid "Ninguém respondeu nesse endereço. Confira o endereço e se a sala está aberta."
 msgstr "该地址无人响应。请检查地址以及房间是否开放。"
 
-#: scripts/net/net_link.gd:285
+#: scripts/net/net_link.gd:300
 msgid "inundação de mensagens"
 msgstr "消息洪泛"
 
-#: scripts/net/net_link.gd:288
+#: scripts/net/net_link.gd:303
 msgid "não se apresentou a tempo"
 msgstr "未及时完成握手"
 
@@ -7685,15 +7729,15 @@ msgstr "无法确认这是兰西官方服务器，因此没有连接，以免你
 msgid "O cadastro está indisponível: este servidor não está configurado para mandar e-mail."
 msgstr "账号服务不可用：此服务器未配置邮件发送。"
 
-#: scripts/net/online_lobby.gd:193 scripts/net/online_lobby.gd:1005 scripts/screens/screen_online.gd:172
+#: scripts/net/online_lobby.gd:193 scripts/net/online_lobby.gd:1016 scripts/screens/screen_online.gd:172
 msgid "{nome}, que assistia, saiu."
 msgstr "观战中的 {nome} 离开了。"
 
-#: scripts/net/online_lobby.gd:193 scripts/net/online_lobby.gd:1005 scripts/screens/screen_online.gd:174
+#: scripts/net/online_lobby.gd:193 scripts/net/online_lobby.gd:1016 scripts/screens/screen_online.gd:174
 msgid "{nome} caiu, um bot assume."
 msgstr "{nome} 掉线，由电脑球员接管。"
 
-#: scripts/net/online_lobby.gd:194 scripts/net/online_lobby.gd:1007 scripts/screens/screen_online.gd:177
+#: scripts/net/online_lobby.gd:194 scripts/net/online_lobby.gd:1018 scripts/screens/screen_online.gd:177
 msgid "{nome} voltou."
 msgstr "{nome} 回来了。"
 
@@ -7701,283 +7745,291 @@ msgstr "{nome} 回来了。"
 msgid "No servidor, {mensagem}"
 msgstr "服务器上，{mensagem}"
 
-#: scripts/net/online_lobby.gd:209
+#: scripts/net/online_lobby.gd:203
+msgid "Na sala anterior, {mensagem}"
+msgstr "上一个房间里，{mensagem}"
+
+#: scripts/net/online_lobby.gd:203 scripts/net/online_lobby.gd:205
+msgid "Na sala, {mensagem}"
+msgstr "房间里，{mensagem}"
+
+#: scripts/net/online_lobby.gd:214
 msgid "Servidor principal|o servidor oficial, sempre ligado: salas, jogadores online, chat, contas e feedback. Não precisa digitar endereço"
 msgstr "主服务器|官方服务器，始终在线：房间、在线玩家、聊天、账号和反馈。无需输入地址"
 
-#: scripts/net/online_lobby.gd:210
+#: scripts/net/online_lobby.gd:215
 msgid "Jogar local|rede local, VPN ou Radmin: crie uma sala ou entre na de um amigo pelo endereço dele"
 msgstr "本地游戏|局域网、VPN 或 Radmin：创建房间，或用对方地址加入好友的房间"
 
-#: scripts/net/online_lobby.gd:217
+#: scripts/net/online_lobby.gd:222
 msgid "Jogar local"
 msgstr "本地游戏"
 
-#: scripts/net/online_lobby.gd:218
+#: scripts/net/online_lobby.gd:223
 msgid "Seu nome"
 msgstr "你的名字"
 
-#: scripts/net/online_lobby.gd:220
+#: scripts/net/online_lobby.gd:225
 msgid "O nome que aparece nas salas do jogo local"
 msgstr "在本地游戏房间中显示的名字"
 
-#: scripts/net/online_lobby.gd:221
+#: scripts/net/online_lobby.gd:226
 msgid "Criar sala|funciona em rede local ou Radmin VPN: os outros entram com o seu endereço"
 msgstr "创建房间|适用于局域网或 Radmin VPN：其他人用你的地址加入"
 
-#: scripts/net/online_lobby.gd:222
+#: scripts/net/online_lobby.gd:227
 msgid "Torneio: criar ou continuar|sala de torneio salvo no seu computador, com times e jogadores cadastrados"
 msgstr "赛事：新建或继续|保存在本机的赛事房间，含已登记的球队和球员"
 
-#: scripts/net/online_lobby.gd:223
+#: scripts/net/online_lobby.gd:228
 msgid "Entrar numa sala|em rede local ou Radmin VPN, ou como espectador de uma sala em andamento"
 msgstr "加入房间|通过局域网或 Radmin VPN，或作为观战者加入进行中的房间"
 
-#: scripts/net/online_lobby.gd:241
+#: scripts/net/online_lobby.gd:246
 msgid "Procurando salas na rede. As salas aparecem no fim desta lista."
 msgstr "正在搜索网络中的房间。房间会出现在列表末尾。"
 
-#: scripts/net/online_lobby.gd:242
+#: scripts/net/online_lobby.gd:247
 msgid "Não deu para procurar salas agora; digite o endereço."
 msgstr "现在无法搜索房间；请输入地址。"
 
-#: scripts/net/online_lobby.gd:243
+#: scripts/net/online_lobby.gd:248
 msgid "Entrar numa sala. "
 msgstr "加入房间。 "
 
-#: scripts/net/online_lobby.gd:244
+#: scripts/net/online_lobby.gd:249
 msgid "Endereço de quem criou a sala"
 msgstr "房主的地址"
 
-#: scripts/net/online_lobby.gd:247
+#: scripts/net/online_lobby.gd:252
 msgid "Digite os quatro números separados por ponto, ou o nome do servidor. Para uma porta diferente da padrão, acrescente dois pontos e o número da porta, por exemplo, 203 ponto 0 ponto 113 ponto 5 dois pontos 27016. Quem criou a sala escuta o endereço em Meu endereço"
 msgstr "请输入用点分隔的四个数字，或服务器名称。若端口不是默认值，请加冒号和端口号，例如 203 点 0 点 113 点 5 冒号 27016。房主可在“我的地址”中听到地址"
 
-#: scripts/net/online_lobby.gd:248
+#: scripts/net/online_lobby.gd:253
 msgid "Conectar a esse endereço"
 msgstr "连接到该地址"
 
-#: scripts/net/online_lobby.gd:257
+#: scripts/net/online_lobby.gd:262
 msgid "Nenhuma rede encontrada neste computador."
 msgstr "本机未发现网络。"
 
-#: scripts/net/online_lobby.gd:260
+#: scripts/net/online_lobby.gd:265
 msgid "Seu endereço no Radmin VPN é {radmin}."
 msgstr "你在 Radmin VPN 中的地址是 {radmin}。"
 
-#: scripts/net/online_lobby.gd:261
+#: scripts/net/online_lobby.gd:266
 msgid "Seu endereço na rede é {spell}."
 msgstr "你在网络中的地址是 {spell}。"
 
-#: scripts/net/online_lobby.gd:261
+#: scripts/net/online_lobby.gd:266
 msgid ", ou "
 msgstr "，或 "
 
-#: scripts/net/online_lobby.gd:266
+#: scripts/net/online_lobby.gd:271
 msgid " ponto "
 msgstr "点 "
 
-#: scripts/net/online_lobby.gd:266
+#: scripts/net/online_lobby.gd:271
 msgid " dois pontos "
 msgstr "冒号 "
 
-#: scripts/net/online_lobby.gd:266
+#: scripts/net/online_lobby.gd:271
 msgid " hífen "
 msgstr "连字符 "
 
-#: scripts/net/online_lobby.gd:296
+#: scripts/net/online_lobby.gd:301
 msgid "Digite seu nome primeiro, no campo Seu nome."
 msgstr "请先在“你的名字”栏输入名字。"
 
-#: scripts/net/online_lobby.gd:317
+#: scripts/net/online_lobby.gd:322
 msgid "Sala criada. {addresses_text} Esperando os outros jogadores."
 msgstr "房间已创建。{addresses_text} 正在等待其他玩家。"
 
-#: scripts/net/online_lobby.gd:340 scripts/net/online_lobby.gd:344
+#: scripts/net/online_lobby.gd:345 scripts/net/online_lobby.gd:349
 msgid "Digite o endereço primeiro."
 msgstr "请先输入地址。"
 
-#: scripts/net/online_lobby.gd:349
+#: scripts/net/online_lobby.gd:354
 msgid "Conectando a {address}..."
 msgstr "正在连接 {address}……"
 
-#: scripts/net/online_lobby.gd:362
+#: scripts/net/online_lobby.gd:367
 msgid ", versão diferente da sua"
 msgstr "，版本与你不同"
 
-#: scripts/net/online_lobby.gd:369
+#: scripts/net/online_lobby.gd:374
 msgid "Sala de {info} encontrada."
 msgstr "找到 {info} 的房间。"
 
-#: scripts/net/online_lobby.gd:396
+#: scripts/net/online_lobby.gd:401
 msgid "O servidor não respondeu. Confira a sua internet. Se ela estiver boa, o servidor pode estar desligado: tente de novo mais tarde."
 msgstr "服务器没有响应。请检查网络。若网络正常，服务器可能已关闭：请稍后重试。"
 
-#: scripts/net/online_lobby.gd:405 scripts/net/online_lobby.gd:417
+#: scripts/net/online_lobby.gd:410 scripts/net/online_lobby.gd:422 scripts/screens/screen_results.gd:147
 msgid "A conexão com o servidor caiu."
 msgstr "与服务器的连接中断。"
 
-#: scripts/net/online_lobby.gd:417
+#: scripts/net/online_lobby.gd:422
 msgid "O servidor não respondeu."
 msgstr "服务器没有响应。"
 
-#: scripts/net/online_lobby.gd:419
+#: scripts/net/online_lobby.gd:424
 msgid "A conexão com a sala caiu."
 msgstr "与房间的连接中断。"
 
-#: scripts/net/online_lobby.gd:419
+#: scripts/net/online_lobby.gd:424
 msgid "Não deu para entrar na sala."
 msgstr "无法进入房间。"
 
-#: scripts/net/online_lobby.gd:432
+#: scripts/net/online_lobby.gd:447
 msgid "Você não está online."
 msgstr "你不在线。"
 
-#: scripts/net/online_lobby.gd:435
+#: scripts/net/online_lobby.gd:450
 msgid "Ping ainda não medido."
 msgstr "尚未测出延迟。"
 
-#: scripts/net/online_lobby.gd:438
+#: scripts/net/online_lobby.gd:453
 msgid "Ping do convidado mais lento: {tempo}."
 msgstr "访客中最慢的延迟：{tempo}。"
 
-#: scripts/net/online_lobby.gd:439
+#: scripts/net/online_lobby.gd:454
 msgid "Ping: {tempo}."
 msgstr "延迟：{tempo}。"
 
-#: scripts/net/online_lobby.gd:451
+#: scripts/net/online_lobby.gd:465
 msgid "A conexão caiu. Entre na conta de novo para voltar à partida."
 msgstr "连接中断。请重新登录账号以返回比赛。"
 
-#: scripts/net/online_lobby.gd:460
+#: scripts/net/online_lobby.gd:474
 msgid "A conexão caiu. Tentando voltar para a partida; um bot joga no seu lugar enquanto isso."
 msgstr "连接中断。正在尝试返回比赛；期间由电脑球员替你上场。"
 
-#: scripts/net/online_lobby.gd:461
+#: scripts/net/online_lobby.gd:475
 msgid "Desistir e voltar ao menu"
 msgstr "放弃并返回菜单"
 
-#: scripts/net/online_lobby.gd:486
+#: scripts/net/online_lobby.gd:500
 msgid "Não deu para voltar para a partida."
 msgstr "无法返回比赛。"
 
-#: scripts/net/online_lobby.gd:565
+#: scripts/net/online_lobby.gd:578
 msgid "Entrar na sala de {host}, {cfg}, {address_text}"
 msgstr "进入 {host} 的房间，{cfg}，{address_text}"
 
-#: scripts/net/online_lobby.gd:566
+#: scripts/net/online_lobby.gd:579
 msgid "sem partida escolhida"
 msgstr "未选择比赛"
 
-#: scripts/net/online_lobby.gd:568
+#: scripts/net/online_lobby.gd:581
 msgid "Entrar na sala do torneio {cup}, de {host}, {game}, {rest}, {address_text}"
 msgstr "进入赛事 {cup} 的房间，房主 {host}，{game}，{rest}，{address_text}"
 
-#: scripts/net/online_lobby.gd:578
+#: scripts/net/online_lobby.gd:591
 msgid "Agora: {partida}, {casa} contra {fora}."
 msgstr "当前：{partida}，{casa} 对 {fora}。"
 
-#: scripts/net/online_lobby.gd:581
+#: scripts/net/online_lobby.gd:594
 msgid " No jogo de ida, {cup} {agg}, {cup2} {agg2}."
 msgstr " 首回合，{cup} {agg}，{cup2} {agg2}。"
 
-#: scripts/net/online_lobby.gd:583
+#: scripts/net/online_lobby.gd:596
 msgid " Ainda não há partida escolhida."
 msgstr " 还没有选择比赛。"
 
-#: scripts/net/online_lobby.gd:591
+#: scripts/net/online_lobby.gd:604
 msgid "Ranqueada, tamanho a definir, dois tempos de {m} minutos, bots no difícil"
 msgstr "排位赛，人数待定，两半场各 {m} 分钟，电脑为困难"
 
-#: scripts/net/online_lobby.gd:592
+#: scripts/net/online_lobby.gd:605
 msgid "Ranqueada, {n} contra {n}, dois tempos de {m} minutos, bots no difícil"
 msgstr "排位赛，{n} 对 {n}，两半场各 {m} 分钟，电脑为困难"
 
-#: scripts/net/online_lobby.gd:593 scripts/server/server_room_owner.gd:91
+#: scripts/net/online_lobby.gd:606 scripts/server/server_room_owner.gd:91
 msgid "fácil"
 msgstr "简单"
 
-#: scripts/net/online_lobby.gd:593 scripts/net/online_lobby.gd:593 scripts/server/server_room_owner.gd:91
+#: scripts/net/online_lobby.gd:606 scripts/net/online_lobby.gd:606 scripts/server/server_room_owner.gd:91
 msgid "normal"
 msgstr "普通"
 
-#: scripts/net/online_lobby.gd:593 scripts/server/server_room_owner.gd:91
+#: scripts/net/online_lobby.gd:606 scripts/server/server_room_owner.gd:91
 msgid "difícil"
 msgstr "困难"
 
-#: scripts/net/online_lobby.gd:594
+#: scripts/net/online_lobby.gd:607
 msgid "{n} contra {n}, {to_lower}, bots no {level}"
 msgstr "{n} 对 {n}，{to_lower}，电脑为 {level}"
 
-#: scripts/net/online_lobby.gd:600
+#: scripts/net/online_lobby.gd:613
 msgid "Torneio {titulo}, {partida}, {regras}"
 msgstr "赛事 {titulo}，{partida}，{regras}"
 
-#: scripts/net/online_lobby.gd:601
+#: scripts/net/online_lobby.gd:614
 msgid "Torneio {titulo}, sem partida escolhida, {text}"
 msgstr "赛事 {titulo}，未选择比赛，{text}"
 
-#: scripts/net/online_lobby.gd:673
+#: scripts/net/online_lobby.gd:686
 msgid "Só para quem administra o servidor."
 msgstr "仅服务器管理员可用。"
 
-#: scripts/net/online_lobby.gd:778
+#: scripts/net/online_lobby.gd:791
 msgid "Quem criou a sala tem a versão {version} do Lance, e você a {msg}. Os dois precisam da mesma."
 msgstr "房主的兰西版本是 {version}，你的是 {msg}。双方必须一致。"
 
-#: scripts/net/online_lobby.gd:779
+#: scripts/net/online_lobby.gd:792
 msgid "{name} tentou entrar com outra versão do Lance, a {msg}."
 msgstr "{name} 尝试使用其他兰西版本进入，版本为 {msg}。"
 
-#: scripts/net/online_lobby.gd:799 scripts/net/online_lobby.gd:886
+#: scripts/net/online_lobby.gd:812 scripts/net/online_lobby.gd:897
 msgid "{name} entrou na sala como espectador."
 msgstr "{name} 以观战者身份进入房间。"
 
-#: scripts/net/online_lobby.gd:799
+#: scripts/net/online_lobby.gd:812
 msgid "{name} entrou na sala, no {team}."
 msgstr "{name} 以 {team} 身份进入房间。"
 
-#: scripts/net/online_lobby.gd:908 scripts/server/server_room.gd:540
+#: scripts/net/online_lobby.gd:919 scripts/server/server_room.gd:541
 msgid "{name} saiu da sala."
 msgstr "{name} 离开了房间。"
 
-#: scripts/net/online_lobby.gd:953
+#: scripts/net/online_lobby.gd:964
 msgid "Você entrou. "
 msgstr "你已进入。 "
 
-#: scripts/net/online_lobby.gd:955
+#: scripts/net/online_lobby.gd:966
 msgid "Sala criada. Você é o dono: as regras, os capitães e começar a partida são com você. "
 msgstr "房间已创建。你是房主：规则、队长和开始比赛都由你决定。 "
 
-#: scripts/net/online_lobby.gd:957
+#: scripts/net/online_lobby.gd:968
 msgid "Você entrou na fila."
 msgstr "你已进入队列。"
 
-#: scripts/net/online_lobby.gd:959
+#: scripts/net/online_lobby.gd:970
 msgid "Seu time: {team_of_me}."
 msgstr "你的球队：{team_of_me}。"
 
-#: scripts/net/online_lobby.gd:959
+#: scripts/net/online_lobby.gd:970
 msgid "Você assiste, sem vaga."
 msgstr "你进入观战，没有位置。"
 
-#: scripts/net/online_lobby.gd:1002
+#: scripts/net/online_lobby.gd:1013
 msgid "{nome} entrou no servidor."
 msgstr "{nome} 进入了服务器。"
 
-#: scripts/net/online_lobby.gd:1002
+#: scripts/net/online_lobby.gd:1013
 msgid "{nome} saiu do servidor."
 msgstr "{nome} 离开了服务器。"
 
-#: scripts/net/online_lobby.gd:1004 scripts/net/online_lobby.gd:1007 scripts/screens/screen_online.gd:172
+#: scripts/net/online_lobby.gd:1015 scripts/net/online_lobby.gd:1018 scripts/screens/screen_online.gd:172
 msgid "Alguém"
 msgstr "某人"
 
-#: scripts/net/online_lobby.gd:1011
+#: scripts/net/online_lobby.gd:1020
 msgid "O servidor recusou a entrada."
 msgstr "服务器拒绝了进入。"
 
-#: scripts/net/online_lobby.gd:1013
+#: scripts/net/online_lobby.gd:1020
 msgid "A sala recusou a entrada."
 msgstr "房间拒绝了进入。"
 
@@ -10167,7 +10219,7 @@ msgstr "回放结束。"
 msgid "Estilo do adversário: {estilo}."
 msgstr "对手风格：{estilo}。"
 
-#: scripts/screens/screen_online.gd:242 scripts/server/server_room.gd:345 scripts/server/server_room.gd:364
+#: scripts/screens/screen_online.gd:242 scripts/server/server_room.gd:346 scripts/server/server_room.gd:365
 msgid "{who} entrou na sala como espectador."
 msgstr "{who} 以观战者身份进入房间。"
 
@@ -10223,7 +10275,7 @@ msgstr "统计|每名球员和两支球队的数据"
 msgid "Pontos da ranqueada|Enter fala quantos pontos você ganhou ou perdeu e por quê"
 msgstr "排位积分|回车播报你得了或丢了多少分，以及原因"
 
-#: scripts/screens/screen_results.gd:80 scripts/screens/training_screen.gd:603
+#: scripts/screens/screen_results.gd:80 scripts/screens/training_screen.gd:605
 msgid "Voltar ao menu anterior"
 msgstr "返回上级菜单"
 
@@ -10271,43 +10323,43 @@ msgstr "房间已恢复。"
 msgid "O anfitrião já voltou à sala."
 msgstr "房主已回到房间。"
 
-#: scripts/screens/screen_results.gd:146
+#: scripts/screens/screen_results.gd:147
 msgid "O anfitrião saiu da sala."
 msgstr "房主已离开房间。"
 
-#: scripts/screens/screen_results.gd:205
+#: scripts/screens/screen_results.gd:206
 msgid "Resumo dos times"
 msgstr "球队摘要"
 
-#: scripts/screens/screen_results.gd:222
+#: scripts/screens/screen_results.gd:223
 msgid "o goleiro do seu time"
 msgstr "你球队的门将"
 
-#: scripts/screens/screen_results.gd:222
+#: scripts/screens/screen_results.gd:223
 msgid "o goleiro adversário"
 msgstr "对方门将"
 
-#: scripts/screens/screen_results.gd:244
+#: scripts/screens/screen_results.gd:245
 msgid "Goleiro do {time}"
 msgstr "{time} 的门将"
 
-#: scripts/screens/screen_results.gd:245
+#: scripts/screens/screen_results.gd:246
 msgid "Goleiro do seu time"
 msgstr "你球队的门将"
 
-#: scripts/screens/screen_results.gd:245
+#: scripts/screens/screen_results.gd:246
 msgid "Goleiro adversário"
 msgstr "对方门将"
 
-#: scripts/screens/screen_results.gd:280
+#: scripts/screens/screen_results.gd:281
 msgid "Quem assiste não ganha nem perde pontos."
 msgstr "观战者不输不赢积分。"
 
-#: scripts/screens/screen_results.gd:283
+#: scripts/screens/screen_results.gd:284
 msgid "Os pontos ainda não chegaram."
 msgstr "积分还没到账。"
 
-#: scripts/screens/screen_results.gd:295
+#: scripts/screens/screen_results.gd:296
 msgid "Sair da sala|na ranqueada, quem sai e não volta em 1 minuto perde"
 msgstr "离开房间|排位赛中，离开后 1 分钟内不回来判负"
 
@@ -11066,107 +11118,115 @@ msgstr "门将训练"
 msgid "Um atacante vem do meio com a bola. Ouça os passos e o radar. No chute, um som diz onde ela vai passar, com três bipes: do segundo ao terceiro, J espalma; depois, agarra. Seta e J mergulha; no meio, só J. Se ele entrar na área, K sai nos pés dele. Saindo da área, você joga como linha, e o gol fica aberto."
 msgstr "一名前锋带球从中路过来。听脚步和雷达。射门时会有声音说明球将经过的位置，并有三声提示：第二到第三声之间按 J 拨出；之后按 J 抱住。方向键加 J 倒地；中路只按 J。若他进入禁区，按 K 出击封堵。离开禁区你就按场上球员踢，球门会空着。"
 
-#: scripts/screens/training_scenarios.gd:428 scripts/screens/training_scenarios.gd:480
+#: scripts/screens/training_scenarios.gd:433 scripts/screens/training_scenarios.gd:492
 msgid "O goleiro defendeu."
 msgstr "门将扑出了。"
 
-#: scripts/screens/training_scenarios.gd:430 scripts/screens/training_scenarios.gd:482
+#: scripts/screens/training_scenarios.gd:435 scripts/screens/training_scenarios.gd:494
 msgid "Para fora."
 msgstr "偏出。"
 
-#: scripts/screens/training_scenarios.gd:432
+#: scripts/screens/training_scenarios.gd:437
 msgid "Na barreira."
 msgstr "打在人墙上。"
 
-#: scripts/screens/training_scenarios.gd:434
+#: scripts/screens/training_scenarios.gd:439
+msgid "Na trave."
+msgstr "打中门柱。"
+
+#: scripts/screens/training_scenarios.gd:441
 msgid "Seu aliado dominou na área."
 msgstr "你的队友在禁区内停住了球。"
 
-#: scripts/screens/training_scenarios.gd:436
+#: scripts/screens/training_scenarios.gd:443
 msgid "O adversário cortou."
 msgstr "对手解围了。"
 
-#: scripts/screens/training_scenarios.gd:441
+#: scripts/screens/training_scenarios.gd:448
 msgid "Gol dele."
 msgstr "他进球了。"
 
-#: scripts/screens/training_scenarios.gd:443
+#: scripts/screens/training_scenarios.gd:450
 msgid "Defendido."
 msgstr "扑出。"
 
-#: scripts/screens/training_scenarios.gd:445
+#: scripts/screens/training_scenarios.gd:452
 msgid "Para fora, defendido."
 msgstr "偏出，被扑出。"
 
-#: scripts/screens/training_scenarios.gd:447
+#: scripts/screens/training_scenarios.gd:454
+msgid "Na trave, defendido."
+msgstr "打中门柱，被扑出。"
+
+#: scripts/screens/training_scenarios.gd:456
 msgid "Desarme, seu time ficou com a bola."
 msgstr "抢断，你的球队拿到球。"
 
-#: scripts/screens/training_scenarios.gd:449
+#: scripts/screens/training_scenarios.gd:458
 msgid "O adversário dominou a bola."
 msgstr "对手控住了球。"
 
-#: scripts/screens/training_scenarios.gd:458
+#: scripts/screens/training_scenarios.gd:467
 msgid "{texto} {certos} de {total} defendidos."
 msgstr "{texto} 扑出 {certos}/{total}。"
 
-#: scripts/screens/training_scenarios.gd:460
+#: scripts/screens/training_scenarios.gd:469
 msgid "{texto} {certos} de {total} com chance."
 msgstr "{texto} 把握住 {certos}/{total} 次机会。"
 
-#: scripts/screens/training_scenarios.gd:461
+#: scripts/screens/training_scenarios.gd:470
 msgid "{texto} {certos} de {total} gols."
 msgstr "{texto} 打进 {certos}/{total} 球。"
 
-#: scripts/screens/training_scenarios.gd:478
+#: scripts/screens/training_scenarios.gd:490
 msgid "Gol de cabeça!"
 msgstr "头球破门！"
 
-#: scripts/screens/training_scenarios.gd:486
+#: scripts/screens/training_scenarios.gd:498
 msgid "O goleiro saiu e pegou."
 msgstr "门将出击拿到了。"
 
-#: scripts/screens/training_scenarios.gd:486
+#: scripts/screens/training_scenarios.gd:498
 msgid "O goleiro saiu e socou."
 msgstr "门将出击拳击出。"
 
-#: scripts/screens/training_scenarios.gd:490
+#: scripts/screens/training_scenarios.gd:502
 msgid "Escorou para um aliado."
 msgstr "摆渡给队友。"
 
-#: scripts/screens/training_scenarios.gd:490
+#: scripts/screens/training_scenarios.gd:502
 msgid "Um aliado escorou."
 msgstr "一名队友摆渡。"
 
-#: scripts/screens/training_scenarios.gd:492
+#: scripts/screens/training_scenarios.gd:504
 msgid "Um aliado dominou."
 msgstr "一名队友停住了球。"
 
-#: scripts/screens/training_scenarios.gd:494
+#: scripts/screens/training_scenarios.gd:506
 msgid "O adversário ficou com a bola."
 msgstr "对手拿到球。"
 
-#: scripts/screens/training_scenarios.gd:496
+#: scripts/screens/training_scenarios.gd:508
 msgid "Sem lance."
 msgstr "没有形成攻门。"
 
-#: scripts/screens/training_scenarios.gd:503
+#: scripts/screens/training_scenarios.gd:515
 msgid "{texto} {certos} de {total} bolas ganhas."
 msgstr "{texto} 争到 {certos}/{total} 个球。"
 
-#: scripts/screens/training_scenarios.gd:535
+#: scripts/screens/training_scenarios.gd:536 scripts/screens/training_scenarios.gd:552
 msgid "Sem lance, de novo."
 msgstr "又没有形成攻门。"
 
-#: scripts/screens/training_scenarios.gd:541
+#: scripts/screens/training_scenarios.gd:558
 msgid "Ele passou direto por você."
 msgstr "他直接过掉了你。"
 
-#: scripts/screens/training_scenarios.gd:568
+#: scripts/screens/training_scenarios.gd:585
 msgid "Força 3."
 msgstr "力量 3。"
 
-#: scripts/screens/training_scenarios.gd:568
+#: scripts/screens/training_scenarios.gd:585
 msgid "Força 0."
 msgstr "力量 0。"
 
@@ -11190,79 +11250,79 @@ msgstr "训练：{nome}。"
 msgid "Escape pausa."
 msgstr "Escape 暂停。"
 
-#: scripts/screens/training_screen.gd:446 scripts/screens/tutorial.gd:43 scripts/screens/tutorial.gd:115
+#: scripts/screens/training_screen.gd:448 scripts/screens/tutorial.gd:43 scripts/screens/tutorial.gd:115
 msgid "De novo."
 msgstr "再来一次。"
 
-#: scripts/screens/training_screen.gd:491
+#: scripts/screens/training_screen.gd:493
 msgid "Sem placar no treino livre."
 msgstr "自由训练没有比分。"
 
-#: scripts/screens/training_screen.gd:519
+#: scripts/screens/training_screen.gd:521
 msgid "Cancelar a partida|não conta, e todos voltam à sala"
 msgstr "取消比赛|不计成绩，所有人回到房间"
 
-#: scripts/screens/training_screen.gd:520
+#: scripts/screens/training_screen.gd:522
 msgid "Menu, o jogo continua"
 msgstr "菜单，比赛继续"
 
-#: scripts/screens/training_screen.gd:521 scripts/screens/training_screen.gd:532
+#: scripts/screens/training_screen.gd:523 scripts/screens/training_screen.gd:534
 msgid "Continuar"
 msgstr "继续"
 
-#: scripts/screens/training_screen.gd:522 scripts/screens/training_screen.gd:538 scripts/ui/help_menu.gd:243
+#: scripts/screens/training_screen.gd:524 scripts/screens/training_screen.gd:540 scripts/ui/help_menu.gd:243
 msgid "Ajuda: teclas"
 msgstr "帮助：按键"
 
-#: scripts/screens/training_screen.gd:534
+#: scripts/screens/training_screen.gd:536
 msgid "Repetir a instrução"
 msgstr "重读说明"
 
-#: scripts/screens/training_screen.gd:537 scripts/screens/training_screen.gd:557
+#: scripts/screens/training_screen.gd:539 scripts/screens/training_screen.gd:559
 msgid "Pular esta lição"
 msgstr "跳过本课"
 
-#: scripts/screens/training_screen.gd:539
+#: scripts/screens/training_screen.gd:541
 msgid "Abandonar a partida. Não conta, e você joga de novo depois"
 msgstr "放弃比赛。不计成绩，之后可以重新开始"
 
-#: scripts/screens/training_screen.gd:541
+#: scripts/screens/training_screen.gd:543
 msgid "Tutorial, pausa"
 msgstr "教程，暂停"
 
-#: scripts/screens/training_screen.gd:555
+#: scripts/screens/training_screen.gd:557
 msgid "Ouvir os sons desta lição|escolha um som para ouvir antes de começar"
 msgstr "听本课的声音|开始前可选择试听某个声音"
 
-#: scripts/screens/training_screen.gd:556
+#: scripts/screens/training_screen.gd:558
 msgid "Entendi, começar"
 msgstr "明白了，开始"
 
-#: scripts/screens/training_screen.gd:558 scripts/screens/training_screen.gd:567
+#: scripts/screens/training_screen.gd:560 scripts/screens/training_screen.gd:569
 msgid "Sair do tutorial"
 msgstr "退出教程"
 
-#: scripts/screens/training_screen.gd:565
+#: scripts/screens/training_screen.gd:567
 msgid "Sair do tutorial?"
 msgstr "退出教程？"
 
-#: scripts/screens/training_screen.gd:566
+#: scripts/screens/training_screen.gd:568
 msgid "Continuar a lição"
 msgstr "继续本课"
 
-#: scripts/screens/training_screen.gd:578
+#: scripts/screens/training_screen.gd:580
 msgid "Sons desta lição. Enter toca o som"
 msgstr "本课的声音。回车播放"
 
-#: scripts/screens/training_screen.gd:586
+#: scripts/screens/training_screen.gd:588
 msgid "Valendo!"
 msgstr "开始！"
 
-#: scripts/screens/training_screen.gd:602
+#: scripts/screens/training_screen.gd:604
 msgid "Tutorial concluído"
 msgstr "教程完成"
 
-#: scripts/screens/training_screen.gd:604
+#: scripts/screens/training_screen.gd:606
 msgid "Fazer o tutorial de novo"
 msgstr "重新做教程"
 
@@ -12075,7 +12135,7 @@ msgstr "授予 {nome} 管理员身份"
 msgid "Agora você é administrador do servidor. O menu do servidor ganhou o item Administração."
 msgstr "你现在是服务器管理员。服务器菜单新增了“管理”项。"
 
-#: scripts/server/admin_service.gd:484 scripts/server/server_room.gd:455
+#: scripts/server/admin_service.gd:484 scripts/server/server_room.gd:456
 msgid "{nome} agora é administrador."
 msgstr "{nome} 现在是管理员。"
 
@@ -12087,7 +12147,7 @@ msgstr "授予 {nome} 版主身份"
 msgid "Agora você é moderador do servidor. O menu do servidor ganhou o item Moderação."
 msgstr "你现在是服务器版主。服务器菜单新增了“版务”项。"
 
-#: scripts/server/admin_service.gd:488 scripts/server/server_room.gd:457
+#: scripts/server/admin_service.gd:488 scripts/server/server_room.gd:458
 msgid "{nome} agora é moderador do servidor."
 msgstr "{nome} 现在是服务器版主。"
 
@@ -12901,67 +12961,67 @@ msgstr "连续请求过多。请等几秒。"
 msgid "Só quem tem conta aparece no ranking."
 msgstr "只有登录账号的人才会出现在排位榜上。"
 
-#: scripts/server/server_room.gd:140
+#: scripts/server/server_room.gd:141
 msgid "A sala foi fechada."
 msgstr "房间已关闭。"
 
-#: scripts/server/server_room.gd:324
+#: scripts/server/server_room.gd:325
 msgid "Você é o dono da sala do torneio."
 msgstr "你是赛事房间的房主。"
 
-#: scripts/server/server_room.gd:324 scripts/server/server_room_owner.gd:233
+#: scripts/server/server_room.gd:325 scripts/server/server_room_owner.gd:233
 msgid "Você é o novo dono da sala. Agora as regras são suas."
 msgstr "你成为新的房主。现在规则由你定。"
 
-#: scripts/server/server_room.gd:363
+#: scripts/server/server_room.gd:364
 msgid "{nome}, administrador,"
 msgstr "{nome}，管理员，"
 
-#: scripts/server/server_room.gd:363
+#: scripts/server/server_room.gd:364
 msgid "{nome}, moderador do servidor,"
 msgstr "{nome}，服务器版主，"
 
-#: scripts/server/server_room.gd:364
+#: scripts/server/server_room.gd:365
 msgid "{who} entrou na sala, no {team}."
 msgstr "{who} 以 {team} 身份进入房间。"
 
-#: scripts/server/server_room.gd:389
+#: scripts/server/server_room.gd:390
 msgid "Na ranqueada o seu lugar é o que você escolheu. Para mudar, saia e entre de novo."
 msgstr "排位赛中你的位置就是所选的位置。要更换，请退出后重新进入。"
 
-#: scripts/server/server_room.gd:396 scripts/server/server_room_owner.gd:244
+#: scripts/server/server_room.gd:397 scripts/server/server_room_owner.gd:244
 msgid "Você está travado pelo dono da sala."
 msgstr "你已被房主锁定。"
 
-#: scripts/server/server_room.gd:423 scripts/server/server_room.gd:431 scripts/server/server_room.gd:436
+#: scripts/server/server_room.gd:424 scripts/server/server_room.gd:432 scripts/server/server_room.gd:437
 msgid "Só o dono da sala faz isso."
 msgstr "只有房主才能执行此操作。"
 
-#: scripts/server/server_room.gd:459
+#: scripts/server/server_room.gd:460
 msgid "{nome} deixou de ser administrador."
 msgstr "{nome} 已不再是管理员。"
 
-#: scripts/server/server_room.gd:461
+#: scripts/server/server_room.gd:462
 msgid "{nome} deixou de ser moderador do servidor."
 msgstr "{nome} 已不再是服务器版主。"
 
-#: scripts/server/server_room.gd:484
+#: scripts/server/server_room.gd:485
 msgid "Um administrador tirou você da sala."
 msgstr "管理员将你移出了房间。"
 
-#: scripts/server/server_room.gd:526
+#: scripts/server/server_room.gd:527
 msgid "{name} caiu. {news}"
 msgstr "{name} 掉线了。{news}"
 
-#: scripts/server/server_room.gd:527
+#: scripts/server/server_room.gd:528
 msgid "{name} caiu."
 msgstr "{name} 掉线了。"
 
-#: scripts/server/server_room.gd:534
+#: scripts/server/server_room.gd:535
 msgid "Ninguém está jogando agora. A partida fica parada, esperando quem saiu voltar."
 msgstr "现在没人在玩。比赛暂停，等待离开的人回来。"
 
-#: scripts/server/server_room.gd:537
+#: scripts/server/server_room.gd:538
 msgid "Ninguém está jogando agora. A partida do torneio fica parada até {rejoin_grace_s} segundos, esperando quem caiu voltar."
 msgstr "现在没人在玩。赛事比赛将暂停，最多 {rejoin_grace_s} 秒，等待掉线的人回来。"
 
@@ -13157,7 +13217,7 @@ msgstr "房主将你移到观战席。"
 msgid "O dono moveu {name} para espectador."
 msgstr "房主将 {name} 移到观战席。"
 
-#: scripts/server/server_room_queue.gd:43
+#: scripts/server/server_room_queue.gd:55
 msgid "{nome} entrou na fila, {posicao}."
 msgstr "{nome} 已进入队列，{posicao}。"
 
@@ -15188,15 +15248,15 @@ msgstr "随队打进三球"
 
 #: data/metas.txt:206
 msgid "passar do adversário no mata-mata, sem perder"
-msgstr "淘汰赛越过对手且不输球"
+msgstr "淘汰赛闯过对手且不输球"
 
 #: data/metas.txt:213
 msgid "marcar pela seleção"
-msgstr "国家队进球"
+msgstr "为国家队进球"
 
 #: data/metas.txt:221
 msgid "vencer pela seleção"
-msgstr "国家队获胜"
+msgstr "随国家队取胜"
 
 #: data/metas.txt:228
 msgid "marcar {n} gols na temporada"
@@ -15208,7 +15268,7 @@ msgstr "赛季送出 {n} 次助攻"
 
 #: data/metas.txt:240
 msgid "ficar {n} jogos sem sofrer gol"
-msgstr "连续 {n} 场零封"
+msgstr "赛季 {n} 场零封"
 
 #: data/metas.txt:246
 msgid "fazer {n} defesas na temporada"
