@@ -20,23 +20,23 @@ every string where the game refers to itself.
 
 ## Reference
 
-Keys and entry order follow `modelo.pot` (3,897 entries). `en.po`, `es.po` and
-`tr.po` are the full structural references. `pt.po` is a 409-entry partial pack,
+Keys and entry order follow `modelo.pot` (3,903 entries). `en.po`, `es.po` and
+`tr.po` are the full structural references. `pt.po` is a 407-entry partial pack,
 so it was not used as the entry-count baseline.
 
 ## Coverage
 
-All 3,897 strings are translated, every module of `modelo.pot`:
+All 3,903 strings are translated, every module of `modelo.pot`:
 
 | Module | Strings |
 | --- | --- |
-| Main menu, settings, updates | 149 |
+| Main menu, settings, updates | 150 |
 | Interface, controls and help, sound glossary | 332 |
-| Career, competitions and tutorial core | 587 |
-| Career, cup, result and tutorial screens | 697 |
-| Match, referee calls, replays | 399 |
+| Career, competitions and tutorial core | 586 |
+| Career, cup, result and tutorial screens | 704 |
+| Match, referee calls, replays | 403 |
 | Data tables (tactics, positions, countries) | 184 |
-| Online lobby, ranked play and chat | 1,074 |
+| Online lobby, ranked play and chat | 1,084 |
 | Server rooms and administration | 407 |
 | Commentary categories | 23 |
 | Scene descriptions | 30 |
@@ -53,6 +53,12 @@ The 1.1.2 template added 17 entries and removed 2, and the file is rebuilt on
 that template: room notices ("Avisos da sala"), the ranked split between current
 season and all seasons, the new disconnect messages, "Na sala, {mensagem}",
 "Na trave" calls and the half-time full-time calls.
+
+Since 1.1.2 the template added 11 entries and removed 5; the file is rebuilt on
+the 1.1.4 template: the physical condition percentage, the leave-room,
+leave-match and cancel-match confirmations, the match-goals checklist in the
+pause and half-time menu ("Metas desta partida"), and the revised
+dangerous-free-kick tips.
 
 ## Data files
 
@@ -83,7 +89,7 @@ Every entry was compared with the source for:
   HRTF, Karkarah Studios, Radmin, VPN, Markdown, VS Code).
 
 `msgfmt -c` exits 0. A script re-checks placeholders, bars and line breaks on
-every build; the current build reports 0 problems across 3,897 entries.
+every build; the current build reports 0 problems across 3,903 entries.
 
 ## Terminology
 
